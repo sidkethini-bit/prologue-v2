@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "The exponential distribution models continuous waiting time until the next event in a Poisson process.",
+    "If events arrive randomly at a constant average rate, gaps between arrivals are exponential.",
+    "Plot density decaying from a positive intercept: short waits are common, long waits are rarer.",
+    "The curve hugs the horizontal axis in the tail, but never drops fully to zero on the positive side.",
+    "The rate parameter controls steepness: higher rate means events typically arrive sooner.",
+    "Total area under the density equals one, matching the interpretation as a proper probability law.",
+    "Waiting at least t is the tail area beyond t under this decreasing curve.",
+    "Link to Poisson counts: in a fixed window, event counts are Poisson while inter-arrival times are exponential.",
+    "The continuous analog shares the discrete geometric story of waiting until something happens.",
+    "So Poisson timing stories pair count data in intervals with exponential gaps between events."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

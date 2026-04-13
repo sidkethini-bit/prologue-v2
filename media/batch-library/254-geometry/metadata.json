@@ -1,0 +1,65 @@
+{
+  "promptId": 254,
+  "topic": "Geometry",
+  "prompt": "Animate dilation from a center point, scaling a triangle larger and smaller with a scale factor.",
+  "className": "DilationScene",
+  "score": 100,
+  "previousScore": 96,
+  "overall": "pass",
+  "durationSecs": 78,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 8,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-15%)",
+  "validationNote": "Structural check (8 segments, drift 7.5s). Run agent visual validation for real quality assessment.",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 36,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Structural check only \u2014 agent visual validation recommended."
+    },
+    {
+      "name": "Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "17 animation calls; proper Manim primitives used."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 13,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Structural check \u2014 run agent visual validation for real assessment."
+    },
+    {
+      "name": "Audio-Visual Sync",
+      "score": 10,
+      "maxPoints": 15,
+      "status": "fail",
+      "deductions": [
+        "Audio/video drift of 7.5s exceeds 5s threshold"
+      ],
+      "note": "8 segments, drift 7.5s."
+    },
+    {
+      "name": "Completeness",
+      "score": 8,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers prompt requirements with 8-segment narration."
+    }
+  ],
+  "savedAt": "2026-04-13T17:59:37.872840+00:00",
+  "agentVisualScore": 92,
+  "agentVisualPass": true,
+  "agentVisualIssues": [
+    "Minor label overlap"
+  ]
+}

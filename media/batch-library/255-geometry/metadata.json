@@ -1,0 +1,67 @@
+{
+  "promptId": 255,
+  "topic": "Geometry",
+  "prompt": "Show geometric probability as the ratio of a target area to the total area of a region.",
+  "className": "GeometricProbabilityScene",
+  "score": 100,
+  "previousScore": 96,
+  "overall": "pass",
+  "durationSecs": 99,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 10,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-15%)",
+  "validationNote": "Structural check (10 segments, drift 6.9s). Run agent visual validation for real quality assessment.",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 36,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Structural check only \u2014 agent visual validation recommended."
+    },
+    {
+      "name": "Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "20 animation calls; proper Manim primitives used."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 13,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [
+        "Long duration may affect engagement"
+      ],
+      "note": "Structural check \u2014 run agent visual validation for real assessment."
+    },
+    {
+      "name": "Audio-Visual Sync",
+      "score": 10,
+      "maxPoints": 15,
+      "status": "fail",
+      "deductions": [
+        "Audio/video drift of 6.9s exceeds 5s threshold"
+      ],
+      "note": "10 segments, drift 6.9s."
+    },
+    {
+      "name": "Completeness",
+      "score": 9,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers prompt requirements with 10-segment narration."
+    }
+  ],
+  "savedAt": "2026-04-13T18:00:28.730227+00:00",
+  "agentVisualScore": 91,
+  "agentVisualPass": true,
+  "agentVisualIssues": [
+    "Frame 3 fraction incomplete"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "A stem-and-leaf plot is a quick way to display a list of numbers while keeping the original data visible in the picture.",
+    "The stem is usually the leading digit or digits, written once in a column on the left side of a vertical line.",
+    "Each leaf is the trailing digit, written to the right of the line, and it represents one actual data value when you read stem then leaf together.",
+    "Leaves are often ordered from smallest to largest on each row, which makes patterns, clusters, and gaps easy to spot at a glance.",
+    "For example, a stem of five with leaves three, seven, and nine stands for the numbers fifty-three, fifty-seven, and fifty-nine.",
+    "Stem-and-leaf plots work best when you have many values that share the same first digits, so the left column does not grow too long.",
+    "Unlike a histogram, you can recover every original number from the plot, which is helpful for small classroom data sets and quick checks.",
+    "Back-to-back stem plots compare two groups by sharing one stem column and putting one group's leaves on each side.",
+    "Choosing whether the stem is the tens digit or something else is a judgment call: match the level of detail your audience needs.",
+    "In short: stems group the tens place on the left, leaves show the ones on the right, and reading across rebuilds each score."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

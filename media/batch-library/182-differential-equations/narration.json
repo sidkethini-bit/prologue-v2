@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "A planar system of ordinary differential equations defines a vector field: each state x1 x2 carries a velocity arrow for its derivatives.",
+    "The textbook rotation example x1 prime equals minus x2 and x2 prime equals x1 produces circular flow around the origin.",
+    "We draw many small gray arrows sampled on a grid so the whole plane shows how coupled variables push states simultaneously.",
+    "A highlighted yellow trajectory follows the field tangent everywhere, closing into a near circle for this linear skew symmetric system.",
+    "Equilibria occur where both component rates vanish simultaneously, often pinpointing centers, saddles, or spirals after linearization.",
+    "The Jacobian matrix at a fixed point predicts local geometry: eigenvalues distinguish rotation from expansion and contraction.",
+    "Nullclines where each rate separately equals zero carve the plane into regions with consistent northeast or southwest drift.",
+    "Coupled biology and circuit models reuse this picture whenever two interacting stocks evolve together in time.",
+    "Following one trajectory connects the abstract field to a concrete time evolution without plotting both variables separately against t.",
+    "Trajectories thread the coupled vector field, turning a system into geometry you can scan at a glance."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

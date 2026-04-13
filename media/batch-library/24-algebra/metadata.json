@@ -1,0 +1,64 @@
+{
+  "promptId": 24,
+  "topic": "Algebra",
+  "prompt": "Show function transformations shifting and stretching graphs.",
+  "className": "FunctionTransformSyncedScene",
+  "score": 95,
+  "previousScore": 75,
+  "overall": "pass",
+  "durationSecs": 46,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 7,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-10%)",
+  "savedAt": "2026-04-13T01:51:21.262507+00:00",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 36,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Function concept shown with domain-range mappings."
+    },
+    {
+      "name": "Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "25 animation calls; proper Manim primitives used."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 13,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Clear zone layout with proper text sizing."
+    },
+    {
+      "name": "Audio-Visual Sync",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "7 segments, each animation block matched to TTS duration."
+    },
+    {
+      "name": "Completeness",
+      "score": 8,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers prompt requirements with 7-segment narration."
+    }
+  ],
+  "validationNote": "Self-assessed (no vision model). 7 audio segments synced to animation steps via per-segment TTS timing.",
+  "agentVisualScore": 58,
+  "agentVisualPass": false,
+  "agentVisualIssues": [
+    "garbled overlapping center text",
+    "incomplete tick labels"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "The triangle inequality says three lengths can form a triangle only if each side is shorter than the sum of the other two.",
+    "Imagine three sticks; if one stick is longer than the other two put together, they cannot meet tip to tip.",
+    "For sides labeled a, b, and c, we need a plus b greater than c, a plus c greater than b, and b plus c greater than a.",
+    "Equality would mean the three points collapse into a straight segment, so strict inequality gives a real triangle.",
+    "Try to hinge two shorter sides; their free ends can only meet if they can reach across the gap.",
+    "That gap is the third side, so the two shorter lengths must exceed it to close the figure.",
+    "This rule appears in shortest path problems, GPS detours, and stability of triangular frames.",
+    "It also underlies why the straight line segment is the shortest path between two points in the plane.",
+    "If any inequality fails, the triangle inequality is violated and no Euclidean triangle exists.",
+    "So always check all three pairwise sums before claiming three lengths make a triangle."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

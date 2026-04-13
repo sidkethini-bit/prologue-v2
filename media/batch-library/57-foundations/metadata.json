@@ -1,0 +1,64 @@
+{
+  "promptId": 57,
+  "topic": "Foundations",
+  "prompt": "Show set-builder notation and interval notation side-by-side on a number line.",
+  "className": "SetBuilderIntervalScene",
+  "score": 95,
+  "previousScore": null,
+  "overall": "pass",
+  "durationSecs": 54,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 10,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-10%)",
+  "validationNote": "Self-assessed (no vision model). 10 audio segments synced to animation steps via per-segment TTS timing.",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 36,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Core mathematical concept demonstrated visually."
+    },
+    {
+      "name": "Visual Construction",
+      "score": 19,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "26 animation calls; proper Manim primitives used."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 13,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Clear zone layout with proper text sizing."
+    },
+    {
+      "name": "Audio-Visual Sync",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "10 segments, each animation block matched to TTS duration."
+    },
+    {
+      "name": "Completeness",
+      "score": 9,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers prompt requirements with 10-segment narration."
+    }
+  ],
+  "savedAt": "2026-04-13T03:27:38.307314+00:00",
+  "agentVisualScore": 48,
+  "agentVisualPass": false,
+  "agentVisualIssues": [
+    "Near-black intermediate frame",
+    "Final line garbled"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "A unit rate tells you how much of one quantity goes with a single unit of another, like dollars per one pound or miles per one hour.",
+    "Start from any ratio that compares two measurements, such as six dollars for two pounds of fruit at a farmer's market.",
+    "To find the unit rate, divide both parts of the ratio so the second quantity becomes one. Here, divide dollars and pounds by two.",
+    "That gives three dollars per one pound. The word per reminds you the denominator is a single unit of the second quantity.",
+    "Unit rates make comparisons fair. You can line up different deals by rewriting each as price per one item, then pick the smaller number.",
+    "The same idea works for speed: if you travel one hundred fifty miles in three hours, divide by three to get fifty miles per one hour.",
+    "Always watch units. A rate is not just a naked number; it carries meaning from the labels you attach, like dollars per pound.",
+    "Tables and double number lines can show the scaling step visually as you shrink the second quantity down to one.",
+    "If a context is discrete, like buying whole bags, you might still compute a per-one rate for planning even when you cannot buy a fraction.",
+    "Remember: divide until the second quantity is one, keep the units in the answer, and compare unit rates to judge the better deal."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

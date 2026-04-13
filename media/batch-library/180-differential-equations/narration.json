@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "The Laplace transform turns a time domain ordinary differential equation into an algebraic problem in the complex frequency variable s.",
+    "We begin with a linear equation with constant coefficients driven by g of t on the right, typical of circuits and controls homework.",
+    "Applying the transform replaces derivatives with polynomials in s multiplied by Y of s, while initial conditions inject constant terms automatically.",
+    "Derivative rules like L of y prime equals s Y minus y of zero encode jumps and slopes without re-solving the whole history each time.",
+    "After clearing denominators, algebra in s isolates Y as a rational expression ready for partial fractions or table lookups.",
+    "Initial conditions sit inside the transformed equation, so you do not bolt them on at the end as an afterthought.",
+    "Steps and impulses become exponential shifts in s domain, which matches how engineers think about delayed inputs.",
+    "Poles of Y predict exponential and sinusoidal modes in the inverse transform, linking stability to denominator roots.",
+    "The arrow from t to s is reversible through the inverse Laplace map once algebra is finished.",
+    "An ordinary differential equation in t becomes algebra in s, then inversion reconstructs the time signal with ICs baked in."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

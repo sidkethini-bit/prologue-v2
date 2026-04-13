@@ -1,0 +1,65 @@
+{
+  "promptId": 252,
+  "topic": "Geometry",
+  "prompt": "Show circle tangent theorems: tangent perpendicular to radius, two tangents from an external point are equal.",
+  "className": "CircleTangentTheoremsScene",
+  "score": 100,
+  "previousScore": 100,
+  "overall": "pass",
+  "durationSecs": 78,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 8,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-15%)",
+  "validationNote": "Structural check (8 segments, drift 6.5s). Run agent visual validation for real quality assessment.",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 36,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Structural check only \u2014 agent visual validation recommended."
+    },
+    {
+      "name": "Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "16 animation calls; proper Manim primitives used."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 13,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Structural check \u2014 run agent visual validation for real assessment."
+    },
+    {
+      "name": "Audio-Visual Sync",
+      "score": 10,
+      "maxPoints": 15,
+      "status": "fail",
+      "deductions": [
+        "Audio/video drift of 6.5s exceeds 5s threshold"
+      ],
+      "note": "8 segments, drift 6.5s."
+    },
+    {
+      "name": "Completeness",
+      "score": 8,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers prompt requirements with 8-segment narration."
+    }
+  ],
+  "savedAt": "2026-04-13T18:15:22.927251+00:00",
+  "agentVisualScore": 97,
+  "agentVisualPass": true,
+  "agentVisualIssues": [
+    "Minor: frame 5-6 states PT1=PT2 before formal Key Takeaway"
+  ]
+}

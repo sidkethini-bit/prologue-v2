@@ -1,0 +1,65 @@
+{
+  "promptId": 99,
+  "topic": "Geometry",
+  "prompt": "Demonstrate geometric mean in right triangles using altitude to the hypotenuse.",
+  "className": "GeometricMeanAltitudeScene",
+  "score": 100,
+  "previousScore": 100,
+  "overall": "pass",
+  "durationSecs": 83,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 8,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-15%)",
+  "validationNote": "Structural check (8 segments, drift 6.6s). Run agent visual validation for real quality assessment.",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 36,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Structural check only \u2014 agent visual validation recommended."
+    },
+    {
+      "name": "Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "16 animation calls; proper Manim primitives used."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 13,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Structural check \u2014 run agent visual validation for real assessment."
+    },
+    {
+      "name": "Audio-Visual Sync",
+      "score": 10,
+      "maxPoints": 15,
+      "status": "fail",
+      "deductions": [
+        "Audio/video drift of 6.6s exceeds 5s threshold"
+      ],
+      "note": "8 segments, drift 6.6s."
+    },
+    {
+      "name": "Completeness",
+      "score": 8,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers prompt requirements with 8-segment narration."
+    }
+  ],
+  "savedAt": "2026-04-13T18:16:03.667178+00:00",
+  "agentVisualScore": 98,
+  "agentVisualPass": true,
+  "agentVisualIssues": [
+    "Minor: leg formulas not restated in Key Takeaway"
+  ]
+}

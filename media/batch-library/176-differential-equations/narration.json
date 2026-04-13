@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "The prototype for exponential growth and decay is d P over d t equals k times P, a rate proportional to the current amount.",
+    "Positive k feeds runaway growth while negative k drives decay; the same structure models populations, isotopes, and RC circuits alike.",
+    "On the time axis we overlay a rising green curve for growth and a falling red curve for decay to compare shapes in one frame.",
+    "The green branch climbs faster as P grows because the rate scales with population, creating the classic J curve of unchecked increase.",
+    "The red branch shows radioactive decay or cooling toward zero, with slope magnitude shrinking as the remaining amount shrinks.",
+    "Scaling the initial condition stretches the curves vertically without changing the exponential character of the solution family.",
+    "The constant k sets the time scale: larger magnitude k means faster doubling or faster e folding depending on its sign.",
+    "Semi log plots straighten pure exponentials into lines, which is a quick experimental test for proportionality models.",
+    "Applications range from biology and chemistry to finance whenever net change is proportional to the current state.",
+    "Same ordinary differential equation, opposite signs: growth amplifies while decay drains, unified by one exponential template."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

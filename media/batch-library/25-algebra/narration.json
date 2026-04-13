@@ -1,0 +1,19 @@
+{
+  "segments": [
+    "Inverse functions swap inputs and outputs so each operation undoes the other.",
+    "On a graph, that swap is the same as reflecting the curve across the line y equals x.",
+    "We need a one-to-one function so the inverse is also a function.",
+    "For example, take y equals x squared, but only for x greater than or equal to zero.",
+    "Draw the diagonal y equals x: it is the mirror where points and their reflections meet.",
+    "The inverse graph is the square root curve, the mirror image across that line.",
+    "So inverses pair with reflection across y equals x, once the domain is restricted."
+  ],
+  "silence_after": {
+    "0": 0.55,
+    "1": 0.55,
+    "2": 0.55,
+    "3": 0.55,
+    "4": 0.55,
+    "5": 0.6
+  }
+}

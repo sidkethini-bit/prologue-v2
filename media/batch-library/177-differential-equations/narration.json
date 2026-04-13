@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "A simple harmonic oscillator in first order form tracks position x and velocity v, giving a planar system whose flows are closed loops.",
+    "The equations x prime equals v and v prime equals minus omega squared x tie acceleration back to displacement with constant stiffness.",
+    "In the phase plane with x horizontal and v vertical, trajectories become nested ellipses when energy stays conserved in the ideal model.",
+    "Each ellipse corresponds to a fixed energy shell: the particle cycles between maximum displacement and maximum speed without spiraling.",
+    "A second smaller ellipse shows another amplitude; both orbits circulate clockwise or counterclockwise depending on our sign convention.",
+    "The center at the origin is neutrally stable: nearby orbits stay nearby but do not collapse, unlike damped spirals.",
+    "Eigenvalues are purely imaginary for the undamped linearization, predicting periodic motion rather than exponential modes.",
+    "Adding damping later would tilt those ellipses into inward spirals, stealing energy and shrinking amplitude over time.",
+    "Phase portraits compress time evolution into geometry, revealing stability and periodicity faster than raw time plots alone.",
+    "Simple harmonic motion lives on nested ellipses in the x comma v plane, encoding energy and phase in a single closed curve."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

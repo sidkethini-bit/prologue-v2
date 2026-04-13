@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "Probability measures how likely an event is. For a fair die, we assume every face is equally likely when it is rolled once.",
+    "The sample space is the list of all possible outcomes. A standard die has six outcomes: one, two, three, four, five, and six.",
+    "An event is a subset we care about, like rolling an even number. The favorable outcomes are the ones that make the event happen.",
+    "To find probability in this equally likely model, count favorable outcomes and divide by the total number of outcomes in the sample space.",
+    "For example, the even faces are two, four, and six. That is three favorable outcomes out of six equally likely faces.",
+    "So the probability of an even roll is three sixths, which simplifies to one half, often written as zero point five.",
+    "Rolling two dice and summing adds more outcomes. The sample space is larger, so you must count ordered pairs or a careful table.",
+    "Always check that you are not double-counting and that every outcome you list is equally likely before you use the ratio formula.",
+    "If the die were unfair, the same counting idea can fail; then you would need different weights or experiments to estimate chance.",
+    "Core idea: probability equals favorable count divided by total count when every outcome in the sample space is equally likely."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "segments": [
+    "A rectangular prism is a box made from three pairs of identical rectangles.",
+    "Surface area is the total area of all faces you could paint on the outside.",
+    "Unfolding the box lays those six faces flat in a net without overlap.",
+    "Opposite faces of the prism match in size: top and bottom, front and back, left and right.",
+    "Each rectangle contributes length times width to the running total.",
+    "The net shows why we count every face once even though some look separated on paper.",
+    "If the prism is L by W by H, you can pair areas as two LW plus two LH plus two WH.",
+    "Spreading the faces helps you see there are exactly six rectangles, not more and not fewer.",
+    "Folding the net mentally checks that edges line up back into a closed solid.",
+    "Total surface area is the sum of those six rectangular pieces laid out in the net."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65,
+    "9": 0.65
+  }
+}

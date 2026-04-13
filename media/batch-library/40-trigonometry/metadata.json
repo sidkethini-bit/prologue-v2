@@ -1,0 +1,64 @@
+{
+  "promptId": 40,
+  "topic": "Trigonometry",
+  "prompt": "Show law of sines using triangle scaling.",
+  "className": "LawOfSinesScaledSyncedScene",
+  "score": 95,
+  "previousScore": null,
+  "overall": "pass",
+  "durationSecs": 78,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 10,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-10%)",
+  "savedAt": "2026-04-13T02:05:19.419225+00:00",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 36,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Triangle properties and relationships shown."
+    },
+    {
+      "name": "Visual Construction",
+      "score": 19,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "26 animation calls; proper Manim primitives used."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 13,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Clear zone layout with proper text sizing."
+    },
+    {
+      "name": "Audio-Visual Sync",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "10 segments, each animation block matched to TTS duration."
+    },
+    {
+      "name": "Completeness",
+      "score": 9,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers prompt requirements with 10-segment narration."
+    }
+  ],
+  "validationNote": "Self-assessed (no vision model). 10 audio segments synced to animation steps via per-segment TTS timing.",
+  "agentVisualScore": 71,
+  "agentVisualPass": false,
+  "agentVisualIssues": [
+    "Bottom caption clipped",
+    "Side labels very small"
+  ]
+}

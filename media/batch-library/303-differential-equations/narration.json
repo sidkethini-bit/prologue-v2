@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "Logistic growth adds competition to exponential instincts, giving d P over d t equals r P times one minus P over K with carrying capacity K.",
+    "Early time behaves nearly exponential while P is tiny compared to K, because the crowding term is negligible then.",
+    "The S shaped curve bends as P grows, slowing the net rate because the factor one minus P over K shrinks toward zero.",
+    "A dashed horizontal line marks K, the stable ceiling where growth stalls as the population bumps into resource limits.",
+    "In the middle regime curvature competition is visible: the graph is neither straight exponential nor flat saturation yet.",
+    "Late time shows saturation as P approaches K from below, with slope tapering to zero in the standard stable case.",
+    "Indicating the blue trace highlights the inflection where growth is fastest before crowding dominates completely.",
+    "The trivial equilibrium at zero is unstable for positive r while K attracts positive initial data in the basic model.",
+    "Harvesting, delays, and stochasticity extend the story, but the core S curve comes from quadratic nonlinearity in the rate.",
+    "The logistic S curve shows how carrying capacity tames pure exponential growth with a gentle ceiling."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

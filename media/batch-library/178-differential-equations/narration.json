@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "Linear ordinary differential equations obey superposition: combinations of solutions to the associated homogeneous problem remain solutions.",
+    "We write the operator as L of y equals f, emphasizing linearity so sums and scalars pass through L without interaction terms.",
+    "The blue sine wave depicts one particular periodic response while the green curve shows a higher frequency particular solution.",
+    "Adding those particular graphs yields the gold trace, illustrating how responses add when forcing terms add in the equation.",
+    "Homogeneous solutions still carry their own constants, so the full general solution pairs complementary pieces with any particular sum.",
+    "Fourier series and Laplace methods quietly rely on the same linearity, breaking inputs into pieces and recombining outputs.",
+    "Nonlinear equations break naive adding because cross terms appear, so superposition is a special gift of linearity only.",
+    "The combined gold curve is not obvious from either piece alone, showing interference and beating visible in the sum.",
+    "Engineers stack modal responses under linear assumptions, trusting that each excitation channel can be analyzed separately.",
+    "Particular solutions add when forcing adds, provided the differential operator stays linear end to end."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

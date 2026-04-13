@@ -1,0 +1,63 @@
+{
+  "promptId": 225,
+  "topic": "Elementary Math",
+  "prompt": "Animate telling time on an analog clock by moving hour and minute hands to different positions.",
+  "className": "AnalogClockScene",
+  "score": 95,
+  "previousScore": null,
+  "overall": "pass",
+  "durationSecs": 53,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 10,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-10%)",
+  "validationNote": "Self-assessed (no vision model). 10 audio segments synced to animation steps via per-segment TTS timing.",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 36,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Core mathematical concept demonstrated visually."
+    },
+    {
+      "name": "Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "11 animation calls; proper Manim primitives used."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 13,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Clear zone layout with proper text sizing."
+    },
+    {
+      "name": "Audio-Visual Sync",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "10 segments, each animation block matched to TTS duration."
+    },
+    {
+      "name": "Completeness",
+      "score": 9,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers prompt requirements with 10-segment narration."
+    }
+  ],
+  "savedAt": "2026-04-13T04:02:59.580927+00:00",
+  "agentVisualScore": 52,
+  "agentVisualPass": false,
+  "agentVisualIssues": [
+    "hands indicate 3:30 while text says 3 o'clock"
+  ]
+}

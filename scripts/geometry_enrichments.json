@@ -1,0 +1,176 @@
+{
+  "26": {
+    "guidance": "Build three squares on the sides of a right triangle (a, b, c). The square on the hypotenuse (c) must be opposite the right angle. Show that rearranging the two smaller squares' pieces exactly fills the larger square. Use a concrete example like 3-4-5. Label each square with its area (9, 16, 25). PITFALL: The inner square in rearrangement proofs must have side length |b-a|, not arbitrary."
+  },
+  "27": {
+    "guidance": "Show two triangles side-by-side: a small original and a scaled copy. Both triangles must be visible simultaneously. Label corresponding sides with proportional ratios (e.g., 3:6 = 4:8 = 5:10). Show corresponding angles are equal with matching arc marks. Use AA, SAS, or SSS similarity criteria. FadeOut old labels before showing new ones to prevent text overlap."
+  },
+  "28": {
+    "guidance": "Draw a circle with center point O labeled. Show radius as a segment from O to the circle, diameter as a segment through O touching both sides (diameter = 2r). Show a minor arc and major arc with different colors. Label arc length formula s = r*theta. All labels must use .next_to() positioning to avoid overlapping the circle. FadeOut each demonstration before showing the next."
+  },
+  "29": {
+    "guidance": "Cut a circle into an even number of wedges (at least 8). Rearrange them into a shape approaching a rectangle with width pi*r and height r, giving area = pi*r^2. Each slice must be clearly separated before rearranging. Labels must not overlap the slices. Scale text to 0.65 if formulas are long."
+  },
+  "30": {
+    "guidance": "Show circular disks stacking vertically to form a cylinder. Label radius r on the base circle and height h on the side. Derive Volume = pi*r^2*h = (base area) * height. Use a concrete example (r=2, h=5, V=20pi). All formulas must be positioned below or beside the cylinder, never overlapping it."
+  },
+  "31": {
+    "guidance": "Show the flat net of a cube (6 squares in a cross pattern), then fold it into a 3D cube. Also show a triangular prism net folding. Each face of the net should be clearly labeled. Use sufficiently large shapes (scale >= 0.8) so details are visible. Ensure all text is at least font_size=28."
+  },
+  "32": {
+    "guidance": "Show a triangle on a coordinate grid. For translation: slide it by a vector, showing the vector arrow. For reflection: reflect across a line (e.g., y-axis), ensuring the reflected shape is a mirror image (if original has vertices going clockwise, reflection goes counterclockwise). For rotation: rotate around a point by a given angle. PITFALL: Reflection must flip orientation, not just translate."
+  },
+  "33": {
+    "guidance": "Plot two points P1(x1,y1) and P2(x2,y2) on a coordinate plane. Draw horizontal and vertical legs forming a right triangle. Label the horizontal leg |x2-x1| and vertical leg |y2-y1|. Apply Pythagorean theorem to get d = sqrt((x2-x1)^2 + (y2-y1)^2). Use a concrete example like (1,2) to (4,6). Position formula below the graph, not overlapping axis labels."
+  },
+  "34": {
+    "guidance": "Show a double-napped cone. Slice it at different angles to produce: circle (horizontal cut), ellipse (angled cut less steep than the slant), parabola (cut parallel to the slant edge), hyperbola (cut steeper than the slant, hitting both naps). CRITICAL: Each label must match the actual cross-section shape shown. An ellipse is NOT a hyperbola. Color-code each section differently."
+  },
+  "35": {
+    "guidance": "Plot two points A(x1,y1) and B(x2,y2) on a coordinate plane with labeled axes. Show the midpoint M = ((x1+x2)/2, (y1+y2)/2) appearing between them. Draw segments AM and MB showing they are equal length. Use a concrete example like A(1,2), B(5,6), M(3,4). Position formula to the side of the graph, not overlapping axis tick labels."
+  },
+  "88": {
+    "guidance": "Complementary: two angles summing to 90 degrees (show them fitting into a right angle). Supplementary: two angles summing to 180 degrees (forming a straight line). Vertical: two pairs of opposite angles formed by intersecting lines are equal. Label each angle clearly with its degree measure. Use GOLD title at top. Angle labels must be large enough to read (font_size >= 28)."
+  },
+  "89": {
+    "guidance": "Draw two horizontal parallel lines with a diagonal transversal crossing both. Label all 8 angles formed. Highlight alternate interior angles in the same color to show they are equal. Then highlight corresponding angles. FadeOut previous highlights before showing new angle pairs. Position labels outside the angles, not overlapping the lines."
+  },
+  "90": {
+    "guidance": "For each test: show two separate triangles with the matching parts highlighted (equal sides with tick marks, equal angles with arc marks). Then slide/rotate one triangle onto the other to show perfect overlap. Use FadeOut/FadeIn between tests, NOT Transform, to avoid ghosting artifacts. Show at least SSS, SAS, and ASA."
+  },
+  "91": {
+    "guidance": "Draw a circle with center O. Show a central angle (vertex at O) and an inscribed angle (vertex on the circle) that intercept the same arc. The inscribed angle must be exactly half the central angle. Use a concrete example: central = 80 degrees, inscribed = 40 degrees. Label degrees clearly, positioned outside the arcs to avoid overlap."
+  },
+  "92": {
+    "guidance": "Draw a circle with radius r. Sweep a radius through angle theta (in radians) to create a sector. Show arc length = r*theta and sector area = (1/2)*r^2*theta. Use a concrete example (r=3, theta=pi/3). Position formulas to the side of the circle, not overlapping it."
+  },
+  "93": {
+    "guidance": "Draw a rectangular box with labeled dimensions l, w, h. Unfold it flat showing all 6 rectangular faces. Label each face's area (l*w, l*h, w*h, each appearing twice). Total SA = 2(lw + lh + wh). Use concrete dimensions (e.g., 4x3x2). Position subtitles below the figure, not overlapping the faces."
+  },
+  "94": {
+    "guidance": "For cone: horizontal slice = circle, angled slice = ellipse. For sphere: any slice = circle. For cylinder: horizontal = circle, angled = ellipse. Show each solid being sliced and label the resulting cross-section shape. Each solid must be clearly shown and labeled before slicing."
+  },
+  "95": {
+    "guidance": "Plot four vertices on a coordinate plane with correctly labeled axes (positive and negative values must be accurate). Compute midpoints of each side. Connect midpoints to form a new quadrilateral. Show it is a parallelogram by proving opposite sides have equal slopes. CRITICAL: Axis labels must show correct values, especially negative numbers."
+  },
+  "96": {
+    "guidance": "Demonstrate that equilateral triangles, squares, and regular hexagons can tile the plane without gaps or overlaps. Show tiles fitting together edge-to-edge with no gaps between them. CRITICAL: Tiles must not overlap each other. Use different colors for adjacent tiles. Show that regular pentagons CANNOT tessellate (optional contrast)."
+  },
+  "97": {
+    "guidance": "Use a simple polyhedron like a cube (V=8, E=12, F=6, check: 8-12+6=2) or tetrahedron (V=4, E=6, F=4, check: 4-6+4=2). Highlight and count each element one by one. Display the running count. Position counts beside the wireframe, not overlapping the edges."
+  },
+  "98": {
+    "guidance": "Show the locus of points equidistant from a point (focus) and a line (directrix) forming a parabola. Draw a focus point and a horizontal directrix line. Plot several points that are equidistant from both, showing the distance lines. Connect these points to trace a parabola. Use GOLD title at top of screen."
+  },
+  "99": {
+    "guidance": "Draw right triangle ABC with the right angle at C. Drop altitude CD to hypotenuse AB. Label segments AD=p, DB=q, CD=h. Show that h = sqrt(p*q) (geometric mean). Also show a = sqrt(p*c) and b = sqrt(q*c) where c = p+q. Place the right-angle marker at C, NOT at D. Use GOLD title at top."
+  },
+  "251": {
+    "guidance": "Draw isosceles triangle with two equal sides marked with tick marks. Show the two-column format: Statements on left, Reasons on right. Steps: (1) Given AB=AC, (2) Draw median/altitude from A to BC, (3) Triangles ABD and ACD are congruent by SSS, (4) Therefore angle B = angle C. Use GOLD title. FadeOut construction lines before showing next step."
+  },
+  "252": {
+    "guidance": "Draw a circle with a tangent line touching at point T. Draw radius OT and show the 90-degree angle between them with a square marker. Then show an external point P with two tangent lines to the circle: PT1 and PT2. Show PT1 = PT2 with equal-length marks. Use GOLD title at top."
+  },
+  "253": {
+    "guidance": "For secant-tangent: angle = (1/2)|arc1 - arc2|. For two secants from external point: angle = (1/2)|far arc - near arc|. Draw clear diagrams with labeled arcs and angles. Use a concrete numerical example. Show the formula and verify with the numbers. End with a key takeaway summary. Use high-contrast text (WHITE or YELLOW on dark background)."
+  },
+  "254": {
+    "guidance": "Show a center of dilation O and a triangle. Draw rays from O through each vertex. Scale factor k>1 enlarges (vertices move away from O), 0<k<1 shrinks (vertices move toward O). Show the original and dilated triangle simultaneously with dashed guide rays. Use GOLD title positioned at top edge (zone A), not centered."
+  },
+  "255": {
+    "guidance": "Example: a circular dartboard inside a square. P(hitting circle) = pi*r^2 / (2r)^2 = pi/4 \u2248 0.785. Show random points landing on the board, some inside the circle, some outside. Count the ratio. Use GOLD title at top of screen."
+  },
+  "256": {
+    "guidance": "Draw a right triangle with the right-angle marker at one vertex and angle theta at a DIFFERENT acute vertex. CRITICAL: theta must NOT be at the 90-degree angle. Label sides RELATIVE TO THETA: opposite = side across from theta, adjacent = side next to theta that is NOT the hypotenuse, hypotenuse = side opposite the right angle (always the longest). Show sin(theta)=opp/hyp, cos(theta)=adj/hyp, tan(theta)=opp/adj. Use concrete values (e.g., 3-4-5 triangle)."
+  },
+  "257": {
+    "guidance": "For intersecting chords: PA*PB = PC*PD. For two secants from external point: PA*PB = PC*PD. For tangent-secant: PT^2 = PA*PB. Label all segment endpoints clearly. Use concrete numerical values to verify each equation. Use GOLD title. End with a key takeaway."
+  },
+  "258": {
+    "guidance": "Draw a triangle with sides a, b, c. Show all three inequalities: a+b>c, a+c>b, b+c>a. Then show a counterexample where a+b=c (degenerate flat triangle) or a+b<c (impossible). Use concrete numbers (e.g., 3,4,5 works; 1,2,5 fails). Show the failing case with sides that cannot close into a triangle."
+  },
+  "259": {
+    "guidance": "Draw triangle ABC. Bisect angle A, meeting BC at point D. Show that BD/DC = AB/AC. Use concrete values: e.g., AB=6, AC=4, so BD/DC = 6/4 = 3/2. Draw the bisector ray clearly. Label all segments. CRITICAL: Ensure frame 8 has visible content (a takeaway slide), not blank."
+  },
+  "260": {
+    "guidance": "Show a hemisphere, a cylinder (r, h=r), and a cone (r, h=r) side by side. At each height, the hemisphere cross-section + cone cross-section = cylinder cross-section. Therefore V_hemisphere = V_cylinder - V_cone = pi*r^2*r - (1/3)*pi*r^2*r = (2/3)*pi*r^3, so V_sphere = (4/3)*pi*r^3. Use GOLD title at top."
+  },
+  "412": {
+    "guidance": "Show a dot for a point (label it P), a line with arrows on both ends extending beyond the screen (label it with two points and the line symbol), and a shaded parallelogram-like region for a plane. Each concept should be shown one at a time with FadeOut before the next. Position labels using .next_to() to prevent overlapping the shapes."
+  },
+  "413": {
+    "guidance": "Show a line segment AB with solid dots at both endpoints. Then show a ray from A through B with a solid dot at A and an arrow at B extending infinitely. Contrast with a full line extending infinitely in both directions. Label each clearly. Use FadeOut between demonstrations. Ensure all text is legible (font_size >= 28, no garbled/corrupted text)."
+  },
+  "414": {
+    "guidance": "Draw two lines intersecting at right angles. Place a small square symbol at the intersection to indicate 90 degrees. Label the angle as 90 degrees. Show that perpendicular lines form four 90-degree angles. Use GOLD title at top of screen (zone A), not teal or centered."
+  },
+  "415": {
+    "guidance": "Show six triangles total in two groups. By sides: equilateral (all sides equal with tick marks), isosceles (two sides equal), scalene (no sides equal). By angles: acute (all angles < 90), right (one angle = 90 with square marker), obtuse (one angle > 90). CRITICAL: Show all six types, including the acute triangle. Label each type clearly."
+  },
+  "416": {
+    "guidance": "For 45-45-90: legs MUST be equal length, hypotenuse = leg * sqrt(2). Use ratio 1:1:sqrt(2). For 30-60-90: sides are in ratio 1 : sqrt(3) : 2. The shortest side (1) is opposite the 30-degree angle, the medium side (sqrt(3)) is opposite 60 degrees, the longest side (2) is the hypotenuse opposite 90 degrees. CRITICAL: In 45-45-90, BOTH legs must visually be the same length. Label angles at the correct vertices."
+  },
+  "417": {
+    "guidance": "Show each shape one at a time with labeled properties: parallelogram (opposite sides parallel and equal), rectangle (all right angles), rhombus (all sides equal), SQUARE (all sides equal AND all right angles), trapezoid (exactly one pair of parallel sides). CRITICAL: Must include the square as a separate step. Use GOLD title at top."
+  },
+  "418": {
+    "guidance": "Show regular polygons from triangle to dodecagon and their interior angle sums using the (n-2)*180 formula. CRITICAL: When displaying the formula for a polygon, the n in the formula MUST equal the number of sides of the polygon being shown. Triangle: n=3, sum=180. Square: n=4, sum=360. Pentagon: n=5, sum=540. Each polygon must be displayed alongside its matching formula. Never show n=3 next to a 4-sided shape."
+  },
+  "419": {
+    "guidance": "Use a single regular polygon (e.g., a pentagon with 5 sides). At each vertex, extend one side to form the exterior angle. Show each exterior angle being measured. Collect all exterior angles and show them fitting together to make 360 degrees. CRITICAL: The polygon described in narration must match the polygon drawn. If narration says triangle, draw a triangle."
+  },
+  "420": {
+    "guidance": "Draw a circle with center O. Show a chord AB. Draw the perpendicular from O to AB, showing it bisects the chord. Then show two equal-length chords and demonstrate they are the same distance from the center. All labels and closing text must be clean, legible, and not garbled."
+  },
+  "421": {
+    "guidance": "Demonstrate the volume of prisms and pyramids: prism = base area times height, pyramid = (1/3) base area times height. Show a rectangular prism and a pyramid with the same base and height side by side. Pour or stack unit cubes to show the pyramid holds one-third the volume. Use concrete numbers (e.g., base area = 6, height = 4, prism V=24, pyramid V=8). Use GOLD title at top."
+  },
+  "422": {
+    "guidance": "Show the medians of a triangle all meeting at the centroid which divides each median in ratio 2:1. Draw a triangle with vertices A, B, C. Find midpoints of each side. Draw all three medians. They intersect at centroid G. Label the 2:1 ratio on each median (AG:GD = 2:1). CRITICAL: Use .next_to() for labels and FadeOut intermediate steps to prevent heavy text overlap."
+  },
+  "423": {
+    "guidance": "Draw an ACUTE triangle (all angles < 90). Drop a perpendicular from each vertex to the opposite side. These three altitudes meet at the orthocenter H, which is inside an acute triangle. Mark each right angle with a square symbol. CRITICAL: The triangle drawn must match the type described in narration. If narration says right triangle, draw a right triangle; if acute, draw acute."
+  },
+  "424": {
+    "guidance": "Draw a triangle with labeled vertices A, B, C. Construct perpendicular bisectors of each side. They meet at circumcenter O. Draw the circumscribed circle passing through all three vertices. Show OA = OB = OC with equal-length marks. Label all vertices."
+  },
+  "425": {
+    "guidance": "Draw a triangle ABC. Bisect each angle. The three bisectors meet at the incenter I. The inscribed circle (incircle) has center I and radius r = triangle area / semi-perimeter. CRITICAL: The incircle must be tangent to ALL three sides of the triangle (touching each side at exactly one point). Compute r from actual triangle dimensions, do not guess."
+  },
+  "426": {
+    "guidance": "Plot two points P1(x1,y1,z1) and P2(x2,y2,z2) in 3D space. Show the right-angled path: horizontal leg dx, depth leg dy, vertical leg dz. Apply Pythagorean theorem twice: first in the base plane, then up to 3D. d = sqrt(dx^2 + dy^2 + dz^2). Use GOLD title at top."
+  },
+  "427": {
+    "guidance": "Draw a road or railroad tracks receding into the distance. Show that lines that are parallel in reality converge to a single vanishing point on the horizon line. Label the horizon line and vanishing point clearly. The VP should be placed at a natural position on the horizon."
+  },
+  "428": {
+    "guidance": "Draw a coordinate plane. Show a position vector from origin to point A. Show a displacement vector from A to B. Demonstrate vector addition using tip-to-tail method: place vector v's tail at vector u's tip, resultant goes from u's tail to v's tip. Space vectors apart to prevent crowding/overlap."
+  },
+  "429": {
+    "guidance": "Show an equilateral triangle with 3 lines of symmetry and 120-degree rotational symmetry (order 3). Show a square with 4 lines of symmetry and 90-degree rotational symmetry (order 4). Show a regular hexagon with 6 lines of symmetry and 60-degree rotational symmetry (order 6). Use GOLD title at top. Ensure no empty/blank transition frames."
+  },
+  "451": {
+    "guidance": "Draw right triangle ABC with right angle at C. Drop altitude CD to hypotenuse AB. Label vertices A, B, C, D on the figure. Show triangle ACD ~ triangle ABC ~ triangle CBD. Use these similarities to derive a^2 + b^2 = c^2. Use bright colors for the sub-triangles against a dark background to make them visible."
+  },
+  "452": {
+    "guidance": "Draw a right triangle with legs a, b and hypotenuse c. Build squares on EACH side: a^2 on leg a, b^2 on leg b, c^2 on the hypotenuse. CRITICAL: The c^2 square must be built on the HYPOTENUSE (the side opposite the right angle), extending OUTWARD from the triangle. Animate water filling a^2 and b^2, then pouring into c^2 showing it fills exactly. Use concrete values (3-4-5: 9+16=25)."
+  },
+  "453": {
+    "guidance": "Draw a circle with concentric rings of different colors. Peel each ring open into a thin strip. Stack strips by length to form a triangle shape. The outermost ring has circumference 2*pi*r (base), the radius is r (height). Area of triangle = (1/2)*base*height = (1/2)*2*pi*r*r = pi*r^2. Use GOLD title at top, not white centered."
+  },
+  "454": {
+    "guidance": "Start with a triangle inscribed in a circle (n=3), then square (n=4), hexagon (n=6), 12-gon, 24-gon, etc. Show each polygon's area approaching pi*r^2. Display a GOLD title at top. Use the title frame showing the concept name."
+  },
+  "455": {
+    "guidance": "Draw a semicircle of radius r on the x-axis. Show thin vertical disk slices of width dx. Each disk has radius y = sqrt(r^2 - x^2). Volume of each disk = pi*y^2*dx. Integrate from -r to r: V = (4/3)*pi*r^3. Label the x-axis and y-axis. Use GOLD title at top."
+  },
+  "456": {
+    "guidance": "Draw a cylinder with labeled radius r and height h. Unroll the lateral surface into a rectangle: width = circumference = 2*pi*r, height = h. Add two circular ends (each area pi*r^2). Total SA = 2*pi*r*h + 2*pi*r^2. Use a concrete example (r=3, h=5). The unrolled rectangle must be accurately proportioned (width:height = 2*pi*r : h)."
+  },
+  "457": {
+    "guidance": "Place two focal points F1 and F2 on a horizontal line. Show a string of fixed length (> distance F1F2) connecting F1 and F2. Move a pencil point P keeping the string taut, tracing the ellipse. The property: PF1 + PF2 = constant. Label the semi-major axis a and semi-minor axis b. Use high-contrast captions."
+  },
+  "458": {
+    "guidance": "Place a focus point F above a horizontal directrix line. For several points on the parabola, draw a line from the point to F and a perpendicular from the point to the directrix. CRITICAL: These two distances must be visually equal for every point shown. Use dashed lines and label the equal distances. Trace the parabola through these points."
+  }
+}

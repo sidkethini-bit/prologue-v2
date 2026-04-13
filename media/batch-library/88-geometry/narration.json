@@ -1,0 +1,26 @@
+{
+  "segments": [
+    "Two rays that share an endpoint form an angle measured in degrees.",
+    "Complementary angles add up to exactly ninety degrees.",
+    "Rotate one ray while the other stays put; when the pair totals ninety, the angles are complementary.",
+    "Supplementary angles add to one hundred eighty degrees, like a straight line opened flat.",
+    "Spinning a ray through a straight angle shows how supplementary pairs lie on one line.",
+    "When two lines cross, vertical angles sit opposite each other at the intersection.",
+    "Vertical angles are always congruent, no matter how the crossing tilts.",
+    "Complementary means ninety total, supplementary means one eighty total, and vertical means equal across the vertex.",
+    "Rotating rays changes individual measures but keeps these sum and opposite-angle facts.",
+    "Remember: complementary ninety, supplementary one eighty, vertical angles match in pairs."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65,
+    "9": 0.65
+  }
+}

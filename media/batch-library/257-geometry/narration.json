@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "The power of a point measures how a fixed point P interacts with a given circle.",
+    "Draw two chords through P inside the circle, meeting the circle at A, B and C, D.",
+    "Then the product P A times P B equals P C times P D; that common value is the power, here negative in sign convention.",
+    "If P sits outside, replace chords with secants through P cutting the circle at two points each.",
+    "The same product rule holds along each secant from P through the nearer and farther intersection points.",
+    "When one line just kisses the circle, it is a tangent from P with touch point T.",
+    "Then the tangent length squared equals the same power product along any secant through P.",
+    "So chords, secants, and tangents are three pictures of one invariant tied to P and the circle.",
+    "The sign of the power tells whether P is inside, on, or outside the circle in advanced treatments.",
+    "Remember intersecting chords and secants multiply segment lengths consistently from P."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

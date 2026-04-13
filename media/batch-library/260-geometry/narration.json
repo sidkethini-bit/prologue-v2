@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "Cavalieri's principle compares solids by slicing them with parallel planes and matching cross sectional areas.",
+    "Place a sphere inside a right cylinder that has the same radius and height equal to the diameter of the sphere.",
+    "At any height, the sphere's circular slice has the same radius as the cylinder's circular slice.",
+    "Now carve out two cones from the cylinder, one from each flat face, meeting at the center cross section.",
+    "The remaining solid is sometimes called a double napkin ring shape; at each height its annular slice matches the sphere slice.",
+    "Because every matching plane gives equal areas, the sphere volume equals that of the cylinder minus two congruent cones.",
+    "Each cone has volume one third of its enclosing cylinder of the same base and height.",
+    "Putting the pieces together yields the familiar four thirds pi r cubed for the sphere.",
+    "This is the same result as calculus, but the story is purely geometric comparison of slices.",
+    "So sphere, cylinder, and cone volumes line up once you trust equal slices at every level."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

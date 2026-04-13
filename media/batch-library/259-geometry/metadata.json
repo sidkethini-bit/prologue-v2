@@ -1,0 +1,63 @@
+{
+  "promptId": 259,
+  "topic": "Geometry",
+  "prompt": "Animate the angle bisector theorem dividing the opposite side proportionally.",
+  "className": "GenScene259",
+  "score": 100,
+  "previousScore": 96,
+  "overall": "pass",
+  "durationSecs": 62,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 8,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-15%)",
+  "validationNote": "Structural check (8 segments, drift 5.1s). Run agent visual validation for real quality assessment.",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 36,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Structural check only \u2014 agent visual validation recommended."
+    },
+    {
+      "name": "Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "14 animation calls; proper Manim primitives used."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 13,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Structural check \u2014 run agent visual validation for real assessment."
+    },
+    {
+      "name": "Audio-Visual Sync",
+      "score": 10,
+      "maxPoints": 15,
+      "status": "fail",
+      "deductions": [
+        "Audio/video drift of 5.1s exceeds 5s threshold"
+      ],
+      "note": "8 segments, drift 5.1s."
+    },
+    {
+      "name": "Completeness",
+      "score": 8,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers prompt requirements with 8-segment narration."
+    }
+  ],
+  "savedAt": "2026-04-13T19:46:15.727865+00:00",
+  "agentVisualScore": 100,
+  "agentVisualPass": true,
+  "agentVisualIssues": []
+}

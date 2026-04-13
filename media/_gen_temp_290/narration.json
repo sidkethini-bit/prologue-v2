@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "The addition rule for probability counts outcomes in unions without double counting overlap.",
+    "Draw two overlapping circles in a Venn diagram representing events A and B in the same sample space.",
+    "The left-only region is outcomes in A but not B; the right-only region is outcomes in B but not A.",
+    "The lens-shaped overlap is outcomes in both A and B, written A intersect B.",
+    "If we simply add probability of A to probability of B, we count the overlap twice.",
+    "Subtract probability of A intersect B once to restore the correct total for A union B.",
+    "Symbolically, P of A union B equals P of A plus P of B minus P of A intersect B.",
+    "When events are mutually exclusive the overlap is empty, so the correction term drops to zero.",
+    "Visually, disjoint circles touch with no lens, and the sum needs no subtraction adjustment.",
+    "Venn shading makes the inclusion-exclusion step concrete whenever two events can co-occur."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

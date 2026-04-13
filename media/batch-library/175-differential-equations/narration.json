@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "Separation of variables targets equations where dy over dx factors into a function of x divided by a function of y.",
+    "We formally multiply both sides to place all y dependence with dy and all x dependence with dx before integrating either side.",
+    "The middle step rearranges differentials so the left integral only sees y while the right integral only sees x, keeping the bookkeeping honest.",
+    "After integrating, a single constant of integration usually appears once you combine arbitrary constants from both sides cleanly.",
+    "The boxed equality reminds you both antiderivatives must match up to that constant, encoding the family of solutions in one equation.",
+    "Finally we solve for y of x or leave an implicit relation when algebra resists isolating y, which is still a valid description of solutions.",
+    "Watch domain issues: dividing by h of y can lose equilibrium solutions, and logarithms demand positive arguments where they appear.",
+    "Initial data pins the constant C by evaluating the integrated relation at the starting x and y, turning the family into one curve.",
+    "This recipe is the organized opposite of guessing; it is systematic whenever the right factorization is available.",
+    "Separate variables, integrate each side independently, then finish with algebra and careful attention to lost solutions."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

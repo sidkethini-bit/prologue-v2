@@ -1,0 +1,19 @@
+{
+  "segments": [
+    "Shifts and stretches change how a graph sits on the axes, while keeping the same basic shape.",
+    "We start from a parent function, like the parabola y equals x squared.",
+    "Adding outside the function shifts up or down: f of x plus k is a vertical move.",
+    "Replacing x with x minus h shifts left or right: the same curve slides sideways.",
+    "Multiply outside by a positive number a: that stretches or compresses the graph vertically.",
+    "Multiply x inside, as in f of b x: that compresses or stretches the graph horizontally.",
+    "To read a transformed formula, find the parent shape, then track shifts, then stretches."
+  ],
+  "silence_after": {
+    "0": 0.55,
+    "1": 0.55,
+    "2": 0.55,
+    "3": 0.55,
+    "4": 0.55,
+    "5": 0.6
+  }
+}

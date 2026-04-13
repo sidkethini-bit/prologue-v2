@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "A scatter plot shows pairs of measurements as dots in the plane: one variable on the horizontal axis and the other on the vertical axis.",
+    "When both variables tend to increase together, we see positive correlation. The cloud of points slopes upward from left to right.",
+    "When one variable increases while the other decreases, we see negative correlation. The pattern slopes downward instead.",
+    "If points look like a random swarm with no tilt, there may be no linear correlation: knowing one value does not predict the other well.",
+    "Correlation describes a trend in the data, not proof that one variable causes the other; confounding factors can still be hiding.",
+    "Outliers appear as dots far from the main cluster. They can pull your eye and sometimes deserve a second look or a data check.",
+    "You can imagine a best-fit line through a linear-looking cloud. Steeper lines mean a stronger linear relationship in the picture.",
+    "Real data are messy: weak correlation still shows a slight drift, while strong correlation keeps points hugging a line.",
+    "Always label axes with units and a title so a scatter plot stays readable when you share it outside the classroom.",
+    "Summary: scatter plots reveal direction of association, positive up, negative down, and scattered clouds suggest little linear trend."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

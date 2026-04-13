@@ -1,0 +1,19 @@
+{
+  "segments": [
+    "Let's compare exponential growth and linear growth side by side.",
+    "Linear growth adds the same amount every step, like earning a fixed allowance each week.",
+    "Exponential growth multiplies by the same factor each step, like doubling a population every generation.",
+    "On a graph, linear growth is a straight line with steady slope.",
+    "Exponential growth bends upward, climbing faster and faster as you move to the right.",
+    "Here they are on the same axes. Watch the exponential curve eventually race past the line.",
+    "The big idea: linear adds a constant amount each time, while exponential multiplies by a constant factor."
+  ],
+  "silence_after": {
+    "0": 0.55,
+    "1": 0.55,
+    "2": 0.55,
+    "3": 0.55,
+    "4": 0.55,
+    "5": 0.6
+  }
+}

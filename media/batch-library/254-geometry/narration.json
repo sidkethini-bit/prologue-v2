@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "A dilation stretches or shrinks every point away from or toward one fixed center.",
+    "Pick a center C and a triangle made of three vertices.",
+    "The scale factor k tells us how far each image point sits along the same ray from the center.",
+    "When k is greater than one, the triangle grows; every side becomes k times as long.",
+    "When k is between zero and one, the triangle shrinks toward the center while staying the same shape.",
+    "Each vertex, edge direction, and angle is preserved; only distances from the center scale.",
+    "Think of k as a zoom slider: slide up to enlarge, slide down to reduce, always about the same pivot.",
+    "If k equals one, nothing moves; if k is negative, you can reflect through the center as well as scale.",
+    "So dilation is uniform scaling from a center, turning similar figures with matching angles.",
+    "That is why architects and maps use scale factors to relate drawings to real sizes."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

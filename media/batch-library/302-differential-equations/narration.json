@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "Linear first order equations y prime plus P of x y equals Q of x become friendly after multiplying by an integrating factor mu of x.",
+    "The factor mu equals e to the integral of P dx is chosen so the left hand side collapses to the derivative of mu times y.",
+    "Multiplying through clears a non exact arrangement into a recognizable product rule, avoiding memorized quotient formulas.",
+    "After regrouping, mu y prime plus mu P y is exactly the derivative of mu y, which integrates cleanly in one pass.",
+    "Integrating both sides yields mu y equals the integral of mu Q dx plus a constant, then divide by mu to isolate y.",
+    "Because mu is an exponential of a real integral, it never vanishes, so division is safe and introduces no spurious roots.",
+    "This route is the organized cousin of separation when the equation is linear but not obviously separable.",
+    "Compared to guessing, integrating factors are mechanical once P is identified from the normalized form.",
+    "The method extends to higher dimensions in spirit, but the scalar story is the clearest starting point.",
+    "Multiply by mu, recognize the product rule, integrate once, then divide to read off the general solution."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

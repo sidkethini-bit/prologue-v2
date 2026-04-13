@@ -1,0 +1,19 @@
+{
+  "segments": [
+    "A logarithm asks: what exponent would take the base to this number?",
+    "It undoes an exponential. If two cubed equals eight, then log base two of eight equals three.",
+    "We write log base b of x equals y to mean: b to the power y equals x.",
+    "So raising b to a power, and taking log base b, are inverse operations.",
+    "The exponential can shoot upward fast; the logarithm grows slowly, taming huge outputs.",
+    "Natural log reverses e to the x; common log reverses ten to the x.",
+    "Remember: the log answers how many times you multiply the base to reach x."
+  ],
+  "silence_after": {
+    "0": 0.55,
+    "1": 0.55,
+    "2": 0.55,
+    "3": 0.55,
+    "4": 0.55,
+    "5": 0.6
+  }
+}

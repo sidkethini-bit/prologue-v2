@@ -1,0 +1,26 @@
+{
+  "segments": [
+    "In a circle, a central angle has its vertex at the center and rays through the circle.",
+    "An inscribed angle has its vertex on the circle and rays that cut across the interior.",
+    "Both angle types look at arcs along the rim, but from different vantage points.",
+    "The central angle measures exactly the arc it intercepts between its rays.",
+    "The inscribed angle that opens to the same arc is exactly half the central angle.",
+    "So if the center sees sixty degrees on the arc, a point on the rim sees thirty.",
+    "This half-size rule holds for any inscribed angle that shares the same intercepted arc.",
+    "Moving the inscribed point along the circle keeps the measure as long as it stares at the same arc.",
+    "That is why inscribed angles opening to a diameter are right angles: half of one eighty.",
+    "Remember: central equals the arc, inscribed is half the arc, when both aim at the same piece of rim."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65,
+    "9": 0.65
+  }
+}

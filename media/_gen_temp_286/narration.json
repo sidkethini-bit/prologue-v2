@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "Hypothesis tests compare a null distribution to what we might see if an alternative were true.",
+    "Draw the null model as one bell curve centered at the status-quo parameter you are testing.",
+    "Overlay a second bell for the alternative, shifted to represent a different true parameter.",
+    "Pick a cutoff in the tail of the null: outcomes beyond it lead us to reject the null hypothesis.",
+    "Type one error is a false positive: the null was true but the sample landed in that rejection tail.",
+    "That tail area under the null is the significance level, the risk of rejecting when nothing changed.",
+    "Type two error is a false negative: the alternative holds but the sample still looks ordinary.",
+    "That happens when the observation falls outside the rejection region but under the alternative mass.",
+    "When the curves overlap more, the same cutoff makes Type two error larger unless we collect more data.",
+    "Balancing Type one and Type two risk is the core tension visible in these overlapping bell curves."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

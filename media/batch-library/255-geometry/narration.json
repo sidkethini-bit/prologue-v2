@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "Geometric probability answers how likely a random point in a region lands in a target sub region.",
+    "Assume the point is equally likely anywhere inside the total area, with no favorite spots.",
+    "Then the probability equals the target area divided by the area of the whole region.",
+    "Picture a large square floor and a smaller rug; the chance a dropped coin hits the rug is rug area over floor area.",
+    "If the target is half the total area, the probability is one half; if it is one quarter, the probability is one quarter.",
+    "We measure both areas with the same units so the ratio is a pure number between zero and one.",
+    "Overlapping targets add carefully; disjoint pieces let you add their areas before dividing by the total.",
+    "This idea links geometry to chance without listing every outcome, only comparing sizes.",
+    "When regions are irregular, integration or grid counting still builds the same ratio.",
+    "So geometric probability is the fraction of space the favorable set occupies inside the whole."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

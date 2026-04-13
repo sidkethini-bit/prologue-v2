@@ -1,0 +1,3208 @@
+[
+  {
+    "id": 1,
+    "topic": "Foundations",
+    "prompt": "Explain sets using Venn diagram animations showing union, intersection, and complement.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": "[Concept Accuracy — scored 33/40]\n  - In frame 7 (B complement), the formula text appears truncated/malformed showing 'B^c = {1,2,3,9,∂' instead of '{1,2,3,9,10}' - numeric value error/rendering issue (-5)\n  - In frame 6 (A complement), the shading covers the region outside A including the overlap region with B, which is correct, but the visual makes it slightly ambiguous whether the intersection region is included in A^c - minor visual ambiguity (-2)\n[Geometric & Visual Construction — scored 16"
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:52:13.787Z"
+  },
+  {
+    "id": 6,
+    "topic": "Number Systems",
+    "prompt": "Explain prime numbers using factor trees and elimination.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": "[Concept Accuracy — scored 30/40]\n  - Sieve of Eratosthenes incorrectly crosses out 9, 15, 21, 27 during the 'multiples of 2' step (frame 6 shows these crossed out before 'Now multiples of 3' text appears) — these are odd numbers and not multiples of 2, indicating the elimination step is incorrect or the frames show a conflated state (-8)\n  - The number 25 is not crossed out in frame 6 even though multiples of 3 are being processed — 25 should remain uncrossed at that point which is correct, but"
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:52:51.705Z"
+  },
+  {
+    "id": 11,
+    "topic": "Arithmetic",
+    "prompt": "Show fraction addition using area models.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": "[Concept Accuracy — scored 28/40]\n  - The area models for 1/3 and 1/4 in frames 2-3 are poorly constructed - the 1/3 model appears to show a 1x3 strip with only one cell shaded, but the cells appear unequal in size, making the visual representation questionable\n  - In frame 5, the 1/3 = 4/12 grid appears to be a 3x4 grid with 4 cells shaded, and 1/4 = 3/12 shows a 3x4 grid with 3 cells shaded - this is conceptually correct\n  - In frame 6, the combined model shows shaded cells but the equation at"
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:53:38.660Z"
+  },
+  {
+    "id": 16,
+    "topic": "Algebra",
+    "prompt": "Show solving a linear equation as balancing a scale.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": "[Concept Accuracy — scored 35/40]\n  - In frame 5, the right side shows '4' but the block label is hard to read/partially obscured, making it unclear whether the value changed correctly from 7 to 4 (-3)\n  - The division step (frame 5-6) visually removes one x block but doesn't clearly show the division concept on the right side block - the '4' block appears to just become a '2' block without visual splitting (-2)\n[Geometric & Visual Construction — scored 14/20]\n  - The scale/balance is very simpl"
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:54:25.722Z"
+  },
+  {
+    "id": 36,
+    "topic": "Trigonometry",
+    "prompt": "Explain unit circle with rotating radius.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": "[Concept Accuracy — scored 30/40]\n  - Frame 4 shows the radius at what appears to be ~120° but labels and coordinate values are illegible/garbled, suggesting possible incorrect values displayed mid-transition (-5)\n  - Frame 5 at 180° shows (-1, 0) point but the label appears partially obscured/garbled (-3)\n  - Frame 7 shows Pythagorean Identity text overlapping with the y-axis arrow, making 'Pythagorean' split across the arrow (-2)\n[Geometric & Visual Construction — scored 14/20]\n  - Frame 4 app"
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:57:25.440Z"
+  },
+  {
+    "id": 26,
+    "topic": "Geometry",
+    "prompt": "Show Pythagorean theorem with rearranging squares.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:56:01.091Z"
+  },
+  {
+    "id": 46,
+    "topic": "Calculus",
+    "prompt": "Show limits as a point approaching a value.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": "[Concept Accuracy — scored 28/40]\n  - In frames 3-4, the displayed values are wrong: when x approaches 2 from the left, labels show x=4.05 with f(x)=3.95 and x=4.99 with f(x)=3.99, but the x-values should be near 2 (e.g., x=1.95, x=1.99), not near 4\n  - From the right side, the label shows x=2.01 with f(x)=4.46 which is incorrect; f(2.01)=(2.01²-4)/(2.01-2)=4.01, not 4.46\n  - The open circle at x=2 appears to be placed at approximately y=3.5-4 which is roughly correct for the limit value of 4, b"
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:57:25.479Z"
+  },
+  {
+    "id": 2,
+    "topic": "Foundations",
+    "prompt": "Show how functions map inputs to outputs using animated arrows.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": "[Concept Accuracy — scored 35/40]\n  - In the 'not a function' diagram (frame 7), inputs 1 and 3 also appear to have multiple arrows crossing through, making it visually confusing — though the explanatory text at the bottom correctly identifies input 2 as the problem, the red crossing lines obscure which arrows belong to which input (-3)\n  - The mapping for g(x)=x² shows -2→4 arrow crossing over other arrows, but the mappings themselves (0→0, ±1→1, ±2→4) are mathematically correct (-0)\n  - Frame "
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:52:23.161Z"
+  },
+  {
+    "id": 3,
+    "topic": "Foundations",
+    "prompt": "Explain relations vs functions using visual mapping diagrams.",
+    "bestScore": 93,
+    "bestOverall": "pass",
+    "attempts": 3,
+    "passed": true,
+    "scores": [
+      75,
+      78,
+      93
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 75,
+        "overall": "pass",
+        "checks": "Concept Accuracy: 35/40, Geometric & Visual Construction: 14/20, Layout & Readability: 11/15, Ending & Pacing: 9/15, Completeness: 7/10, Voiceover-Animation Sync: 10/15",
+        "historyId": "ai_RelationsVsFunctionsScene_1776031039500",
+        "feedbackSent": "[Concept Accuracy — scored 36/40]\n  - Frame 3 shows the relation {(1,a),(1,b),(2,b),(3,c)} with the note '1 maps to BOTH a and b' - this is correct as a relation example\n  - The title 'When a Relation Fails' in frames 5-6 is slightly misleading - a relation doesn't 'fail', it fails to be a function. The explanation text below does clarify this, but the title itself is imprecise (-4)\n[Geometric & Visual Construction — scored 15/20]\n  - Arrow endpoints have glowing/starburst artifacts visible in f"
+      },
+      {
+        "attempt": 2,
+        "score": 78,
+        "overall": "pass",
+        "checks": "Concept Accuracy: 35/40, Geometric & Visual Construction: 15/20, Layout & Readability: 11/15, Ending & Pacing: 12/15, Completeness: 7/10, Voiceover-Animation Sync: 10/15",
+        "historyId": "ai_RelationsVsFunctionsScene_1776031204989",
+        "feedbackSent": "[Concept Accuracy — scored 35/40]\n  - In frame 6 (NOT a Function), the mapping shows 1→a, 1→b, 2→b, 3→c but the narration says only 1 has two arrows. The diagram appears to also show arrows from 2 and 3 converging on b/c in a confusing way, though the concept is still conveyed correctly.\n  - The relation diagram (frame 2) doesn't show the arrows for the relation mapping - the keyframe was captured before arrows were drawn, but this is a timing/capture issue rather than conceptual error.\n[Geometr"
+      },
+      {
+        "attempt": 3,
+        "score": 93,
+        "overall": "pass",
+        "checks": "Concept Accuracy: 38/40, Geometric & Visual Construction: 18/20, Layout & Readability: 13/15, Ending & Pacing: 14/15, Completeness: 10/10, Voiceover-Animation Sync: 14/15",
+        "historyId": "ai_RelationsVsFunctionsScene_1776031408227",
+        "feedbackSent": "[Concept Accuracy — scored 35/40]\n  - In the relation diagram (frame 2), the arrows shown are 1→a, 1→b, 2→b, 3→c, but the narration says '1 maps to both a and b' which matches. However, element 3 has no arrow going to 'a' and element 2 doesn't show multiple mappings, so the relation example only shows one-to-many for element 1. The concept is still correct.\n  - In the many-to-one frame (frame 6/7), the arrows are partially visible — 1→b and 2→b appear present but 3→c arrow is not clearly visible"
+      }
+    ],
+    "bestHistoryId": "ai_RelationsVsFunctionsScene_1776031408227",
+    "durationSecs": 161,
+    "artifactDir": "media/batch-library/03-foundations",
+    "timestamp": "2026-04-12T22:03:29.092Z"
+  },
+  {
+    "id": 5,
+    "topic": "Foundations",
+    "prompt": "Show logical statements using truth tables building step-by-step.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:52:42.845Z"
+  },
+  {
+    "id": 4,
+    "topic": "Foundations",
+    "prompt": "Demonstrate mathematical induction as a domino chain falling.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": "[Concept Accuracy — scored 28/40]\n  - The domino chain 'falling' is not clearly demonstrated - dominoes don't visually fall/topple sequentially in a convincing chain reaction (-8)\n  - The connection between domino falling and the inductive step (k implies k+1) is present but the visual domino metaphor is weak - the 'k' domino tipping into 'k+1' is barely visible (-4)\n[Geometric & Visual Construction — scored 10/20]\n  - Frame 2 is almost entirely black/unreadable - transition appears broken (-5)\n"
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:52:33.651Z"
+  },
+  {
+    "id": 7,
+    "topic": "Number Systems",
+    "prompt": "Show rational vs irrational numbers on a zooming number line.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:53:01.433Z"
+  },
+  {
+    "id": 8,
+    "topic": "Number Systems",
+    "prompt": "Animate absolute value as distance from zero.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": "[Concept Accuracy — scored 34/40]\n  - In frame 4, the formula appears to be cut off as '|-4| —' rather than showing the complete equation '|-4| = 4'\n  - In frame 7, the piecewise definition has spacing issues: 'ifx ≥ 0' and 'ifx < 0' run together without proper spacing between 'if' and 'x'\n[Geometric & Visual Construction — scored 14/20]\n  - In frame 4, there's a white artifact/glitch near -3 on the number line that appears to be a rendering error\n  - The 'zero' label overlaps with the number li"
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:53:11.009Z"
+  },
+  {
+    "id": 9,
+    "topic": "Number Systems",
+    "prompt": "Show modular arithmetic using a clock animation.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": "[Concept Accuracy — scored 33/40]\n  - In frame 3, the text at the bottom appears to be cut off mid-sentence ('The clock always...in')\n  - In frame 4, the '+12' label on the left side is ambiguous and potentially confusing for showing 17 mod 12 = 5, and the clock hand points between 4 and 5 rather than clearly at 5\n  - The mathematical notation '13o'clock = 1o'clock' in frame 3 has formatting issues (missing spaces/apostrophes)\n  - The formal definition in the Key Takeaway (a ≡ b (mod n) ⇔ n | (a"
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:53:20.175Z"
+  },
+  {
+    "id": 10,
+    "topic": "Number Systems",
+    "prompt": "Explain scientific notation by zooming scale from atoms to galaxies.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:53:29.223Z"
+  },
+  {
+    "id": 12,
+    "topic": "Arithmetic",
+    "prompt": "Animate multiplication as repeated groups.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:53:48.319Z"
+  },
+  {
+    "id": 13,
+    "topic": "Arithmetic",
+    "prompt": "Explain division as partitioning objects.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": "[Concept Accuracy — scored 35/40]\n  - Frame 4 shows '12 ÷ 3 = 1' instead of '12 ÷ 3 = 4' — the equation result is truncated/cut off, displaying an incorrect answer (-5)\n[Geometric & Visual Construction — scored 14/20]\n  - Frame 3 shows cookies still clustered in the middle box (Friend 2) rather than distributed, suggesting the animation mid-transition is awkward (-3)\n  - Frame 2 label reads '12cookies' without a space (-1)\n  - Stars in frame 6 are not perfectly vertically aligned within each gro"
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:53:58.069Z"
+  },
+  {
+    "id": 14,
+    "topic": "Arithmetic",
+    "prompt": "Show percent increase and decrease with bar growth and shrink.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": "[Concept Accuracy — scored 30/40]\n  - In frame 3, the 50% increase example shows 200 + 50% of 200 = 200 + 100 = 300, which is correct\n  - The 40% decrease example (frame 4) mentions removing 80 from 200, which is correct (40% of 200 = 80)\n  - Frame 6 shows the percent decrease formula being cut off mid-render - formula appears incomplete ('Original >' instead of full formula)\n  - Frame 8 shows overlapping text where 'New = Or' overlaps with 'of the ORIGINAL value' text, making the formula unread"
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:54:07.270Z"
+  },
+  {
+    "id": 15,
+    "topic": "Arithmetic",
+    "prompt": "Animate compound interest growth over time.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:54:16.833Z"
+  },
+  {
+    "id": 17,
+    "topic": "Algebra",
+    "prompt": "Explain slope as steepness of a line visually.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": "[Concept Accuracy — scored 32/40]\n  - The line labeled m=0.5 (gentle) visually appears to have a slope closer to ~0.6-0.7 based on its trajectory from the graph, though this is a minor visual issue\n  - Labels 'm=0 (flat)' and 'm=0.5 (gentle)' overlap significantly in frame 2, making them hard to distinguish\n  - The slope calculation m = (3-1)/(4-1) = 2/3 is mathematically correct\n  - The negative slope line (m=-1) is correctly shown going downhill\n  - The m=2 (steep) line appears reasonably stee"
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:54:34.891Z"
+  },
+  {
+    "id": 18,
+    "topic": "Algebra",
+    "prompt": "Animate systems of equations intersecting.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": "[Concept Accuracy — scored 35/40]\n  - The intersection point (2,3) is correctly computed: y=2(2)-1=3 and y=-2+5=3, so the math checks out\n  - The algebraic verification step shows 2x-1=-x+5 → 3x=6, which is correct\n  - Minor: the subtitle text in frame 2 says 'A line with negative slope' which seems to appear before the second line is drawn, slightly confusing but not mathematically wrong (-2)\n[Geometric & Visual Construction — scored 15/20]\n  - The line label 'y=-x+5' overlaps with the x-axis a"
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:54:44.724Z"
+  },
+  {
+    "id": 20,
+    "topic": "Algebra",
+    "prompt": "Animate quadratic graphs forming a parabola.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:55:03.238Z"
+  },
+  {
+    "id": 21,
+    "topic": "Algebra",
+    "prompt": "Explain vertex form by shifting a parabola.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": "[Concept Accuracy — scored 30/40]\n  - In frames 4-5, the vertical shift step appears to show the parabola still at the origin rather than actually shifted up, making the 'Add k to shift up by k' and 'Combine both shifts: right 2, up 3' steps visually incorrect — the shifted parabola is not visible\n  - The horizontal shift in frame 3 is correctly shown (y=(x-2)² shifted right to vertex (2,0)), but the subsequent vertical shift and combined shift are not visually demonstrated — the green parabola "
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:55:12.644Z"
+  },
+  {
+    "id": 19,
+    "topic": "Algebra",
+    "prompt": "Show factoring as reverse multiplication blocks.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:54:53.855Z"
+  },
+  {
+    "id": 23,
+    "topic": "Algebra",
+    "prompt": "Animate logarithms as undoing exponentials.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": "[Concept Accuracy — scored 36/40]\n  - Frame 4 shows log_10(1^... which appears to be mid-animation capture of log_10(100)=2, but the partial rendering is slightly misleading (-2)\n  - Frame 2 shows the 'machine' metaphor correctly with 3→2^x→8 and 8→log_2(x)→3, which is accurate (-0)\n[Geometric & Visual Construction — scored 16/20]\n  - The graph in frames 5-6 shows y=2^x, y=x, and y=log_2(x) as mirror images, which is geometrically correct\n  - The machine boxes in frame 2 are clean and well-const"
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:55:32.488Z"
+  },
+  {
+    "id": 22,
+    "topic": "Algebra",
+    "prompt": "Show exponential growth vs linear growth side-by-side.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": "[Concept Accuracy — scored 32/40]\n  - Plan B says 'Start with $1, double daily' but g(x)=2^(x-1) gives day 1=$1, day 2=$2, day 3=$4 etc. — this models doubling but the dollar amounts don't truly represent 'doubling savings' since doubling $1 daily would be $1, $2, $4... which matches 2^(x-1), so this is acceptable.\n  - Table shows Day 3 Linear=$300 but f(x)=100x gives f(3)=300 ✓, Day 5 Linear=500 ✓, Day 7=700 ✓, Day 10=1000 ✓. Exponential: Day 1=1 ✓, Day 3=4 ✓, Day 5=16 ✓, Day 7=64 ✓, Day 10=512"
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:55:22.735Z"
+  },
+  {
+    "id": 24,
+    "topic": "Algebra",
+    "prompt": "Show function transformations shifting and stretching graphs.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": "[Concept Accuracy — scored 22/40]\n  - The label shows f(x) = y² instead of f(x) = x², which is a significant mathematical error — confusing the dependent variable y with the independent variable x\n  - The animation appears to only show the base parabola without clearly demonstrating the actual shifting and stretching transformations on the graph (frames 2-5 show essentially the same unchanged parabola)\n  - The transformation rules summary (frame 7) lists f(bx) as 'Horizontal compress by b' which"
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:55:41.529Z"
+  },
+  {
+    "id": 25,
+    "topic": "Algebra",
+    "prompt": "Explain inverse functions as reflection across y equals x.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": "[Concept Accuracy — scored 33/40]\n  - The function f(x)=x² is not one-to-one on all reals; the animation doesn't explicitly restrict the domain to x≥0, which is mathematically important for the inverse to exist (-3)\n  - In frame 7, the text reads 'If (a,b) is on f,' with poor formatting — 'ison f' appears run together, suggesting a rendering/spacing bug that obscures the mathematical statement (-4)\n[Geometric & Visual Construction — scored 15/20]\n  - The curves for x² and √x appear reasonably co"
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:55:50.999Z"
+  },
+  {
+    "id": 27,
+    "topic": "Geometry",
+    "prompt": "Animate triangle similarity scaling up and down.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": "[Concept Accuracy — scored 30/40]\n  - The original triangle is labeled with only sides 5 and 4 visible; the side labeled 3 is not clearly shown on the triangle itself, though mentioned in text (-3)\n  - In frame 3, the ratio equation '6/3 = 8/4 = 10/5 = 2' is correct mathematically, but the label text overlaps with 'Scaled ×2' making it hard to verify cleanly (-2)\n  - In frame 7, the similarity rule formula appears to have a rendering glitch: 'DF/AC' shows as 'D^F' with a line after it, suggestin"
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:56:10.556Z"
+  },
+  {
+    "id": 28,
+    "topic": "Geometry",
+    "prompt": "Explain circle properties including radius, diameter, and arcs.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:56:20.795Z"
+  },
+  {
+    "id": 29,
+    "topic": "Geometry",
+    "prompt": "Show area of a circle by rearranging slices.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:56:30.902Z"
+  },
+  {
+    "id": 30,
+    "topic": "Geometry",
+    "prompt": "Animate volume of a cylinder stacking circles.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:56:40.501Z"
+  },
+  {
+    "id": 31,
+    "topic": "Geometry",
+    "prompt": "Show 3D shapes forming from 2D nets.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:56:50.026Z"
+  },
+  {
+    "id": 32,
+    "topic": "Geometry",
+    "prompt": "Animate rotations, reflections, and translations on a grid.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:56:59.467Z"
+  },
+  {
+    "id": 33,
+    "topic": "Geometry",
+    "prompt": "Show distance formula as triangle hypotenuse.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:57:09.619Z"
+  },
+  {
+    "id": 34,
+    "topic": "Geometry",
+    "prompt": "Explain conic sections slicing a cone.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:57:19.045Z"
+  },
+  {
+    "id": 35,
+    "topic": "Geometry",
+    "prompt": "Animate midpoint formula visually.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:57:25.433Z"
+  },
+  {
+    "id": 37,
+    "topic": "Trigonometry",
+    "prompt": "Show sine and cosine as projections of motion.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:57:25.445Z"
+  },
+  {
+    "id": 38,
+    "topic": "Trigonometry",
+    "prompt": "Animate trig graphs from circular motion.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:57:25.450Z"
+  },
+  {
+    "id": 39,
+    "topic": "Trigonometry",
+    "prompt": "Explain radians vs degrees visually.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:57:25.454Z"
+  },
+  {
+    "id": 41,
+    "topic": "Trigonometry",
+    "prompt": "Animate phase shift in trig graphs.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:57:25.462Z"
+  },
+  {
+    "id": 40,
+    "topic": "Trigonometry",
+    "prompt": "Show law of sines using triangle scaling.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:57:25.458Z"
+  },
+  {
+    "id": 42,
+    "topic": "Trigonometry",
+    "prompt": "Show amplitude changes visually.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:57:25.465Z"
+  },
+  {
+    "id": 43,
+    "topic": "Trigonometry",
+    "prompt": "Explain polar coordinates tracing curves.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:57:25.469Z"
+  },
+  {
+    "id": 44,
+    "topic": "Trigonometry",
+    "prompt": "Animate waves using sine function over time.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:57:25.472Z"
+  },
+  {
+    "id": 45,
+    "topic": "Trigonometry",
+    "prompt": "Show tangent as slope of sine over cosine ratio.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:57:25.475Z"
+  },
+  {
+    "id": 47,
+    "topic": "Calculus",
+    "prompt": "Animate derivative as secant becoming tangent line.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:57:25.481Z"
+  },
+  {
+    "id": 48,
+    "topic": "Calculus",
+    "prompt": "Explain instantaneous rate of change using motion.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:57:25.484Z"
+  },
+  {
+    "id": 50,
+    "topic": "Calculus",
+    "prompt": "Animate integral as area under curve filling in.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:57:25.490Z"
+  },
+  {
+    "id": 49,
+    "topic": "Calculus",
+    "prompt": "Show Riemann sums filling area with rectangles.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:57:25.487Z"
+  },
+  {
+    "id": 51,
+    "topic": "Linear Algebra",
+    "prompt": "Show vector addition using the parallelogram rule and visualize linear combinations.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:57:25.493Z"
+  },
+  {
+    "id": 52,
+    "topic": "Statistics",
+    "prompt": "Animate the binomial distribution as a bar chart building coin-flip probabilities step by step.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-04-12T22:57:25.496Z"
+  }
+]

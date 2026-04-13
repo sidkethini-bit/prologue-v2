@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "The Lotka Volterra model couples prey and predator populations, producing cyclic dynamics in both time and the phase plane.",
+    "Prey growth includes predation loss while predators convert meals into growth and face natural mortality in the coupled rates.",
+    "Axes label prey on the horizontal axis and predator on the vertical axis so each point is an instantaneous ecological state.",
+    "A closed yellow orbit shows neutral cycles in the classic frictionless version, with many nested loops around coexistence.",
+    "The red dot marks an interior equilibrium where nullclines cross, balancing reproduction and predation on both species.",
+    "In time, the populations oscillate out of phase: prey peaks feed predator peaks which later crash prey, repeating endlessly along the loop.",
+    "The simple model is structurally neutral, so many initial conditions draw distinct periodic orbits instead of spiraling to one limit cycle.",
+    "Real ecosystems add logistic prey, handling time, or stochasticity to break neutrality and stabilize attractors.",
+    "Phase portraits reveal cycles hidden inside noisy time series by folding two variables into one closed curve.",
+    "Predator and prey chase each other forever on nested cycles in the Lotka Volterra phase plane."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

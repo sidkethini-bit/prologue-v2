@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "The geometric distribution counts independent trials until the first success appears.",
+    "Each trial repeats the same success probability p, like flipping a biased coin until heads.",
+    "The chance the first success happens on trial one is exactly p, success right away.",
+    "If trial one fails with probability one minus p, you need success on trial two instead.",
+    "That pattern continues: failure streak length k minus one times a final success multiplies factors of one minus p and p.",
+    "Bar heights for support one, two, three, and so on decay geometrically, hence the name.",
+    "The histogram is right-skewed with a long tail because waiting many trials is unlikely but possible.",
+    "Memoryless property: after failures so far, the remaining wait distribution starts fresh.",
+    "Modeling repeated starts in quality control or server retries often uses this waiting-time view.",
+    "So geometry here means a discrete decay law for how long until the first win."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

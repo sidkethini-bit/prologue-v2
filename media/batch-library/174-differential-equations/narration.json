@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "Euler's method approximates a solution by walking along short straight segments that use the slope at the left endpoint of each step.",
+    "Each step reads dy over dx from the field, multiplies by the step size in x, then updates y as if the slope stayed constant across the interval.",
+    "We pair the method with the decay equation dy over dx equals minus y so the exact answer is a smooth exponential we can compare against.",
+    "After sketching the axis and a faint slope field, the viewer sees how local tangents suggest flow toward the horizontal axis in forward time.",
+    "The smooth blue curve is the exact exponential e to the negative x, our ground truth while the polygonal path tries to shadow it.",
+    "Orange dots mark Euler nodes connected by straight segments; corners appear because the method freezes the slope for a whole step.",
+    "Those corners accumulate global error: the walk is easy to code but visibly departs from the curved truth when steps are moderately large.",
+    "Shrinking the step size increases work but bends the polygon toward the dashed exponential, trading compute for accuracy.",
+    "The slope field reminds you Euler is just following local tangents, while the kinks highlight where linear extrapolation overshoots curvature.",
+    "Euler trades simplicity for discretization error, motivating higher order integrators when tight accuracy matters."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

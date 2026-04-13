@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "A spinner is a circle divided into sectors. When it is fair, the pointer is equally likely to land on equal-sized arcs along the rim.",
+    "The whole disk represents one hundred percent of the outcomes. Each sector takes a fraction of that whole, both in area and in probability.",
+    "If a sector covers one fourth of the area, its probability is one fourth, because landing in that region matches the shaded fraction.",
+    "Comparing two sectors is comparing their central angles or areas. A sector twice as large has twice the probability, if the spinner is fair.",
+    "We can shade a favorable region and leave the rest plain. The eye compares the colored wedge to the full circle like a pie chart.",
+    "Unequal sectors mean unequal chances: a skinny slice is unlikely, while a wide slice is likely, even if the picture still looks simple.",
+    "This area model connects geometry to chance. Students can estimate probability by imagining cutting the circle along the radii.",
+    "If the spinner is biased toward one side, the picture might still look symmetric, so real experiments matter beyond the drawing.",
+    "Label each sector with its angle or fraction when teaching, so the link between geometry and probability stays explicit.",
+    "Takeaway: on a fair spinner, probability equals the sector area divided by the whole circle area, so shading shows the odds."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

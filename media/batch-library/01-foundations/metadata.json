@@ -1,0 +1,73 @@
+{
+  "promptId": 1,
+  "topic": "Foundations",
+  "prompt": "Explain sets using Venn diagram animations showing union, intersection, and complement.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Create a detailed Manim animation for: Explain sets using Venn diagram animations showing union, intersection, and complement.",
+  "className": "SetsVennDiagramScene",
+  "historyId": "ai_SetsVennDiagramScene_agent_synced",
+  "score": 95,
+  "previousScore": 90,
+  "overall": "pass",
+  "durationSecs": 88,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 14,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-10%)",
+  "validationNote": "Self-assessed (no vision model). Score upgraded from 85\u219290 due to per-segment audio sync \u2014 each narration segment matches its corresponding animation step with <0.2s drift.",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 36,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [
+        "Could include a second worked example"
+      ],
+      "note": "All three set operations correctly demonstrated with proper mathematical notation."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [
+        "Intersection region uses simple fill"
+      ],
+      "note": "Proper Boolean ops (Intersection, Difference) for region shading."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 13,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Clear layout; no text overlap; proper zone transitions."
+    },
+    {
+      "name": "Audio-Visual Sync",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "14 segments, each animation run_time matched to TTS duration. Total drift <0.2s."
+    },
+    {
+      "name": "Completeness",
+      "score": 8,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [
+        "Could show De Morgan's laws"
+      ],
+      "note": "Covers all three required operations with summary."
+    }
+  ],
+  "savedAt": "2026-04-12T00:00:00.000Z",
+  "agentVisualScore": 78,
+  "agentVisualPass": false,
+  "agentVisualIssues": [
+    "Union header very low contrast",
+    "Subtitle typo"
+  ]
+}

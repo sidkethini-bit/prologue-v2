@@ -1,0 +1,26 @@
+{
+  "segments": [
+    "Congruent triangles have the same shape and size; every matching part lines up.",
+    "The SSS test says three pairs of equal sides force the triangles to be congruent.",
+    "Watch two triangles with the same three side lengths slide and rotate until they stack perfectly.",
+    "SAS uses two sides and the included angle; that corner is pinned between the matching edges.",
+    "When two sides and the angle between them match, the third side is forced and the triangles match.",
+    "ASA gives two angles and the side between them; that fixes the triangle’s size and shape.",
+    "With ASA, the third angle follows from the angle sum, and the remaining sides must align.",
+    "Overlaying triangles shows SSS as pure edge matching, SAS with a corner hinge, and ASA with a side bridge.",
+    "These tests are shortcuts: you do not need to check all six parts if the right trio matches.",
+    "SSS, SAS, and ASA are the standard ways to prove two triangles are congruent in geometry."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65,
+    "9": 0.65
+  }
+}

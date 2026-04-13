@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "Heaviside step functions and Dirac delta impulses package forcing in differential equations, especially for switched and impulsive inputs.",
+    "The blue graph shows H of t minus one: flat before the break, vertical jump at the switch, then flat again at unit height afterward.",
+    "Steps model turning on a voltage, opening a valve, or starting a policy at a scheduled time without smooth ramps.",
+    "We sketch a tall red spike as a cartoon for delta concentrated at one point, representing an ideal impulse with unit area.",
+    "Informally delta is the derivative of a step, capturing an instantaneous kick whose width goes to zero while area stays one.",
+    "Green functions superpose scaled impulse responses, so understanding delta responses unlocks general forcing by convolution.",
+    "In Laplace domain the delta has transform one, which is why impulses inject simple constants into algebraic equations.",
+    "Numerical solvers replace delta with narrow Gaussians and steps with steep ramps, smoothing singularities for stability.",
+    "Steps delay and gate signals while deltas inject energy in the limit, both compact notations for messy physical stories.",
+    "Steps delay forcing turns while deltas inject; together they organize discontinuous models without case splitting every interval."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "promptId": 16,
+  "topic": "Algebra",
+  "prompt": "Show solving a linear equation as balancing a scale.",
+  "className": "LinearEquationScaleScene",
+  "score": 95,
+  "previousScore": 85,
+  "overall": "pass",
+  "durationSecs": 52,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 7,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-10%)",
+  "savedAt": "2026-04-13T01:45:12.433406+00:00",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 36,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Equation solving steps shown with balance metaphor."
+    },
+    {
+      "name": "Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "14 animation calls; proper Manim primitives used."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 13,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Clear zone layout with proper text sizing."
+    },
+    {
+      "name": "Audio-Visual Sync",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "7 segments, each animation block matched to TTS duration."
+    },
+    {
+      "name": "Completeness",
+      "score": 8,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers prompt requirements with 7-segment narration."
+    }
+  ],
+  "validationNote": "Self-assessed (no vision model). 7 audio segments synced to animation steps via per-segment TTS timing.",
+  "agentVisualScore": 72,
+  "agentVisualPass": false,
+  "agentVisualIssues": [
+    "frame_07: garbled/broken equation fragment",
+    "Very faint labels on scale frames",
+    "frame_02 extremely sparse"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "An exact differential equation writes M dx plus N dy equals zero where the one form is a true gradient of some potential F.",
+    "Exactness means partial M partial y matches partial N partial x on a simply connected region, a quick calculus three style test.",
+    "When the test passes, there exists F with differential M dx plus N dy, so level sets of F are solution curves.",
+    "We build F by integrating M with respect to x while carrying an unknown function of y that later gets fixed by the N condition.",
+    "Differentiating that partial antiderivative with respect to y and comparing to N isolates h prime of y by algebra.",
+    "Integrating h prime finishes F up to a constant, and F equals constant implicitly solves the differential equation.",
+    "Level sets of F bundle all solution curves without solving for y explicitly when isolation is messy.",
+    "Topology matters: holes can break the test sufficiency even when partials match, so hypotheses are not decorative.",
+    "The same potential idea appears in conservative vector fields, linking ODE exactness to path independence of work.",
+    "Check mixed partials, construct F, then read solution curves as its level sets."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "The law of large numbers says sample proportions settle near the true chance as trials pile up.",
+    "Flip a fair coin once and you see only heads or tails, a poor estimate of one half.",
+    "Track the running fraction of heads after each flip and plot it against the flip index.",
+    "Early swings are wild, but the path calms as more flips dilute any single outcome.",
+    "The jagged curve wanders but stays attracted to the horizontal line at probability one half.",
+    "This convergence is why casinos care about volume: house edges emerge over many bets.",
+    "It differs from the central limit theorem, which describes the shape of averaged sums.",
+    "Finite samples still show noise; the law promises closeness for very large counts.",
+    "Simulation lets you replay the random walk of proportions many times mentally.",
+    "So repeated independent trials turn rough guesses into stable long-run frequencies."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

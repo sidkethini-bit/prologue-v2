@@ -1,0 +1,21 @@
+{
+  "segments": [
+    "Slope is the steepness of a line — how quickly it rises or falls as you move along the x-axis.",
+    "A horizontal line is perfectly flat. Its slope is zero — no steepness at all.",
+    "A gently rising line has a small positive slope.",
+    "Make the line steeper, and the slope number gets larger — it climbs faster for each step to the right.",
+    "When the line goes downhill as you move right, the slope is negative.",
+    "Slope is rise over run: the vertical change divided by the horizontal change between two points.",
+    "Draw a right triangle along your line: the vertical leg is rise, the horizontal leg is run.",
+    "That ratio, rise over run, is your slope. A bigger absolute value means a steeper line."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.7,
+    "6": 0.65
+  }
+}

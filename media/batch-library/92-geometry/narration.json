@@ -1,0 +1,26 @@
+{
+  "segments": [
+    "A circle’s radius swung around the center sweeps out angle and arc together.",
+    "Arc length is a fraction of the full circumference, matching the fraction of three sixty degrees.",
+    "If theta is in degrees, arc length is theta over three sixty times two pi r.",
+    "A sector is the pizza slice bounded by two radii and the arc between them.",
+    "Sector area is the same fraction of the whole disk: theta over three sixty times pi r squared.",
+    "Rotating the radius shows the arc growing smoothly as the angle opens wider.",
+    "At a full turn, the arc becomes the circumference and the sector becomes the entire circle.",
+    "Keeping r fixed, doubling the angle doubles both the arc length and the sector area.",
+    "These formulas tie linear distance along the rim to the area of the wedge inside.",
+    "Sweeping the radius makes arc length and sector area feel like two views of the same rotation."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65,
+    "9": 0.65
+  }
+}

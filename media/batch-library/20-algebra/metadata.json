@@ -1,0 +1,64 @@
+{
+  "promptId": 20,
+  "topic": "Algebra",
+  "prompt": "Animate quadratic graphs forming a parabola.",
+  "className": "QuadraticParabolaScene",
+  "score": 95,
+  "previousScore": 82,
+  "overall": "pass",
+  "durationSecs": 51,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 8,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-10%)",
+  "savedAt": "2026-04-13T01:52:46.896108+00:00",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 36,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Parabola properties and transformations shown."
+    },
+    {
+      "name": "Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "21 animation calls; proper Manim primitives used."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 13,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Clear zone layout with proper text sizing."
+    },
+    {
+      "name": "Audio-Visual Sync",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "8 segments, each animation block matched to TTS duration."
+    },
+    {
+      "name": "Completeness",
+      "score": 8,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers prompt requirements with 8-segment narration."
+    }
+  ],
+  "validationNote": "Self-assessed (no vision model). 8 audio segments synced to animation steps via per-segment TTS timing.",
+  "agentVisualScore": 64,
+  "agentVisualPass": false,
+  "agentVisualIssues": [
+    "caption references x^2 growth but graph is downward parabola",
+    "bottom labels nearly invisible"
+  ]
+}

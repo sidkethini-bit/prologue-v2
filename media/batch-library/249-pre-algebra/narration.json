@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "A scale drawing is a smaller or larger picture of a real object, drawn so every length is multiplied by the same scale factor.",
+    "The floor plan on paper is not the same size as the house. The scale tells you how many real units match one unit on the drawing.",
+    "If the scale factor is greater than one, the drawing is an enlargement: the image grows, and details look bigger than in real life.",
+    "If the scale factor is between zero and one, the drawing is a reduction: the whole layout shrinks to fit on a sheet or a screen.",
+    "Corresponding sides in the drawing and the real floor stay proportional. Multiply a measured length on paper by the scale to get reality.",
+    "Angles in a good scale drawing match the real angles; only lengths scale, which is why rectangles stay rectangles and doors look rectangular.",
+    "Architects label scales like one inch equals four feet so readers can translate ruler measurements on the plan into true room sizes.",
+    "If you double the scale factor, every length doubles, but area grows by the square of the factor because area is two-dimensional.",
+    "Always write the scale as a clear ratio or sentence so people know which side refers to the model and which to the actual building.",
+    "Big picture: one scale factor stretches every length; enlargements use factors above one, reductions use factors between zero and one."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

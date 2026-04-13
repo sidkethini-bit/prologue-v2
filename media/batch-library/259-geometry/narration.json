@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "An angle bisector in a triangle splits the vertex angle into two equal smaller angles.",
+    "From that vertex, draw the bisector until it hits the opposite side, cutting that side into two pieces.",
+    "The angle bisector theorem compares those two pieces to the two neighboring sides of the triangle.",
+    "It says the ratio of the two segments on the opposite side equals the ratio of the adjacent sides.",
+    "If the sides touching the vertex measure three and five, the opposite side is divided in the ratio three to five.",
+    "So the bisector hugs the shorter side more closely, meeting the base closer to that shorter neighbor.",
+    "This is not about area; it is a proportion forced by equal angles and the law of sines on the two small triangles.",
+    "Mass point or coordinate proofs often rederive the same proportion in contest geometry.",
+    "Knowing one side length and the ratio on the base lets you solve for the two pieces with one equation.",
+    "Remember equal angles at the vertex imply proportional cuts on the opposite side."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

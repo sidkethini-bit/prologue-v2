@@ -1,0 +1,26 @@
+{
+  "segments": [
+    "A cross-section is the flat shape you see when a plane slices through a solid.",
+    "Slicing a cone with a plane can give a circle, ellipse, parabola, or hyperbola depending on the tilt.",
+    "A horizontal cut through a cone parallel to the base produces a circle similar to that base.",
+    "A sphere’s cross-section is always a circle, though the circle shrinks away from the center cut.",
+    "Through the sphere’s center, the slice is a great circle with the full radius.",
+    "A cylinder cut perpendicular to its axis shows a circle matching the base.",
+    "Slicing the cylinder along a plane containing the axis reveals a rectangle using the height and diameter.",
+    "Tilting the plane changes the ellipse’s eccentricity while keeping a smooth closed curve.",
+    "These slices connect 3D solids to familiar 2D shapes you can measure and reason about.",
+    "Cone, sphere, and cylinder each tell a story of how one plane cut can simplify a solid view."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65,
+    "9": 0.65
+  }
+}

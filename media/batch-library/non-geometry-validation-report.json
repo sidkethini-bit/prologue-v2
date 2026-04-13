@@ -1,0 +1,2915 @@
+{
+  "total": 355,
+  "pass": 175,
+  "fail": 180,
+  "byTopic": {
+    "algebra": {
+      "total": 49,
+      "pass": 29,
+      "fail": 20,
+      "avgScore": 76.3
+    },
+    "arithmetic": {
+      "total": 22,
+      "pass": 5,
+      "fail": 17,
+      "avgScore": 64.0
+    },
+    "elementary-math": {
+      "total": 25,
+      "pass": 16,
+      "fail": 9,
+      "avgScore": 76.3
+    },
+    "calculus": {
+      "total": 47,
+      "pass": 24,
+      "fail": 23,
+      "avgScore": 75.6
+    },
+    "foundations": {
+      "total": 23,
+      "pass": 7,
+      "fail": 16,
+      "avgScore": 70.6
+    },
+    "number-systems": {
+      "total": 23,
+      "pass": 10,
+      "fail": 13,
+      "avgScore": 69.6
+    },
+    "linear-algebra": {
+      "total": 30,
+      "pass": 17,
+      "fail": 13,
+      "avgScore": 76.7
+    },
+    "differential-equations": {
+      "total": 15,
+      "pass": 12,
+      "fail": 3,
+      "avgScore": 83.5
+    },
+    "trigonometry": {
+      "total": 26,
+      "pass": 17,
+      "fail": 9,
+      "avgScore": 78.8
+    },
+    "precalculus": {
+      "total": 13,
+      "pass": 12,
+      "fail": 1,
+      "avgScore": 88.3
+    },
+    "pre-algebra": {
+      "total": 14,
+      "pass": 12,
+      "fail": 2,
+      "avgScore": 84.9
+    },
+    "statistics-&-probability": {
+      "total": 18,
+      "pass": 1,
+      "fail": 17,
+      "avgScore": 52.7
+    },
+    "statistics": {
+      "total": 1,
+      "pass": 0,
+      "fail": 1,
+      "avgScore": 73.0
+    },
+    "discrete-math": {
+      "total": 18,
+      "pass": 9,
+      "fail": 9,
+      "avgScore": 75.8
+    },
+    "number-theory": {
+      "total": 12,
+      "pass": 2,
+      "fail": 10,
+      "avgScore": 55.0
+    },
+    "multivariable-calculus": {
+      "total": 19,
+      "pass": 2,
+      "fail": 17,
+      "avgScore": 54.2
+    }
+  },
+  "entries": [
+    {
+      "id": "16-algebra",
+      "visualScore": 72,
+      "issues": [
+        "frame_07: garbled/broken equation fragment",
+        "Very faint labels on scale frames",
+        "frame_02 extremely sparse"
+      ],
+      "pass": false
+    },
+    {
+      "id": "17-algebra",
+      "visualScore": 86,
+      "issues": [
+        "frame_06: plotted curves very low contrast on black"
+      ],
+      "pass": true
+    },
+    {
+      "id": "18-algebra",
+      "visualScore": 83,
+      "issues": [
+        "frame_06: line colors extremely faint"
+      ],
+      "pass": true
+    },
+    {
+      "id": "19-algebra",
+      "visualScore": 56,
+      "issues": [
+        "frame_02: corrupted/glitchy digit in 3x4=12"
+      ],
+      "pass": false
+    },
+    {
+      "id": "20-algebra",
+      "visualScore": 64,
+      "issues": [
+        "caption references x^2 growth but graph is downward parabola",
+        "bottom labels nearly invisible"
+      ],
+      "pass": false
+    },
+    {
+      "id": "21-algebra",
+      "visualScore": 55,
+      "issues": [
+        "two header lines heavily overlapping",
+        "caption truncated/overlaps curve"
+      ],
+      "pass": false
+    },
+    {
+      "id": "22-algebra",
+      "visualScore": 52,
+      "issues": [
+        "clipped/garbled bottom text",
+        "malformed/overlapping titles"
+      ],
+      "pass": false
+    },
+    {
+      "id": "23-algebra",
+      "visualScore": 88,
+      "issues": [
+        "minor glitch on word 'other'"
+      ],
+      "pass": true
+    },
+    {
+      "id": "239-algebra",
+      "visualScore": 94,
+      "issues": [
+        "Mostly text-only slides"
+      ],
+      "pass": true
+    },
+    {
+      "id": "24-algebra",
+      "visualScore": 58,
+      "issues": [
+        "garbled overlapping center text",
+        "incomplete tick labels"
+      ],
+      "pass": false
+    },
+    {
+      "id": "25-algebra",
+      "visualScore": 82,
+      "issues": [
+        "double/render glitch on 'across'"
+      ],
+      "pass": true
+    },
+    {
+      "id": "240-algebra",
+      "visualScore": 46,
+      "issues": [
+        "dual plots with severe axis/graph/text overlap"
+      ],
+      "pass": false
+    },
+    {
+      "id": "241-algebra",
+      "visualScore": 74,
+      "issues": [
+        "complex fraction denominator incomplete/malformed"
+      ],
+      "pass": false
+    },
+    {
+      "id": "242-algebra",
+      "visualScore": 54,
+      "issues": [
+        "p/q text overlaps polynomial; garbled f(2)=0"
+      ],
+      "pass": false
+    },
+    {
+      "id": "243-algebra",
+      "visualScore": 66,
+      "issues": [
+        "Most frames lack top title card",
+        "caption says two planes but three shown"
+      ],
+      "pass": false
+    },
+    {
+      "id": "396-algebra",
+      "visualScore": 92,
+      "issues": [
+        "Title is equation-only"
+      ],
+      "pass": true
+    },
+    {
+      "id": "397-algebra",
+      "visualScore": 50,
+      "issues": [
+        "labeled point not on the drawn line (core math error)"
+      ],
+      "pass": false
+    },
+    {
+      "id": "398-algebra",
+      "visualScore": 88,
+      "issues": [
+        "one step extremely low contrast"
+      ],
+      "pass": true
+    },
+    {
+      "id": "399-algebra",
+      "visualScore": 82,
+      "issues": [
+        "final lines overlap"
+      ],
+      "pass": true
+    },
+    {
+      "id": "400-algebra",
+      "visualScore": 85,
+      "issues": [
+        "bottom caption truncated"
+      ],
+      "pass": true
+    },
+    {
+      "id": "401-algebra",
+      "visualScore": 86,
+      "issues": [
+        "takeaway text very low contrast"
+      ],
+      "pass": true
+    },
+    {
+      "id": "402-algebra",
+      "visualScore": 90,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "403-algebra",
+      "visualScore": 84,
+      "issues": [
+        "title centered not top"
+      ],
+      "pass": true
+    },
+    {
+      "id": "404-algebra",
+      "visualScore": 88,
+      "issues": [
+        "centered takeaway text"
+      ],
+      "pass": true
+    },
+    {
+      "id": "405-algebra",
+      "visualScore": 86,
+      "issues": [
+        "title centered"
+      ],
+      "pass": true
+    },
+    {
+      "id": "406-algebra",
+      "visualScore": 88,
+      "issues": [
+        "centered title"
+      ],
+      "pass": true
+    },
+    {
+      "id": "407-algebra",
+      "visualScore": 86,
+      "issues": [
+        "text-only wrap-up"
+      ],
+      "pass": true
+    },
+    {
+      "id": "408-algebra",
+      "visualScore": 60,
+      "issues": [
+        "instructional text overlaps axis"
+      ],
+      "pass": false
+    },
+    {
+      "id": "409-algebra",
+      "visualScore": 52,
+      "issues": [
+        "heavy text overlap over function box"
+      ],
+      "pass": false
+    },
+    {
+      "id": "410-algebra",
+      "visualScore": 86,
+      "issues": [
+        "Titles centered"
+      ],
+      "pass": true
+    },
+    {
+      "id": "411-algebra",
+      "visualScore": 70,
+      "issues": [
+        "takeaway overlaps curve/axes"
+      ],
+      "pass": false
+    },
+    {
+      "id": "465-algebra",
+      "visualScore": 56,
+      "issues": [
+        "rise=4 but plotted vertical change appears 3"
+      ],
+      "pass": false
+    },
+    {
+      "id": "466-algebra",
+      "visualScore": 50,
+      "issues": [
+        "blue text overlaps factored expression"
+      ],
+      "pass": false
+    },
+    {
+      "id": "467-algebra",
+      "visualScore": 92,
+      "issues": [
+        "centered title"
+      ],
+      "pass": true
+    },
+    {
+      "id": "468-algebra",
+      "visualScore": 93,
+      "issues": [
+        "Axes without numeric ticks"
+      ],
+      "pass": true
+    },
+    {
+      "id": "469-algebra",
+      "visualScore": 88,
+      "issues": [
+        "centered summary not top title"
+      ],
+      "pass": true
+    },
+    {
+      "id": "470-algebra",
+      "visualScore": 91,
+      "issues": [
+        "Titles centered"
+      ],
+      "pass": true
+    },
+    {
+      "id": "76-algebra",
+      "visualScore": 88,
+      "issues": [
+        "No persistent top title"
+      ],
+      "pass": true
+    },
+    {
+      "id": "77-algebra",
+      "visualScore": 84,
+      "issues": [
+        "listed transforms don't include +1 vertical shift"
+      ],
+      "pass": true
+    },
+    {
+      "id": "78-algebra",
+      "visualScore": 48,
+      "issues": [
+        "severe overlapping lines; stray x^3 ghost text"
+      ],
+      "pass": false
+    },
+    {
+      "id": "79-algebra",
+      "visualScore": 70,
+      "issues": [
+        "Synthetic division layout non-standard"
+      ],
+      "pass": false
+    },
+    {
+      "id": "80-algebra",
+      "visualScore": 82,
+      "issues": [
+        "extra identity tangential to shown steps"
+      ],
+      "pass": true
+    },
+    {
+      "id": "81-algebra",
+      "visualScore": 84,
+      "issues": [
+        "Labels overlap bar graphics"
+      ],
+      "pass": true
+    },
+    {
+      "id": "82-algebra",
+      "visualScore": 93,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "83-algebra",
+      "visualScore": 66,
+      "issues": [
+        "domain/range labels overlap axis numbers"
+      ],
+      "pass": false
+    },
+    {
+      "id": "84-algebra",
+      "visualScore": 94,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "85-algebra",
+      "visualScore": 76,
+      "issues": [
+        "pink label overlaps x-axis/ticks"
+      ],
+      "pass": false
+    },
+    {
+      "id": "86-algebra",
+      "visualScore": 89,
+      "issues": [
+        "x-axis tick labels slightly cramped"
+      ],
+      "pass": true
+    },
+    {
+      "id": "87-algebra",
+      "visualScore": 93,
+      "issues": [
+        "Text-only conclusion"
+      ],
+      "pass": true
+    },
+    {
+      "id": "11-arithmetic",
+      "visualScore": 48,
+      "issues": [
+        "1/3 area model incorrect",
+        "takeaway text low contrast"
+      ],
+      "pass": false
+    },
+    {
+      "id": "12-arithmetic",
+      "visualScore": 90,
+      "issues": [
+        "Title card centered"
+      ],
+      "pass": true
+    },
+    {
+      "id": "13-arithmetic",
+      "visualScore": 91,
+      "issues": [
+        "Title centered"
+      ],
+      "pass": true
+    },
+    {
+      "id": "14-arithmetic",
+      "visualScore": 66,
+      "issues": [
+        "bottom takeaway line very low contrast"
+      ],
+      "pass": false
+    },
+    {
+      "id": "15-arithmetic",
+      "visualScore": 72,
+      "issues": [
+        "truncated value",
+        "Sparse final frame"
+      ],
+      "pass": false
+    },
+    {
+      "id": "388-arithmetic",
+      "visualScore": 54,
+      "issues": [
+        "long-division annotation overlaps"
+      ],
+      "pass": false
+    },
+    {
+      "id": "389-arithmetic",
+      "visualScore": 64,
+      "issues": [
+        "'fully simplified' overlaps fraction bar"
+      ],
+      "pass": false
+    },
+    {
+      "id": "390-arithmetic",
+      "visualScore": 46,
+      "issues": [
+        "mixed number heavily overlapped"
+      ],
+      "pass": false
+    },
+    {
+      "id": "391-arithmetic",
+      "visualScore": 38,
+      "issues": [
+        "compound curve plotted below simple line while text claims opposite"
+      ],
+      "pass": false
+    },
+    {
+      "id": "392-arithmetic",
+      "visualScore": 90,
+      "issues": [
+        "Final takeaway no top title"
+      ],
+      "pass": true
+    },
+    {
+      "id": "393-arithmetic",
+      "visualScore": 60,
+      "issues": [
+        "footer text overlaps balance beam"
+      ],
+      "pass": false
+    },
+    {
+      "id": "394-arithmetic",
+      "visualScore": 44,
+      "issues": [
+        "wrong anchor for 1200/24"
+      ],
+      "pass": false
+    },
+    {
+      "id": "395-arithmetic",
+      "visualScore": 62,
+      "issues": [
+        "green text overlaps ratio-table grid"
+      ],
+      "pass": false
+    },
+    {
+      "id": "463-arithmetic",
+      "visualScore": 70,
+      "issues": [
+        "crowded/overlapping labels above number line"
+      ],
+      "pass": false
+    },
+    {
+      "id": "464-arithmetic",
+      "visualScore": 56,
+      "issues": [
+        "caption overlap obscures words"
+      ],
+      "pass": false
+    },
+    {
+      "id": "69-arithmetic",
+      "visualScore": 86,
+      "issues": [
+        "frame_08 very sparse"
+      ],
+      "pass": true
+    },
+    {
+      "id": "70-arithmetic",
+      "visualScore": 90,
+      "issues": [
+        "No separate top title"
+      ],
+      "pass": true
+    },
+    {
+      "id": "71-arithmetic",
+      "visualScore": 76,
+      "issues": [
+        "numeric labels crowd rectangle edges"
+      ],
+      "pass": false
+    },
+    {
+      "id": "72-arithmetic",
+      "visualScore": 32,
+      "issues": [
+        "frame_08 completely blank"
+      ],
+      "pass": false
+    },
+    {
+      "id": "73-arithmetic",
+      "visualScore": 58,
+      "issues": [
+        "only sqrt(25) with no conclusion"
+      ],
+      "pass": false
+    },
+    {
+      "id": "74-arithmetic",
+      "visualScore": 54,
+      "issues": [
+        "explanatory sentence overlaps tick labels"
+      ],
+      "pass": false
+    },
+    {
+      "id": "75-arithmetic",
+      "visualScore": 62,
+      "issues": [
+        "takeaway overlaps interior labels"
+      ],
+      "pass": false
+    },
+    {
+      "id": "218-elementary-math",
+      "visualScore": 44,
+      "issues": [
+        "block stack clipped",
+        "line overlaps blocks"
+      ],
+      "pass": false
+    },
+    {
+      "id": "219-elementary-math",
+      "visualScore": 88,
+      "issues": [
+        "ones-place markers very faint"
+      ],
+      "pass": true
+    },
+    {
+      "id": "220-elementary-math",
+      "visualScore": 56,
+      "issues": [
+        "yellow '43' overlaps sentence"
+      ],
+      "pass": false
+    },
+    {
+      "id": "221-elementary-math",
+      "visualScore": 50,
+      "issues": [
+        "blocks show 44 under '52' label (mismatch)"
+      ],
+      "pass": false
+    },
+    {
+      "id": "222-elementary-math",
+      "visualScore": 88,
+      "issues": [
+        "few numeric tick labels"
+      ],
+      "pass": true
+    },
+    {
+      "id": "223-elementary-math",
+      "visualScore": 90,
+      "issues": [
+        "Number line ticks unlabeled"
+      ],
+      "pass": true
+    },
+    {
+      "id": "224-elementary-math",
+      "visualScore": 58,
+      "issues": [
+        "radius sits on radius line; width overlaps rectangle"
+      ],
+      "pass": false
+    },
+    {
+      "id": "225-elementary-math",
+      "visualScore": 52,
+      "issues": [
+        "hands indicate 3:30 while text says 3 o'clock"
+      ],
+      "pass": false
+    },
+    {
+      "id": "226-elementary-math",
+      "visualScore": 58,
+      "issues": [
+        "fraction labels overlap in pie center"
+      ],
+      "pass": false
+    },
+    {
+      "id": "227-elementary-math",
+      "visualScore": 92,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "228-elementary-math",
+      "visualScore": 84,
+      "issues": [
+        "Inch-tick near cm ruler"
+      ],
+      "pass": true
+    },
+    {
+      "id": "229-elementary-math",
+      "visualScore": 94,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "230-elementary-math",
+      "visualScore": 52,
+      "issues": [
+        "repeats intro-style title + empty triangle"
+      ],
+      "pass": false
+    },
+    {
+      "id": "231-elementary-math",
+      "visualScore": 52,
+      "issues": [
+        "multiple captions overlap"
+      ],
+      "pass": false
+    },
+    {
+      "id": "232-elementary-math",
+      "visualScore": 84,
+      "issues": [
+        "headline centered mid-screen"
+      ],
+      "pass": true
+    },
+    {
+      "id": "233-elementary-math",
+      "visualScore": 87,
+      "issues": [
+        "text-only"
+      ],
+      "pass": true
+    },
+    {
+      "id": "234-elementary-math",
+      "visualScore": 90,
+      "issues": [
+        "Title upper-middle"
+      ],
+      "pass": true
+    },
+    {
+      "id": "235-elementary-math",
+      "visualScore": 82,
+      "issues": [
+        "minimal centered tagline"
+      ],
+      "pass": true
+    },
+    {
+      "id": "236-elementary-math",
+      "visualScore": 88,
+      "issues": [
+        "Final slide short slogan"
+      ],
+      "pass": true
+    },
+    {
+      "id": "237-elementary-math",
+      "visualScore": 86,
+      "issues": [
+        "Muted purple on black"
+      ],
+      "pass": true
+    },
+    {
+      "id": "238-elementary-math",
+      "visualScore": 60,
+      "issues": [
+        "no clear conversion takeaway"
+      ],
+      "pass": false
+    },
+    {
+      "id": "459-elementary-math",
+      "visualScore": 92,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "460-elementary-math",
+      "visualScore": 94,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "461-elementary-math",
+      "visualScore": 92,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "462-elementary-math",
+      "visualScore": 94,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "108-calculus",
+      "visualScore": 72,
+      "issues": [
+        "Asymptote/graph overlaps title",
+        "Garbled/cutoff caption"
+      ],
+      "pass": false
+    },
+    {
+      "id": "109-calculus",
+      "visualScore": 66,
+      "issues": [
+        "Garbled overlapping text",
+        "Low-contrast formulas"
+      ],
+      "pass": false
+    },
+    {
+      "id": "110-calculus",
+      "visualScore": 88,
+      "issues": [
+        "Middle frames omit top title"
+      ],
+      "pass": true
+    },
+    {
+      "id": "111-calculus",
+      "visualScore": 38,
+      "issues": [
+        "Severe overlapping/garbled quotient-rule formulas"
+      ],
+      "pass": false
+    },
+    {
+      "id": "112-calculus",
+      "visualScore": 60,
+      "issues": [
+        "Overlapping/garbled derivative expressions"
+      ],
+      "pass": false
+    },
+    {
+      "id": "113-calculus",
+      "visualScore": 68,
+      "issues": [
+        "Ghosting/overlap on text"
+      ],
+      "pass": false
+    },
+    {
+      "id": "114-calculus",
+      "visualScore": 55,
+      "issues": [
+        "Heavy overlapping equations",
+        "Unreadable mangled text"
+      ],
+      "pass": false
+    },
+    {
+      "id": "115-calculus",
+      "visualScore": 68,
+      "issues": [
+        "Overlapping MVT formula text"
+      ],
+      "pass": false
+    },
+    {
+      "id": "116-calculus",
+      "visualScore": 70,
+      "issues": [
+        "Overlapping bottom text vs limit expression"
+      ],
+      "pass": false
+    },
+    {
+      "id": "117-calculus",
+      "visualScore": 72,
+      "issues": [
+        "Overlapping du=2x dx with substituted integral"
+      ],
+      "pass": false
+    },
+    {
+      "id": "118-calculus",
+      "visualScore": 92,
+      "issues": [
+        "u/v labels remain small"
+      ],
+      "pass": true
+    },
+    {
+      "id": "119-calculus",
+      "visualScore": 70,
+      "issues": [
+        "Overlapping F vs A' lines"
+      ],
+      "pass": false
+    },
+    {
+      "id": "120-calculus",
+      "visualScore": 68,
+      "issues": [
+        "Washer visuals paired with disk-only integral"
+      ],
+      "pass": false
+    },
+    {
+      "id": "121-calculus",
+      "visualScore": 88,
+      "issues": [
+        "Shell formula uses thickness differential"
+      ],
+      "pass": true
+    },
+    {
+      "id": "122-calculus",
+      "visualScore": 91,
+      "issues": [
+        "Minor: axis tick density"
+      ],
+      "pass": true
+    },
+    {
+      "id": "123-calculus",
+      "visualScore": 92,
+      "issues": [
+        "Bar overlay slightly busy"
+      ],
+      "pass": true
+    },
+    {
+      "id": "124-calculus",
+      "visualScore": 76,
+      "issues": [
+        "Bottom takeaway overlaps circle path"
+      ],
+      "pass": false
+    },
+    {
+      "id": "125-calculus",
+      "visualScore": 84,
+      "issues": [
+        "Subtitle slightly crowds y-axis"
+      ],
+      "pass": true
+    },
+    {
+      "id": "126-calculus",
+      "visualScore": 34,
+      "issues": [
+        "Critical: claims divergence for 1/x^2 (actually converges)"
+      ],
+      "pass": false
+    },
+    {
+      "id": "269-calculus",
+      "visualScore": 76,
+      "issues": [
+        "Mid-graph sentence overlaps y-axis"
+      ],
+      "pass": false
+    },
+    {
+      "id": "270-calculus",
+      "visualScore": 76,
+      "issues": [
+        "Bottom sentence overlaps y-axis"
+      ],
+      "pass": false
+    },
+    {
+      "id": "271-calculus",
+      "visualScore": 90,
+      "issues": [
+        "Text-only teaching"
+      ],
+      "pass": true
+    },
+    {
+      "id": "272-calculus",
+      "visualScore": 66,
+      "issues": [
+        "Takeaway overlaps triangle"
+      ],
+      "pass": false
+    },
+    {
+      "id": "273-calculus",
+      "visualScore": 83,
+      "issues": [
+        "Typo/run-together wording"
+      ],
+      "pass": true
+    },
+    {
+      "id": "274-calculus",
+      "visualScore": 86,
+      "issues": [
+        "Opener centers title vertically"
+      ],
+      "pass": true
+    },
+    {
+      "id": "275-calculus",
+      "visualScore": 89,
+      "issues": [
+        "Polar plot ticks without names"
+      ],
+      "pass": true
+    },
+    {
+      "id": "276-calculus",
+      "visualScore": 88,
+      "issues": [
+        "Opener centers title vertically"
+      ],
+      "pass": true
+    },
+    {
+      "id": "277-calculus",
+      "visualScore": 88,
+      "issues": [
+        "Opener centers title vertically"
+      ],
+      "pass": true
+    },
+    {
+      "id": "278-calculus",
+      "visualScore": 90,
+      "issues": [
+        "Opener centers title vertically"
+      ],
+      "pass": true
+    },
+    {
+      "id": "279-calculus",
+      "visualScore": 88,
+      "issues": [
+        "Axes lack numeric labels"
+      ],
+      "pass": true
+    },
+    {
+      "id": "432-calculus",
+      "visualScore": 87,
+      "issues": [
+        "Axes lack x/y labels"
+      ],
+      "pass": true
+    },
+    {
+      "id": "433-calculus",
+      "visualScore": 82,
+      "issues": [
+        "No top title strip on closing"
+      ],
+      "pass": true
+    },
+    {
+      "id": "46-calculus",
+      "visualScore": 82,
+      "issues": [
+        "Stray mark near axis"
+      ],
+      "pass": true
+    },
+    {
+      "id": "47-calculus",
+      "visualScore": 70,
+      "issues": [
+        "Derivative caption overlaps curve"
+      ],
+      "pass": false
+    },
+    {
+      "id": "472-calculus",
+      "visualScore": 85,
+      "issues": [
+        "Closing frame omits axis variable names"
+      ],
+      "pass": true
+    },
+    {
+      "id": "473-calculus",
+      "visualScore": 74,
+      "issues": [
+        "Takeaway text overlaps gear icons"
+      ],
+      "pass": false
+    },
+    {
+      "id": "474-calculus",
+      "visualScore": 86,
+      "issues": [
+        "Title mentions signs not yet shown"
+      ],
+      "pass": true
+    },
+    {
+      "id": "475-calculus",
+      "visualScore": 88,
+      "issues": [
+        "Minor tick/label density"
+      ],
+      "pass": true
+    },
+    {
+      "id": "476-calculus",
+      "visualScore": 91,
+      "issues": [
+        "Small multiples compact but clear"
+      ],
+      "pass": true
+    },
+    {
+      "id": "477-calculus",
+      "visualScore": 83,
+      "issues": [
+        "No top title strip"
+      ],
+      "pass": true
+    },
+    {
+      "id": "478-calculus",
+      "visualScore": 84,
+      "issues": [
+        "Title promises two bars; diagram emphasizes corner"
+      ],
+      "pass": true
+    },
+    {
+      "id": "479-calculus",
+      "visualScore": 58,
+      "issues": [
+        "Low-contrast takeaway overlaps diagram"
+      ],
+      "pass": false
+    },
+    {
+      "id": "48-calculus",
+      "visualScore": 84,
+      "issues": [
+        "Closing frame lacks top title strip"
+      ],
+      "pass": true
+    },
+    {
+      "id": "480-calculus",
+      "visualScore": 62,
+      "issues": [
+        "Nearly unreadable low-contrast takeaway"
+      ],
+      "pass": false
+    },
+    {
+      "id": "481-calculus",
+      "visualScore": 52,
+      "issues": [
+        "Heavy text-over-shape overlap"
+      ],
+      "pass": false
+    },
+    {
+      "id": "49-calculus",
+      "visualScore": 72,
+      "issues": [
+        "Title rendering glitch/overlap"
+      ],
+      "pass": false
+    },
+    {
+      "id": "50-calculus",
+      "visualScore": 42,
+      "issues": [
+        "Critical: shaded region does not match integral"
+      ],
+      "pass": false
+    },
+    {
+      "id": "01-foundations",
+      "visualScore": 78,
+      "issues": [
+        "Union header very low contrast",
+        "Subtitle typo"
+      ],
+      "pass": false
+    },
+    {
+      "id": "02-foundations",
+      "visualScore": 79,
+      "issues": [
+        "Bottom text overlap",
+        "Stray green artifacts"
+      ],
+      "pass": false
+    },
+    {
+      "id": "03-foundations",
+      "visualScore": 88,
+      "issues": [
+        "One arrow missing arrowhead"
+      ],
+      "pass": true
+    },
+    {
+      "id": "04-foundations",
+      "visualScore": 45,
+      "issues": [
+        "proof lines severely overlapped/illegible"
+      ],
+      "pass": false
+    },
+    {
+      "id": "05-foundations",
+      "visualScore": 90,
+      "issues": [
+        "Intro title centered"
+      ],
+      "pass": true
+    },
+    {
+      "id": "369-foundations",
+      "visualScore": 74,
+      "issues": [
+        "Scale hanger lines cross through pan labels"
+      ],
+      "pass": false
+    },
+    {
+      "id": "370-foundations",
+      "visualScore": 68,
+      "issues": [
+        "text overlaps circles; sentence incomplete"
+      ],
+      "pass": false
+    },
+    {
+      "id": "371-foundations",
+      "visualScore": 52,
+      "issues": [
+        "Corrupted/partial title",
+        "Overlapping labels"
+      ],
+      "pass": false
+    },
+    {
+      "id": "372-foundations",
+      "visualScore": 82,
+      "issues": [
+        "Mid-frames lack top title"
+      ],
+      "pass": true
+    },
+    {
+      "id": "373-foundations",
+      "visualScore": 72,
+      "issues": [
+        "Mostly text-only",
+        "Generic closing"
+      ],
+      "pass": false
+    },
+    {
+      "id": "374-foundations",
+      "visualScore": 88,
+      "issues": [
+        "Intro title centered"
+      ],
+      "pass": true
+    },
+    {
+      "id": "375-foundations",
+      "visualScore": 74,
+      "issues": [
+        "Number line loses tick labels"
+      ],
+      "pass": false
+    },
+    {
+      "id": "376-foundations",
+      "visualScore": 65,
+      "issues": [
+        "Diagram tiny in corner",
+        "Corrupted bottom text"
+      ],
+      "pass": false
+    },
+    {
+      "id": "471-foundations",
+      "visualScore": 91,
+      "issues": [
+        "Staircase is vertical stack not diagonal"
+      ],
+      "pass": true
+    },
+    {
+      "id": "53-foundations",
+      "visualScore": 42,
+      "issues": [
+        "Sequence graphic clipped",
+        "Severe text overlap"
+      ],
+      "pass": false
+    },
+    {
+      "id": "54-foundations",
+      "visualScore": 58,
+      "issues": [
+        "Final explanatory line truncated"
+      ],
+      "pass": false
+    },
+    {
+      "id": "55-foundations",
+      "visualScore": 72,
+      "issues": [
+        "Overlapping captions on number-line"
+      ],
+      "pass": false
+    },
+    {
+      "id": "56-foundations",
+      "visualScore": 84,
+      "issues": [
+        "conclusion text crosses circle geometry"
+      ],
+      "pass": true
+    },
+    {
+      "id": "57-foundations",
+      "visualScore": 48,
+      "issues": [
+        "Near-black intermediate frame",
+        "Final line garbled"
+      ],
+      "pass": false
+    },
+    {
+      "id": "58-foundations",
+      "visualScore": 54,
+      "issues": [
+        "Overlapping garbled mid text"
+      ],
+      "pass": false
+    },
+    {
+      "id": "59-foundations",
+      "visualScore": 70,
+      "issues": [
+        "Equation mismatches highlighted triangle"
+      ],
+      "pass": false
+    },
+    {
+      "id": "60-foundations",
+      "visualScore": 86,
+      "issues": [
+        "Final comparison slide minimal"
+      ],
+      "pass": true
+    },
+    {
+      "id": "61-foundations",
+      "visualScore": 64,
+      "issues": [
+        "large text overlaps Fibonacci tiling"
+      ],
+      "pass": false
+    },
+    {
+      "id": "06-number-systems",
+      "visualScore": 82,
+      "issues": [
+        "Factor-tree frame low contrast"
+      ],
+      "pass": true
+    },
+    {
+      "id": "07-number-systems",
+      "visualScore": 32,
+      "issues": [
+        "Critical: pi misplaced on scale"
+      ],
+      "pass": false
+    },
+    {
+      "id": "08-number-systems",
+      "visualScore": 70,
+      "issues": [
+        "Tick labels duplicated/overlapping"
+      ],
+      "pass": false
+    },
+    {
+      "id": "09-number-systems",
+      "visualScore": 52,
+      "issues": [
+        "keyframe nearly blank"
+      ],
+      "pass": false
+    },
+    {
+      "id": "10-number-systems",
+      "visualScore": 44,
+      "issues": [
+        "Exponent scale misplaces Earth/Galaxy orders"
+      ],
+      "pass": false
+    },
+    {
+      "id": "377-number-systems",
+      "visualScore": 72,
+      "issues": [
+        "Corrupted 'Odd' definition frame"
+      ],
+      "pass": false
+    },
+    {
+      "id": "378-number-systems",
+      "visualScore": 56,
+      "issues": [
+        "Header glitch",
+        "Final line corrupted"
+      ],
+      "pass": false
+    },
+    {
+      "id": "379-number-systems",
+      "visualScore": 68,
+      "issues": [
+        "Overlapping glitched title"
+      ],
+      "pass": false
+    },
+    {
+      "id": "380-number-systems",
+      "visualScore": 90,
+      "issues": [
+        "Intro title centered"
+      ],
+      "pass": true
+    },
+    {
+      "id": "381-number-systems",
+      "visualScore": 89,
+      "issues": [
+        "Early frames lack top title"
+      ],
+      "pass": true
+    },
+    {
+      "id": "382-number-systems",
+      "visualScore": 84,
+      "issues": [
+        "Corrupted final character"
+      ],
+      "pass": true
+    },
+    {
+      "id": "383-number-systems",
+      "visualScore": 93,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "384-number-systems",
+      "visualScore": 54,
+      "issues": [
+        "Overlapping duplicated sqrt(50)"
+      ],
+      "pass": false
+    },
+    {
+      "id": "385-number-systems",
+      "visualScore": 64,
+      "issues": [
+        "Heavy overlap: number over text"
+      ],
+      "pass": false
+    },
+    {
+      "id": "386-number-systems",
+      "visualScore": 91,
+      "issues": [
+        "Minor label crowding"
+      ],
+      "pass": true
+    },
+    {
+      "id": "387-number-systems",
+      "visualScore": 38,
+      "issues": [
+        "Misplaced 1.25 labels",
+        "Contradicts density teaching"
+      ],
+      "pass": false
+    },
+    {
+      "id": "62-number-systems",
+      "visualScore": 84,
+      "issues": [
+        "Bottom equation overlaps tick labels"
+      ],
+      "pass": true
+    },
+    {
+      "id": "63-number-systems",
+      "visualScore": 52,
+      "issues": [
+        "Set labels heavily overlap"
+      ],
+      "pass": false
+    },
+    {
+      "id": "64-number-systems",
+      "visualScore": 72,
+      "issues": [
+        "GCD line corrupted/overlapping"
+      ],
+      "pass": false
+    },
+    {
+      "id": "65-number-systems",
+      "visualScore": 93,
+      "issues": [
+        "Axis not labeled Re/Im"
+      ],
+      "pass": true
+    },
+    {
+      "id": "66-number-systems",
+      "visualScore": 42,
+      "issues": [
+        "Severe column collision"
+      ],
+      "pass": false
+    },
+    {
+      "id": "67-number-systems",
+      "visualScore": 91,
+      "issues": [
+        "Bottom takeaway very low contrast"
+      ],
+      "pass": true
+    },
+    {
+      "id": "68-number-systems",
+      "visualScore": 88,
+      "issues": [
+        "Intro title centered"
+      ],
+      "pass": true
+    },
+    {
+      "id": "127-linear-algebra",
+      "visualScore": 58,
+      "issues": [
+        "Matrix numerals overlap"
+      ],
+      "pass": false
+    },
+    {
+      "id": "128-linear-algebra",
+      "visualScore": 86,
+      "issues": [
+        "Subtitle very low contrast"
+      ],
+      "pass": true
+    },
+    {
+      "id": "129-linear-algebra",
+      "visualScore": 72,
+      "issues": [
+        "Bottom captions overlap x-axis"
+      ],
+      "pass": false
+    },
+    {
+      "id": "130-linear-algebra",
+      "visualScore": 92,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "131-linear-algebra",
+      "visualScore": 91,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "132-linear-algebra",
+      "visualScore": 71,
+      "issues": [
+        "Orthogonal residual geometry questionable"
+      ],
+      "pass": false
+    },
+    {
+      "id": "133-linear-algebra",
+      "visualScore": 47,
+      "issues": [
+        "Basis vectors not orthogonal as claimed"
+      ],
+      "pass": false
+    },
+    {
+      "id": "134-linear-algebra",
+      "visualScore": 93,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "135-linear-algebra",
+      "visualScore": 84,
+      "issues": [
+        "Very low contrast takeaway"
+      ],
+      "pass": true
+    },
+    {
+      "id": "136-linear-algebra",
+      "visualScore": 51,
+      "issues": [
+        "3x3 matrix entries overlap"
+      ],
+      "pass": false
+    },
+    {
+      "id": "137-linear-algebra",
+      "visualScore": 82,
+      "issues": [
+        "Footer text artifact"
+      ],
+      "pass": true
+    },
+    {
+      "id": "138-linear-algebra",
+      "visualScore": 84,
+      "issues": [
+        "Final caption overlaps axis"
+      ],
+      "pass": true
+    },
+    {
+      "id": "139-linear-algebra",
+      "visualScore": 76,
+      "issues": [
+        "Formula nearly invisible"
+      ],
+      "pass": false
+    },
+    {
+      "id": "140-linear-algebra",
+      "visualScore": 61,
+      "issues": [
+        "Garbled conclusion text"
+      ],
+      "pass": false
+    },
+    {
+      "id": "141-linear-algebra",
+      "visualScore": 78,
+      "issues": [
+        "Bottom text extremely low contrast"
+      ],
+      "pass": false
+    },
+    {
+      "id": "142-linear-algebra",
+      "visualScore": 46,
+      "issues": [
+        "LU matrices overlapping/unreadable"
+      ],
+      "pass": false
+    },
+    {
+      "id": "280-linear-algebra",
+      "visualScore": 86,
+      "issues": [
+        "Opening title centered"
+      ],
+      "pass": true
+    },
+    {
+      "id": "281-linear-algebra",
+      "visualScore": 88,
+      "issues": [
+        "Opening title centered"
+      ],
+      "pass": true
+    },
+    {
+      "id": "282-linear-algebra",
+      "visualScore": 74,
+      "issues": [
+        "Title mismatches rest of sequence"
+      ],
+      "pass": false
+    },
+    {
+      "id": "283-linear-algebra",
+      "visualScore": 52,
+      "issues": [
+        "Garbled unreadable text"
+      ],
+      "pass": false
+    },
+    {
+      "id": "284-linear-algebra",
+      "visualScore": 84,
+      "issues": [
+        "Opening title centered"
+      ],
+      "pass": true
+    },
+    {
+      "id": "434-linear-algebra",
+      "visualScore": 70,
+      "issues": [
+        "Final frame lacks concluding takeaway"
+      ],
+      "pass": false
+    },
+    {
+      "id": "435-linear-algebra",
+      "visualScore": 90,
+      "issues": [
+        "Opening title centered"
+      ],
+      "pass": true
+    },
+    {
+      "id": "436-linear-algebra",
+      "visualScore": 88,
+      "issues": [
+        "Opening title centered"
+      ],
+      "pass": true
+    },
+    {
+      "id": "482-linear-algebra",
+      "visualScore": 85,
+      "issues": [
+        "Final frame mostly text"
+      ],
+      "pass": true
+    },
+    {
+      "id": "483-linear-algebra",
+      "visualScore": 67,
+      "issues": [
+        "Final frame fails as clear conclusion"
+      ],
+      "pass": false
+    },
+    {
+      "id": "484-linear-algebra",
+      "visualScore": 83,
+      "issues": [
+        "Title kerning glitch"
+      ],
+      "pass": true
+    },
+    {
+      "id": "485-linear-algebra",
+      "visualScore": 87,
+      "issues": [
+        "Stray vertical mark in matrix row"
+      ],
+      "pass": true
+    },
+    {
+      "id": "486-linear-algebra",
+      "visualScore": 84,
+      "issues": [
+        "Final frame text-only"
+      ],
+      "pass": true
+    },
+    {
+      "id": "51-linear-algebra",
+      "visualScore": 90,
+      "issues": [
+        "Middle frames omit top title"
+      ],
+      "pass": true
+    },
+    {
+      "id": "173-differential-equations",
+      "visualScore": 91,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "174-differential-equations",
+      "visualScore": 90,
+      "issues": [
+        "Slope field arrows low contrast"
+      ],
+      "pass": true
+    },
+    {
+      "id": "175-differential-equations",
+      "visualScore": 92,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "176-differential-equations",
+      "visualScore": 35,
+      "issues": [
+        "Wrong topic (vector addition slide)"
+      ],
+      "pass": false
+    },
+    {
+      "id": "177-differential-equations",
+      "visualScore": 93,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "178-differential-equations",
+      "visualScore": 74,
+      "issues": [
+        "Final frames lack explicit takeaway"
+      ],
+      "pass": false
+    },
+    {
+      "id": "179-differential-equations",
+      "visualScore": 82,
+      "issues": [
+        "Final frame repeats setup"
+      ],
+      "pass": true
+    },
+    {
+      "id": "180-differential-equations",
+      "visualScore": 76,
+      "issues": [
+        "Final frame lacks explicit takeaway"
+      ],
+      "pass": false
+    },
+    {
+      "id": "181-differential-equations",
+      "visualScore": 93,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "182-differential-equations",
+      "visualScore": 84,
+      "issues": [
+        "Omits bottom takeaway line"
+      ],
+      "pass": true
+    },
+    {
+      "id": "300-differential-equations",
+      "visualScore": 88,
+      "issues": [
+        "Final frame text-only centered card"
+      ],
+      "pass": true
+    },
+    {
+      "id": "301-differential-equations",
+      "visualScore": 92,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "302-differential-equations",
+      "visualScore": 86,
+      "issues": [
+        "Definition-only closing"
+      ],
+      "pass": true
+    },
+    {
+      "id": "303-differential-equations",
+      "visualScore": 93,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "304-differential-equations",
+      "visualScore": 83,
+      "issues": [
+        "Lacks explicit takeaway caption"
+      ],
+      "pass": true
+    },
+    {
+      "id": "100-trigonometry",
+      "visualScore": 84,
+      "issues": [
+        "Cosine panel omits reflected pair"
+      ],
+      "pass": true
+    },
+    {
+      "id": "101-trigonometry",
+      "visualScore": 84,
+      "issues": [
+        "Stray partial label artifact"
+      ],
+      "pass": true
+    },
+    {
+      "id": "102-trigonometry",
+      "visualScore": 89,
+      "issues": [
+        "Header title very small"
+      ],
+      "pass": true
+    },
+    {
+      "id": "103-trigonometry",
+      "visualScore": 83,
+      "issues": [
+        "Translucent squares overlap"
+      ],
+      "pass": true
+    },
+    {
+      "id": "104-trigonometry",
+      "visualScore": 76,
+      "issues": [
+        "Triangle side labels very small"
+      ],
+      "pass": false
+    },
+    {
+      "id": "105-trigonometry",
+      "visualScore": 92,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "106-trigonometry",
+      "visualScore": 84,
+      "issues": [
+        "Three stacked plots cramped"
+      ],
+      "pass": true
+    },
+    {
+      "id": "107-trigonometry",
+      "visualScore": 91,
+      "issues": [
+        "Angle labels small"
+      ],
+      "pass": true
+    },
+    {
+      "id": "261-trigonometry",
+      "visualScore": 83,
+      "issues": [
+        "Angle labels at origin very small"
+      ],
+      "pass": true
+    },
+    {
+      "id": "262-trigonometry",
+      "visualScore": 58,
+      "issues": [
+        "Frame 8 is empty"
+      ],
+      "pass": false
+    },
+    {
+      "id": "263-trigonometry",
+      "visualScore": 85,
+      "issues": [
+        "Axis labels absent"
+      ],
+      "pass": true
+    },
+    {
+      "id": "264-trigonometry",
+      "visualScore": 77,
+      "issues": [
+        "Final keyframe drops prior takeaway text"
+      ],
+      "pass": false
+    },
+    {
+      "id": "36-trigonometry",
+      "visualScore": 95,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "37-trigonometry",
+      "visualScore": 57,
+      "issues": [
+        "Frame 6 caption truncated"
+      ],
+      "pass": false
+    },
+    {
+      "id": "38-trigonometry",
+      "visualScore": 93,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "39-trigonometry",
+      "visualScore": 87,
+      "issues": [
+        "Minor text glitch"
+      ],
+      "pass": true
+    },
+    {
+      "id": "40-trigonometry",
+      "visualScore": 71,
+      "issues": [
+        "Bottom caption clipped",
+        "Side labels very small"
+      ],
+      "pass": false
+    },
+    {
+      "id": "41-trigonometry",
+      "visualScore": 66,
+      "issues": [
+        "Equation clipped top-right"
+      ],
+      "pass": false
+    },
+    {
+      "id": "42-trigonometry",
+      "visualScore": 51,
+      "issues": [
+        "x-axis tick numerals overlap into unreadable cluster"
+      ],
+      "pass": false
+    },
+    {
+      "id": "43-trigonometry",
+      "visualScore": 53,
+      "issues": [
+        "rectangular conversion line broken/incomplete"
+      ],
+      "pass": false
+    },
+    {
+      "id": "430-trigonometry",
+      "visualScore": 89,
+      "issues": [
+        "Title stays small"
+      ],
+      "pass": true
+    },
+    {
+      "id": "431-trigonometry",
+      "visualScore": 88,
+      "issues": [
+        "Small axis tick labels"
+      ],
+      "pass": true
+    },
+    {
+      "id": "44-trigonometry",
+      "visualScore": 91,
+      "issues": [
+        "Period arrow extends past ticks"
+      ],
+      "pass": true
+    },
+    {
+      "id": "45-trigonometry",
+      "visualScore": 87,
+      "issues": [
+        "Tiny cyan angle annotation"
+      ],
+      "pass": true
+    },
+    {
+      "id": "492-trigonometry",
+      "visualScore": 44,
+      "issues": [
+        "Triangle labels overlap main title"
+      ],
+      "pass": false
+    },
+    {
+      "id": "493-trigonometry",
+      "visualScore": 91,
+      "issues": [
+        "Ends mid-derivation"
+      ],
+      "pass": true
+    },
+    {
+      "id": "209-precalculus",
+      "visualScore": 93,
+      "issues": [
+        "Degree 4 graph not shown"
+      ],
+      "pass": true
+    },
+    {
+      "id": "210-precalculus",
+      "visualScore": 87,
+      "issues": [
+        "Final summary text very low contrast"
+      ],
+      "pass": true
+    },
+    {
+      "id": "211-precalculus",
+      "visualScore": 86,
+      "issues": [
+        "Header and math fairly small"
+      ],
+      "pass": true
+    },
+    {
+      "id": "212-precalculus",
+      "visualScore": 85,
+      "issues": [
+        "Parametric labels overlap"
+      ],
+      "pass": true
+    },
+    {
+      "id": "213-precalculus",
+      "visualScore": 87,
+      "issues": [
+        "Tick labels and headers quite small"
+      ],
+      "pass": true
+    },
+    {
+      "id": "214-precalculus",
+      "visualScore": 95,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "215-precalculus",
+      "visualScore": 82,
+      "issues": [
+        "Re/Im labels tiny and misplaced"
+      ],
+      "pass": true
+    },
+    {
+      "id": "216-precalculus",
+      "visualScore": 76,
+      "issues": [
+        "Formulas overlap axes"
+      ],
+      "pass": false
+    },
+    {
+      "id": "217-precalculus",
+      "visualScore": 96,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "265-precalculus",
+      "visualScore": 85,
+      "issues": [
+        "Persistent header small"
+      ],
+      "pass": true
+    },
+    {
+      "id": "266-precalculus",
+      "visualScore": 94,
+      "issues": [
+        "Focus labels modest size"
+      ],
+      "pass": true
+    },
+    {
+      "id": "267-precalculus",
+      "visualScore": 88,
+      "issues": [
+        "Typo/extra space in title"
+      ],
+      "pass": true
+    },
+    {
+      "id": "268-precalculus",
+      "visualScore": 94,
+      "issues": [
+        "Top header small"
+      ],
+      "pass": true
+    },
+    {
+      "id": "202-pre-algebra",
+      "visualScore": 92,
+      "issues": [
+        "Frame 3 shows question mark not box"
+      ],
+      "pass": true
+    },
+    {
+      "id": "203-pre-algebra",
+      "visualScore": 84,
+      "issues": [
+        "Final frame jumps to 3/4 example"
+      ],
+      "pass": true
+    },
+    {
+      "id": "204-pre-algebra",
+      "visualScore": 89,
+      "issues": [
+        "Formula sits close to x-axis label"
+      ],
+      "pass": true
+    },
+    {
+      "id": "205-pre-algebra",
+      "visualScore": 90,
+      "issues": [
+        "Final frames text-only"
+      ],
+      "pass": true
+    },
+    {
+      "id": "206-pre-algebra",
+      "visualScore": 92,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "207-pre-algebra",
+      "visualScore": 84,
+      "issues": [
+        "Quadrant III sign pattern never labeled"
+      ],
+      "pass": true
+    },
+    {
+      "id": "208-pre-algebra",
+      "visualScore": 95,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "244-pre-algebra",
+      "visualScore": 83,
+      "issues": [
+        "No separate closing slide"
+      ],
+      "pass": true
+    },
+    {
+      "id": "245-pre-algebra",
+      "visualScore": 88,
+      "issues": [
+        "Header text quite small"
+      ],
+      "pass": true
+    },
+    {
+      "id": "246-pre-algebra",
+      "visualScore": 82,
+      "issues": [
+        "Title not top-centered"
+      ],
+      "pass": true
+    },
+    {
+      "id": "247-pre-algebra",
+      "visualScore": 83,
+      "issues": [
+        "Equal quadrants static while text describes varying sectors"
+      ],
+      "pass": true
+    },
+    {
+      "id": "248-pre-algebra",
+      "visualScore": 70,
+      "issues": [
+        "Layout scattered; title as tiny corner label"
+      ],
+      "pass": false
+    },
+    {
+      "id": "249-pre-algebra",
+      "visualScore": 73,
+      "issues": [
+        "Enlargement label overlaps nested rectangles"
+      ],
+      "pass": false
+    },
+    {
+      "id": "250-pre-algebra",
+      "visualScore": 83,
+      "issues": [
+        "Axes lack labels/units"
+      ],
+      "pass": true
+    },
+    {
+      "id": "143-statistics-&-probability",
+      "visualScore": 44,
+      "issues": [
+        "Wrong lesson: normal curve vs mean/median/mode"
+      ],
+      "pass": false
+    },
+    {
+      "id": "144-statistics-&-probability",
+      "visualScore": 47,
+      "issues": [
+        "Wrong lesson: z-scores vs standard deviation"
+      ],
+      "pass": false
+    },
+    {
+      "id": "145-statistics-&-probability",
+      "visualScore": 46,
+      "issues": [
+        "Wrong lesson: CLT vs 68-95-99.7"
+      ],
+      "pass": false
+    },
+    {
+      "id": "146-statistics-&-probability",
+      "visualScore": 45,
+      "issues": [
+        "Wrong lesson: confidence intervals vs z-scores"
+      ],
+      "pass": false
+    },
+    {
+      "id": "147-statistics-&-probability",
+      "visualScore": 58,
+      "issues": [
+        "Wrong lesson: hypothesis testing vs CLT"
+      ],
+      "pass": false
+    },
+    {
+      "id": "148-statistics-&-probability",
+      "visualScore": 52,
+      "issues": [
+        "Wrong lesson: correlation vs causation vs confidence intervals"
+      ],
+      "pass": false
+    },
+    {
+      "id": "149-statistics-&-probability",
+      "visualScore": 54,
+      "issues": [
+        "Wrong lesson: least-squares vs hypothesis test"
+      ],
+      "pass": false
+    },
+    {
+      "id": "150-statistics-&-probability",
+      "visualScore": 37,
+      "issues": [
+        "Wrong lesson: box plot vs p-value",
+        "Misplaced Q3 label"
+      ],
+      "pass": false
+    },
+    {
+      "id": "151-statistics-&-probability",
+      "visualScore": 56,
+      "issues": [
+        "Wrong lesson: Bayes vs conditional-probability trees"
+      ],
+      "pass": false
+    },
+    {
+      "id": "152-statistics-&-probability",
+      "visualScore": 55,
+      "issues": [
+        "Wrong lesson: expected value vs linear regression"
+      ],
+      "pass": false
+    },
+    {
+      "id": "153-statistics-&-probability",
+      "visualScore": 57,
+      "issues": [
+        "Wrong lesson: std dev vs Bayes"
+      ],
+      "pass": false
+    },
+    {
+      "id": "154-statistics-&-probability",
+      "visualScore": 53,
+      "issues": [
+        "Wrong lesson: LLN vs expected value"
+      ],
+      "pass": false
+    },
+    {
+      "id": "155-statistics-&-probability",
+      "visualScore": 61,
+      "issues": [
+        "Wrong lesson: chi-squared vs Poisson"
+      ],
+      "pass": false
+    },
+    {
+      "id": "156-statistics-&-probability",
+      "visualScore": 50,
+      "issues": [
+        "Wrong lesson: permutations vs LLN"
+      ],
+      "pass": false
+    },
+    {
+      "id": "157-statistics-&-probability",
+      "visualScore": 38,
+      "issues": [
+        "Wrong lesson: sampling vs chi-squared",
+        "Text overlaps trees"
+      ],
+      "pass": false
+    },
+    {
+      "id": "158-statistics-&-probability",
+      "visualScore": 56,
+      "issues": [
+        "Wrong lesson: PDF/CDF vs box plots"
+      ],
+      "pass": false
+    },
+    {
+      "id": "159-statistics-&-probability",
+      "visualScore": 53,
+      "issues": [
+        "Wrong lesson: Poisson vs box plots"
+      ],
+      "pass": false
+    },
+    {
+      "id": "52-statistics-&-probability",
+      "visualScore": 86,
+      "issues": [
+        "x-axis labels partially covered by bars"
+      ],
+      "pass": true
+    },
+    {
+      "id": "52-statistics",
+      "visualScore": 73,
+      "issues": [
+        "Final frame no top title card"
+      ],
+      "pass": false
+    },
+    {
+      "id": "160-discrete-math",
+      "visualScore": 91,
+      "issues": [
+        "Footer slightly imprecise wording"
+      ],
+      "pass": true
+    },
+    {
+      "id": "161-discrete-math",
+      "visualScore": 66,
+      "issues": [
+        "Yellow path and pink triangle overlap"
+      ],
+      "pass": false
+    },
+    {
+      "id": "162-discrete-math",
+      "visualScore": 88,
+      "issues": [
+        "White labels on yellow nodes low-contrast"
+      ],
+      "pass": true
+    },
+    {
+      "id": "163-discrete-math",
+      "visualScore": 54,
+      "issues": [
+        "Frame claims box holds >=2 while only one dot per box"
+      ],
+      "pass": false
+    },
+    {
+      "id": "164-discrete-math",
+      "visualScore": 43,
+      "issues": [
+        "Critical math: (1+x)(1+x) shown against 1,2,3 coefficients"
+      ],
+      "pass": false
+    },
+    {
+      "id": "165-discrete-math",
+      "visualScore": 87,
+      "issues": [
+        "Nodes unlabeled"
+      ],
+      "pass": true
+    },
+    {
+      "id": "166-discrete-math",
+      "visualScore": 93,
+      "issues": [
+        "Two-set only"
+      ],
+      "pass": true
+    },
+    {
+      "id": "167-discrete-math",
+      "visualScore": 70,
+      "issues": [
+        "Fibonacci arrows overlap numeric sequence"
+      ],
+      "pass": false
+    },
+    {
+      "id": "168-discrete-math",
+      "visualScore": 93,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "169-discrete-math",
+      "visualScore": 91,
+      "issues": [
+        "Diamond graph coloring valid"
+      ],
+      "pass": true
+    },
+    {
+      "id": "170-discrete-math",
+      "visualScore": 74,
+      "issues": [
+        "Adjacency matrix has empty cells"
+      ],
+      "pass": false
+    },
+    {
+      "id": "171-discrete-math",
+      "visualScore": 71,
+      "issues": [
+        "Edge weight sits on crossing diagonals"
+      ],
+      "pass": false
+    },
+    {
+      "id": "172-discrete-math",
+      "visualScore": 94,
+      "issues": [],
+      "pass": true
+    },
+    {
+      "id": "295-discrete-math",
+      "visualScore": 76,
+      "issues": [
+        "De Morgan equation overlaps Venn box"
+      ],
+      "pass": false
+    },
+    {
+      "id": "296-discrete-math",
+      "visualScore": 82,
+      "issues": [
+        "Closing frame leaves placeholder"
+      ],
+      "pass": true
+    },
+    {
+      "id": "297-discrete-math",
+      "visualScore": 67,
+      "issues": [
+        "'deg 1' overlaps bottom sum line"
+      ],
+      "pass": false
+    },
+    {
+      "id": "298-discrete-math",
+      "visualScore": 32,
+      "issues": [
+        "Critical: middle line rendered glitched/unreadable"
+      ],
+      "pass": false
+    },
+    {
+      "id": "299-discrete-math",
+      "visualScore": 93,
+      "issues": [
+        "Tight spacing but legible"
+      ],
+      "pass": true
+    },
+    {
+      "id": "194-number-theory",
+      "visualScore": 88,
+      "issues": [
+        "Sieve animation mid-state on last frame"
+      ],
+      "pass": true
+    },
+    {
+      "id": "195-number-theory",
+      "visualScore": 56,
+      "issues": [
+        "Grid + rectangles don't read as gcd steps"
+      ],
+      "pass": false
+    },
+    {
+      "id": "196-number-theory",
+      "visualScore": 84,
+      "issues": [
+        "Number line stops at 22 while grid discusses larger integers"
+      ],
+      "pass": true
+    },
+    {
+      "id": "197-number-theory",
+      "visualScore": 62,
+      "issues": [
+        "Score conservative; verify manually"
+      ],
+      "pass": false
+    },
+    {
+      "id": "198-number-theory",
+      "visualScore": 71,
+      "issues": [
+        "CRT: arrows over grid; empty boxes busy"
+      ],
+      "pass": false
+    },
+    {
+      "id": "199-number-theory",
+      "visualScore": 44,
+      "issues": [
+        "Wrong lesson: asks Euler totient; shows Perfect numbers"
+      ],
+      "pass": false
+    },
+    {
+      "id": "200-number-theory",
+      "visualScore": 46,
+      "issues": [
+        "Wrong lesson: asks linear Diophantine; shows primes"
+      ],
+      "pass": false
+    },
+    {
+      "id": "201-number-theory",
+      "visualScore": 45,
+      "issues": [
+        "Wrong lesson: asks RSA; shows Euler totient"
+      ],
+      "pass": false
+    },
+    {
+      "id": "311-number-theory",
+      "visualScore": 41,
+      "issues": [
+        "Wrong lesson: asks perfect numbers; shows Euclid infinitude"
+      ],
+      "pass": false
+    },
+    {
+      "id": "312-number-theory",
+      "visualScore": 40,
+      "issues": [
+        "Wrong lesson: asks quadratic residues; shows modular inverses"
+      ],
+      "pass": false
+    },
+    {
+      "id": "313-number-theory",
+      "visualScore": 41,
+      "issues": [
+        "Wrong lesson: asks continued fractions; shows quadratic residues"
+      ],
+      "pass": false
+    },
+    {
+      "id": "314-number-theory",
+      "visualScore": 42,
+      "issues": [
+        "Wrong lesson: asks pi(x) vs x/log x; shows RSA"
+      ],
+      "pass": false
+    },
+    {
+      "id": "183-multivariable-calculus",
+      "visualScore": 74,
+      "issues": [
+        "Prompt asks 3D; keyframes stay 2D-only"
+      ],
+      "pass": false
+    },
+    {
+      "id": "184-multivariable-calculus",
+      "visualScore": 62,
+      "issues": [
+        "Critical: frame_04 subtitle text badly glitched"
+      ],
+      "pass": false
+    },
+    {
+      "id": "185-multivariable-calculus",
+      "visualScore": 88,
+      "issues": [
+        "Early frames lean on 2D plots"
+      ],
+      "pass": true
+    },
+    {
+      "id": "186-multivariable-calculus",
+      "visualScore": 40,
+      "issues": [
+        "Wrong lesson: asks contour plots; shows Double integrals"
+      ],
+      "pass": false
+    },
+    {
+      "id": "187-multivariable-calculus",
+      "visualScore": 44,
+      "issues": [
+        "Wrong lesson: asks double integral; shows Line integrals"
+      ],
+      "pass": false
+    },
+    {
+      "id": "188-multivariable-calculus",
+      "visualScore": 52,
+      "issues": [
+        "Wrong lesson: asks line integrals; shows Green's theorem"
+      ],
+      "pass": false
+    },
+    {
+      "id": "189-multivariable-calculus",
+      "visualScore": 50,
+      "issues": [
+        "Wrong lesson: asks Green's; shows Stokes'"
+      ],
+      "pass": false
+    },
+    {
+      "id": "190-multivariable-calculus",
+      "visualScore": 91,
+      "issues": [
+        "Divergence theorem framing on-topic"
+      ],
+      "pass": true
+    },
+    {
+      "id": "191-multivariable-calculus",
+      "visualScore": 34,
+      "issues": [
+        "Wrong lesson: asks curl; shows Jacobian"
+      ],
+      "pass": false
+    },
+    {
+      "id": "192-multivariable-calculus",
+      "visualScore": 38,
+      "issues": [
+        "Wrong lesson: asks surface integral; shows Lagrange multipliers"
+      ],
+      "pass": false
+    },
+    {
+      "id": "193-multivariable-calculus",
+      "visualScore": 30,
+      "issues": [
+        "Wrong lesson: asks Stokes'; shows triple integrals",
+        "Corrupted text"
+      ],
+      "pass": false
+    },
+    {
+      "id": "305-multivariable-calculus",
+      "visualScore": 48,
+      "issues": [
+        "Wrong lesson: asks triple integral; shows directional derivatives"
+      ],
+      "pass": false
+    },
+    {
+      "id": "306-multivariable-calculus",
+      "visualScore": 52,
+      "issues": [
+        "Wrong lesson: asks cylindrical/spherical; shows Curl"
+      ],
+      "pass": false
+    },
+    {
+      "id": "307-multivariable-calculus",
+      "visualScore": 56,
+      "issues": [
+        "Wrong lesson: asks Lagrange multipliers; shows Divergence"
+      ],
+      "pass": false
+    },
+    {
+      "id": "308-multivariable-calculus",
+      "visualScore": 60,
+      "issues": [
+        "Wrong lesson: asks divergence theorem; shows Change of variables"
+      ],
+      "pass": false
+    },
+    {
+      "id": "309-multivariable-calculus",
+      "visualScore": 44,
+      "issues": [
+        "Wrong lesson: asks Jacobian; shows Conservative fields"
+      ],
+      "pass": false
+    },
+    {
+      "id": "310-multivariable-calculus",
+      "visualScore": 50,
+      "issues": [
+        "Wrong lesson: asks second derivative test; shows Parametric surfaces"
+      ],
+      "pass": false
+    },
+    {
+      "id": "494-multivariable-calculus",
+      "visualScore": 42,
+      "issues": [
+        "Critical: frame_08 subtitle glitched/corrupted"
+      ],
+      "pass": false
+    },
+    {
+      "id": "495-multivariable-calculus",
+      "visualScore": 74,
+      "issues": [
+        "Wrong lesson: asks switching order of integration; shows Riemann grid"
+      ],
+      "pass": false
+    }
+  ]
+}

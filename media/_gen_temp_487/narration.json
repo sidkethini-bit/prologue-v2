@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "The Central Limit Theorem says averages of many independent draws stabilize into a bell shape.",
+    "A single fair die is flat: each face from one to six shares equal probability in the long run.",
+    "Average two dice and the distribution already starts to peak near the middle values.",
+    "Roll more dice and average them; the histogram of sample means concentrates around three point five.",
+    "Spread measured by standard error shrinks as one over square root of sample size.",
+    "Watch bars of a running histogram narrow and smooth as we increase the number of dice averaged.",
+    "The limiting normal curve overlays the empirical bars more closely as n grows.",
+    "Individual dice stay uniform, but their mean is approximately normal for moderate n.",
+    "This is why averaging repeated noisy measurements produces familiar symmetric error bars.",
+    "Dice averaging is a hands-on picture of the same limit theorem behind many statistical routines."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

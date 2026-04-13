@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "Variation of parameters upgrades constant coefficients in the complementary solution into unknown functions that absorb arbitrary forcing.",
+    "We start from y sub c equals c1 y1 plus c2 y2, then replace constants with functions c1 of x and c2 of x for flexibility.",
+    "The brace highlights that only the coefficients vary while the fundamental solutions y1 and y2 stay fixed from the homogeneous problem.",
+    "Differentiating and plugging into the equation yields an algebraic system for the derivatives of the coefficients, often via a Wronskian.",
+    "Integrating those derivatives recovers the varying coefficients up to constants, which merge back into the complementary part.",
+    "The method works even when undetermined coefficients would guess wrong, as long as two independent homogeneous solutions are known.",
+    "The price is heavier integrals involving the forcing divided by structured determinants, so bookkeeping matters more than in guessing methods.",
+    "Conceptually we let the null space basis tilt continuously in x to cancel whatever load appears on the right hand side.",
+    "Once c1 prime and c2 prime are solved, one antiderivative pass finishes the particular solution without trial polynomials.",
+    "Vary constants into functions so the complementary template can shoulder any forcing the Wronskian allows."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

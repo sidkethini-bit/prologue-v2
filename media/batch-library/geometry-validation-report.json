@@ -1,0 +1,504 @@
+[
+  {
+    "id": "251-geometry",
+    "visualScore": 77,
+    "pass": false,
+    "issues": [
+      "Title not gold",
+      "Overlapping construction lines",
+      "Missing Key Takeaway"
+    ]
+  },
+  {
+    "id": "252-geometry",
+    "visualScore": 84,
+    "pass": true,
+    "issues": [
+      "Title not gold",
+      "Minor label mismatch"
+    ]
+  },
+  {
+    "id": "253-geometry",
+    "visualScore": 73,
+    "pass": false,
+    "issues": [
+      "Low contrast formula text",
+      "Missing Key Takeaway"
+    ]
+  },
+  {
+    "id": "254-geometry",
+    "visualScore": 86,
+    "pass": true,
+    "issues": [
+      "Title centered not in zone A"
+    ]
+  },
+  {
+    "id": "255-geometry",
+    "visualScore": 83,
+    "pass": true,
+    "issues": [
+      "Title teal not gold"
+    ]
+  },
+  {
+    "id": "256-geometry",
+    "visualScore": 22,
+    "pass": false,
+    "issues": [
+      "CRITICAL: theta at wrong vertex (90 deg)",
+      "CRITICAL: Side labels wrong",
+      "Blank frame 8"
+    ]
+  },
+  {
+    "id": "257-geometry",
+    "visualScore": 78,
+    "pass": false,
+    "issues": [
+      "Title not gold",
+      "Endpoints not labeled",
+      "Missing Key Takeaway"
+    ]
+  },
+  {
+    "id": "258-geometry",
+    "visualScore": 72,
+    "pass": false,
+    "issues": [
+      "Zone B mostly empty",
+      "Visual demonstration underrepresented"
+    ]
+  },
+  {
+    "id": "259-geometry",
+    "visualScore": 44,
+    "pass": false,
+    "issues": [
+      "CRITICAL: Blank frame 8",
+      "Overlapping math text"
+    ]
+  },
+  {
+    "id": "26-geometry",
+    "visualScore": 46,
+    "pass": false,
+    "issues": [
+      "CRITICAL: Broken frame 2",
+      "Incorrect inner square geometry"
+    ]
+  },
+  {
+    "id": "260-geometry",
+    "visualScore": 79,
+    "pass": false,
+    "issues": [
+      "Title teal not gold",
+      "Shallow 3D comparison"
+    ]
+  },
+  {
+    "id": "27-geometry",
+    "visualScore": 51,
+    "pass": false,
+    "issues": [
+      "CRITICAL: Garbled captions",
+      "Missing second triangle",
+      "Text overlap"
+    ]
+  },
+  {
+    "id": "28-geometry",
+    "visualScore": 63,
+    "pass": false,
+    "issues": [
+      "CRITICAL: Unreadable frame 4",
+      "Text artifact"
+    ]
+  },
+  {
+    "id": "29-geometry",
+    "visualScore": 41,
+    "pass": false,
+    "issues": [
+      "CRITICAL: Unreadable/overlapping text"
+    ]
+  },
+  {
+    "id": "30-geometry",
+    "visualScore": 47,
+    "pass": false,
+    "issues": [
+      "CRITICAL: Garbled caption",
+      "Unreadable overlapped formula"
+    ]
+  },
+  {
+    "id": "31-geometry",
+    "visualScore": 57,
+    "pass": false,
+    "issues": [
+      "Glitched/incomplete text",
+      "Small visuals"
+    ]
+  },
+  {
+    "id": "32-geometry",
+    "visualScore": 43,
+    "pass": false,
+    "issues": [
+      "CRITICAL: Reflection wrong orientation",
+      "Ghosting/overlap"
+    ]
+  },
+  {
+    "id": "33-geometry",
+    "visualScore": 54,
+    "pass": false,
+    "issues": [
+      "CRITICAL: Formula overlaps axis labels",
+      "Corrupted titles"
+    ]
+  },
+  {
+    "id": "34-geometry",
+    "visualScore": 56,
+    "pass": false,
+    "issues": [
+      "CRITICAL: Ellipse/hyperbola mislabel",
+      "Truncated captions"
+    ]
+  },
+  {
+    "id": "35-geometry",
+    "visualScore": 62,
+    "pass": false,
+    "issues": [
+      "CRITICAL: Formula overlaps axis ticks",
+      "Garbled header"
+    ]
+  },
+  {
+    "id": "412-geometry",
+    "visualScore": 70,
+    "pass": false,
+    "issues": [
+      "Overlapping plane text",
+      "Title teal not gold"
+    ]
+  },
+  {
+    "id": "413-geometry",
+    "visualScore": 64,
+    "pass": false,
+    "issues": [
+      "CRITICAL: Garbled text frame 5"
+    ]
+  },
+  {
+    "id": "414-geometry",
+    "visualScore": 86,
+    "pass": true,
+    "issues": [
+      "Title teal centered"
+    ]
+  },
+  {
+    "id": "415-geometry",
+    "visualScore": 74,
+    "pass": false,
+    "issues": [
+      "Missing acute triangle classification"
+    ]
+  },
+  {
+    "id": "416-geometry",
+    "visualScore": 37,
+    "pass": false,
+    "issues": [
+      "CRITICAL: Unequal legs in 45-45-90",
+      "CRITICAL: Wrong angle placement"
+    ]
+  },
+  {
+    "id": "417-geometry",
+    "visualScore": 70,
+    "pass": false,
+    "issues": [
+      "Missing square step",
+      "Title teal"
+    ]
+  },
+  {
+    "id": "418-geometry",
+    "visualScore": 54,
+    "pass": false,
+    "issues": [
+      "CRITICAL: n=3 formula but 4-sided polygon shown"
+    ]
+  },
+  {
+    "id": "419-geometry",
+    "visualScore": 60,
+    "pass": false,
+    "issues": [
+      "CRITICAL: Text/geometry mismatch (triangle vs pentagon)"
+    ]
+  },
+  {
+    "id": "420-geometry",
+    "visualScore": 56,
+    "pass": false,
+    "issues": [
+      "CRITICAL: Garbled closing text"
+    ]
+  },
+  {
+    "id": "421-geometry",
+    "visualScore": 80,
+    "pass": true,
+    "issues": [
+      "Title teal not gold"
+    ]
+  },
+  {
+    "id": "422-geometry",
+    "visualScore": 55,
+    "pass": false,
+    "issues": [
+      "CRITICAL: Heavy text overlap frame 8"
+    ]
+  },
+  {
+    "id": "423-geometry",
+    "visualScore": 42,
+    "pass": false,
+    "issues": [
+      "CRITICAL: Caption describes right triangle but drawing is acute"
+    ]
+  },
+  {
+    "id": "424-geometry",
+    "visualScore": 74,
+    "pass": false,
+    "issues": [
+      "Missing vertex labels"
+    ]
+  },
+  {
+    "id": "425-geometry",
+    "visualScore": 48,
+    "pass": false,
+    "issues": [
+      "CRITICAL: Incircle not tangent to all sides"
+    ]
+  },
+  {
+    "id": "426-geometry",
+    "visualScore": 84,
+    "pass": true,
+    "issues": [
+      "Title white not gold"
+    ]
+  },
+  {
+    "id": "427-geometry",
+    "visualScore": 70,
+    "pass": false,
+    "issues": [
+      "VP/horizon placement confusing"
+    ]
+  },
+  {
+    "id": "428-geometry",
+    "visualScore": 66,
+    "pass": false,
+    "issues": [
+      "Vector overlap/crowding"
+    ]
+  },
+  {
+    "id": "429-geometry",
+    "visualScore": 62,
+    "pass": false,
+    "issues": [
+      "Title white centered",
+      "Empty transition frame"
+    ]
+  },
+  {
+    "id": "451-geometry",
+    "visualScore": 73,
+    "pass": false,
+    "issues": [
+      "Missing vertex labels on figure",
+      "Dark triangle fills"
+    ]
+  },
+  {
+    "id": "452-geometry",
+    "visualScore": 61,
+    "pass": false,
+    "issues": [
+      "CRITICAL: c\u00b2 label not on hypotenuse square",
+      "Text overlap"
+    ]
+  },
+  {
+    "id": "453-geometry",
+    "visualScore": 76,
+    "pass": false,
+    "issues": [
+      "Title white centered",
+      "Right-heavy layout"
+    ]
+  },
+  {
+    "id": "454-geometry",
+    "visualScore": 64,
+    "pass": false,
+    "issues": [
+      "No title frame",
+      "Zone A unused"
+    ]
+  },
+  {
+    "id": "455-geometry",
+    "visualScore": 74,
+    "pass": false,
+    "issues": [
+      "Title white centered",
+      "Missing axis labels"
+    ]
+  },
+  {
+    "id": "456-geometry",
+    "visualScore": 75,
+    "pass": false,
+    "issues": [
+      "Minor rectangle/square precision issue"
+    ]
+  },
+  {
+    "id": "457-geometry",
+    "visualScore": 70,
+    "pass": false,
+    "issues": [
+      "Low contrast caption",
+      "Minor axis reference mismatch"
+    ]
+  },
+  {
+    "id": "458-geometry",
+    "visualScore": 59,
+    "pass": false,
+    "issues": [
+      "CRITICAL: Focus-directrix distance may not match"
+    ]
+  },
+  {
+    "id": "88-geometry",
+    "visualScore": 68,
+    "pass": false,
+    "issues": [
+      "Title not gold",
+      "Unreadable angle labels",
+      "Equation/visual mismatch"
+    ]
+  },
+  {
+    "id": "89-geometry",
+    "visualScore": 62,
+    "pass": false,
+    "issues": [
+      "Text overlaps transversal",
+      "Clipped caption"
+    ]
+  },
+  {
+    "id": "90-geometry",
+    "visualScore": 58,
+    "pass": false,
+    "issues": [
+      "SAS ghosting",
+      "Stray arc artifact"
+    ]
+  },
+  {
+    "id": "91-geometry",
+    "visualScore": 52,
+    "pass": false,
+    "issues": [
+      "Overlapping degree labels",
+      "Broken end card"
+    ]
+  },
+  {
+    "id": "92-geometry",
+    "visualScore": 67,
+    "pass": false,
+    "issues": [
+      "Formula overlaps circle"
+    ]
+  },
+  {
+    "id": "93-geometry",
+    "visualScore": 65,
+    "pass": false,
+    "issues": [
+      "Overlapping subtitle lines"
+    ]
+  },
+  {
+    "id": "94-geometry",
+    "visualScore": 72,
+    "pass": false,
+    "issues": [
+      "Missing labeled sphere pass"
+    ]
+  },
+  {
+    "id": "95-geometry",
+    "visualScore": 58,
+    "pass": false,
+    "issues": [
+      "CRITICAL: Y-axis mislabel (-1 as 1)",
+      "Midpoint overlap"
+    ]
+  },
+  {
+    "id": "96-geometry",
+    "visualScore": 48,
+    "pass": false,
+    "issues": [
+      "CRITICAL: Overlapping shapes not valid tiling"
+    ]
+  },
+  {
+    "id": "97-geometry",
+    "visualScore": 77,
+    "pass": false,
+    "issues": [
+      "Edge count overlaps wireframe"
+    ]
+  },
+  {
+    "id": "98-geometry",
+    "visualScore": 83,
+    "pass": true,
+    "issues": [
+      "Title not gold"
+    ]
+  },
+  {
+    "id": "99-geometry",
+    "visualScore": 86,
+    "pass": true,
+    "issues": [
+      "Title not gold",
+      "Minor right-angle marker placement"
+    ]
+  }
+]

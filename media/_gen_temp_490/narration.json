@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "Correlation r measures how tightly points hug a straight line in standardized units.",
+    "Begin with points lying exactly on an upward sloping line, giving a correlation near one.",
+    "Slide points slightly off the line and watch r dip as scatter around the trend grows.",
+    "Perfect negative alignment sends r toward minus one with a downward sloping band.",
+    "If x gives no linear help predicting y, r hovers near zero despite any nonlinear pattern.",
+    "Outliers can lever r strongly, so always look at the scatter plot and not only the number.",
+    "Squaring r gives the fraction of variance explained by a linear model in simple regression.",
+    "Animating motion from order to chaos shows sensitivity that formulas alone hide.",
+    "Correlation never proves causation; it only quantifies linear association strength and direction.",
+    "So r summarizes straight-line fit while the cloud's shape tells the richer story."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

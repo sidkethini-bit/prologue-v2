@@ -1,0 +1,25 @@
+{
+  "segments": [
+    "A histogram is a special bar chart for numerical data: we sort values into bins, then stack bars to show how many land in each interval.",
+    "Start with raw measurements, like quiz scores or heights. Each number is one data point we will group, not a separate category label like in an ordinary bar graph.",
+    "Choose bin boundaries on a number line. Every bin covers a range, for example sixty up to but not including seventy, and the next bin covers seventy to eighty.",
+    "Sort each value into exactly one bin by seeing which interval it belongs to. Watch the dots slide into their home bins as we classify the data.",
+    "Count how many values fall in each bin. Those counts are called frequencies, and they tell you how crowded each interval is.",
+    "Draw bars that share the same width, one per bin. The height of each bar matches the frequency, so taller means more data landed there.",
+    "When you read a histogram, compare bar heights: the tallest bar shows where most of the data clusters, and short bars show sparse ranges.",
+    "To create a histogram, first pick a sensible bin width. Too many skinny bins look noisy; too few wide bins hide important detail.",
+    "Bars touch in a histogram because the horizontal axis is continuous: there is no gap between neighboring intervals on the number line.",
+    "Remember: bins sort continuous-style numbers, frequencies count the stack, and bar height shows how much data each interval holds."
+  ],
+  "silence_after": {
+    "0": 0.65,
+    "1": 0.65,
+    "2": 0.65,
+    "3": 0.65,
+    "4": 0.65,
+    "5": 0.65,
+    "6": 0.65,
+    "7": 0.65,
+    "8": 0.65
+  }
+}

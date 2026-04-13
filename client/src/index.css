@@ -1,0 +1,207 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Prologue — warm parchment/terracotta palette */
+    --background: 30 8% 10%;
+    --foreground: 40 15% 92%;
+    --card: 30 6% 15%;
+    --card-foreground: 40 15% 92%;
+    --popover: 30 6% 15%;
+    --popover-foreground: 40 15% 92%;
+    --primary: 18 45% 63%;
+    --primary-foreground: 30 8% 10%;
+    --secondary: 30 5% 24%;
+    --secondary-foreground: 40 10% 85%;
+    --muted: 30 5% 24%;
+    --muted-foreground: 40 5% 55%;
+    --accent: 18 45% 63%;
+    --accent-foreground: 30 8% 10%;
+    --destructive: 0 65% 50%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 30 6% 22%;
+    --input: 30 6% 22%;
+    --ring: 18 45% 63%;
+    --radius: 0.5rem;
+
+    /* Prologue custom tokens — from the brand palette */
+    --color-terracotta: #CC785C;       /* primary accent — buttons, highlights */
+    --color-sand: #D4A27F;             /* secondary warm accent */
+    --color-parchment: #EBDBBC;        /* warm cream — headings, important text */
+    --color-ink: #191919;              /* deepest background */
+    --color-surface-1: #262625;        /* card backgrounds */
+    --color-surface-2: #40403E;        /* elevated surface, borders */
+    --color-surface-3: #666663;        /* subtle borders */
+    --color-muted-1: #91918D;          /* secondary text */
+    --color-muted-2: #BFBFBA;          /* body text */
+    --color-muted-3: #E5E4DF;          /* light text on dark bg */
+    --color-light-1: #F0F0EB;          /* near-white text */
+    --color-light-2: #FAFAF7;          /* white — only for max contrast labels */
+
+    /* Semantic aliases */
+    --color-bg: var(--color-ink);
+    --color-surface: var(--color-surface-1);
+    --color-border: var(--color-surface-2);
+    --color-border-subtle: var(--color-surface-3);
+    --color-text: var(--color-light-1);
+    --color-text-muted: var(--color-muted-1);
+    --color-text-body: var(--color-muted-2);
+    --color-accent: var(--color-terracotta);
+    --color-accent-warm: var(--color-sand);
+    --color-heading: var(--color-parchment);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100dvh;
+    background-color: var(--color-ink);
+    color: var(--color-text);
+    font-family: 'DM Sans', system-ui, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  ::selection {
+    background: rgba(204, 120, 92, 0.28);
+    color: var(--color-light-2);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-terracotta);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: var(--color-ink); }
+::-webkit-scrollbar-thumb { background: var(--color-surface-2); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-surface-3); }
+
+/* Code editor */
+.code-editor {
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  tab-size: 4;
+}
+
+/* Fade in */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.fade-in { animation: fadeIn 0.3s ease forwards; }
+
+/* Spinner */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+.spinner {
+  width: 28px; height: 28px;
+  border: 2.5px solid rgba(204, 120, 92, 0.2);
+  border-top-color: var(--color-terracotta);
+  border-radius: 50%;
+  animation: spin 0.75s linear infinite;
+}
+
+/* Concept card */
+.concept-card {
+  transition: all 0.18s ease;
+  border: 1px solid var(--color-surface-2);
+}
+.concept-card:hover {
+  border-color: var(--color-terracotta);
+  box-shadow: 0 0 0 1px rgba(204,120,92,0.15), 0 4px 20px rgba(0,0,0,0.5);
+  transform: translateY(-1px);
+}
+.concept-card.selected {
+  border-color: var(--color-terracotta);
+  box-shadow: 0 0 0 2px rgba(204,120,92,0.2);
+}
+
+/* Subtitle overlay on video — sits above the native controls bar */
+.subtitle-overlay {
+  position: absolute;
+  bottom: 56px; /* clear the browser video controls */
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  pointer-events: none;
+  z-index: 10;
+  padding: 0 5%;
+  animation: subtitle-fade-in 0.2s ease-out;
+}
+@keyframes subtitle-fade-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.subtitle-text {
+  display: inline-block;
+  max-width: 88%;
+  background: rgba(0, 0, 0, 0.5);
+  color: #F0F0EB;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  padding: 6px 18px;
+  border-radius: 6px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  text-shadow: 0 1px 2px rgba(0,0,0,0.6);
+  letter-spacing: 0.01em;
+}
+
+/* Video wrapper */
+.video-wrapper {
+  position: relative;
+  background: #000;
+}
+/* When video-wrapper is the fullscreen element, fill the screen */
+.video-wrapper:fullscreen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+  background: #000;
+}
+.video-wrapper:fullscreen video {
+  max-height: 100vh !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain;
+}
+/* Ensure subtitle overlay stays visible in fullscreen */
+.video-wrapper:fullscreen .subtitle-overlay {
+  bottom: 72px;
+}
+
+/* Tab active state override for warm palette */
+[data-state="active"][role="tab"] {
+  background: var(--color-surface-2) !important;
+  color: var(--color-parchment) !important;
+}
