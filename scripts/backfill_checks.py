@@ -37,6 +37,50 @@ def count_scene_animations(dir_path: Path) -> int:
     return len(re.findall(r"self\.play\(", content))
 
 
+def read_scene_code(dir_path: Path) -> str:
+    scene = dir_path / "scene.py"
+    return scene.read_text() if scene.exists() else ""
+
+
+def estimate_overlap_risk(scene_code: str) -> tuple[int, list[str]]:
+    """Static heuristic: detect likely text/shape overlap from Manim code."""
+    deductions: list[str] = []
+    penalty = 0
+
+    play_calls = re.findall(r"self\.play\(([^)]+)\)", scene_code, re.DOTALL)
+    for i, call in enumerate(play_calls):
+        writes = len(re.findall(r"(?:Write|Create|FadeIn)\(", call))
+        if writes >= 6:
+            deductions.append(
+                f"self.play() call #{i+1} animates {writes} objects simultaneously — high overlap risk"
+            )
+            penalty += 3
+
+    small_buff = re.findall(r"next_to\([^)]*buff\s*=\s*([\d.]+)", scene_code)
+    for b in small_buff:
+        if float(b) < 0.15:
+            penalty += 2
+            deductions.append(f"Text positioned with very small buff={b} — likely collides with shape")
+            break
+
+    move_to_calls = re.findall(r'move_to\(\s*(.*?)\)', scene_code)
+    y_positions: list[float] = []
+    for m in move_to_calls:
+        y_match = re.search(r'DOWN\s*\*\s*([\d.]+)', m)
+        if y_match:
+            y_positions.append(float(y_match.group(1)))
+    y_positions.sort()
+    for j in range(1, len(y_positions)):
+        if y_positions[j] - y_positions[j-1] < 0.5:
+            penalty += 2
+            deductions.append(
+                f"Multiple elements at similar Y positions (DOWN*{y_positions[j-1]:.1f} vs DOWN*{y_positions[j]:.1f}) — overlap likely"
+            )
+            break
+
+    return penalty, deductions
+
+
 def get_segment_count(meta: dict) -> int:
     return meta.get("audioSegments", 0)
 
@@ -179,6 +223,14 @@ def generate_checks(meta: dict, dir_path: Path) -> list[dict]:
         layout_deductions.append("Short duration limits depth")
         layout_score = 12
 
+    scene_code = read_scene_code(dir_path)
+    if scene_code:
+        overlap_penalty, overlap_ded = estimate_overlap_risk(scene_code)
+        if overlap_penalty > 0:
+            layout_score = max(0, layout_score - overlap_penalty)
+            layout_deductions.extend(overlap_ded)
+            layout_note = "Structural overlap risk detected — agent visual validation recommended."
+
     # Audio-Visual Sync (15 points)
     sync_score = 15
     sync_deductions = []
@@ -199,14 +251,16 @@ def generate_checks(meta: dict, dir_path: Path) -> list[dict]:
         completeness_deductions.append("Fewer segments may leave subconcepts unexplored")
     completeness_note = f"Covers prompt requirements with {segments}-segment narration."
 
-    total = concept_score + visual_score + layout_score + sync_score + completeness_score
+    def _status(s: int, mx: int) -> str:
+        pct = s / mx if mx > 0 else 0
+        return "pass" if pct >= 0.8 else ("warn" if pct >= 0.5 else "fail")
 
     return [
         {
             "name": "Concept Accuracy",
             "score": concept_score,
             "maxPoints": 40,
-            "status": "pass" if concept_score >= 30 else "warn",
+            "status": _status(concept_score, 40),
             "deductions": concept_deductions,
             "note": concept_note
         },
@@ -214,7 +268,7 @@ def generate_checks(meta: dict, dir_path: Path) -> list[dict]:
             "name": "Visual Construction",
             "score": visual_score,
             "maxPoints": 20,
-            "status": "pass" if visual_score >= 15 else "warn",
+            "status": _status(visual_score, 20),
             "deductions": visual_deductions,
             "note": visual_note
         },
@@ -222,7 +276,7 @@ def generate_checks(meta: dict, dir_path: Path) -> list[dict]:
             "name": "Layout & Readability",
             "score": layout_score,
             "maxPoints": 15,
-            "status": "pass" if layout_score >= 12 else "warn",
+            "status": _status(layout_score, 15),
             "deductions": layout_deductions,
             "note": layout_note
         },
@@ -230,7 +284,7 @@ def generate_checks(meta: dict, dir_path: Path) -> list[dict]:
             "name": "Audio-Visual Sync",
             "score": sync_score,
             "maxPoints": 15,
-            "status": "pass" if sync_score >= 13 else "warn",
+            "status": _status(sync_score, 15),
             "deductions": sync_deductions,
             "note": sync_note
         },
@@ -238,7 +292,7 @@ def generate_checks(meta: dict, dir_path: Path) -> list[dict]:
             "name": "Completeness",
             "score": completeness_score,
             "maxPoints": 10,
-            "status": "pass" if completeness_score >= 7 else "warn",
+            "status": _status(completeness_score, 10),
             "deductions": completeness_deductions,
             "note": completeness_note
         }
@@ -294,7 +348,12 @@ def main():
             continue
 
         checks = generate_checks(meta, dir_path)
+        computed_score = sum(c["score"] for c in checks)
+        computed_overall = "pass" if computed_score >= 75 else ("warn" if computed_score >= 50 else "fail")
+
         meta["checks"] = checks
+        meta["score"] = computed_score
+        meta["overall"] = computed_overall
         meta["validationNote"] = (
             f"Self-assessed (no vision model). {meta.get('audioSegments', 0)} audio segments "
             f"synced to animation steps via per-segment TTS timing."
@@ -303,8 +362,7 @@ def main():
         with open(meta_path, "w") as f:
             json.dump(meta, f, indent=2)
 
-        total = sum(c["score"] for c in checks)
-        print(f"  {d}: added {len(checks)} checks (total: {total}/100)")
+        print(f"  {d}: added {len(checks)} checks (total: {computed_score}/100, {computed_overall})")
         updated += 1
 
     print(f"\nBackfill complete: {updated} updated, {skipped} already had checks")

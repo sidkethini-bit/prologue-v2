@@ -57,9 +57,13 @@ ACT 4 — FORMULA / SUMMARY (~15% of total)
   • self.wait(3) so the viewer can study the formula
 
 ACT 5 — CONCLUSION (~15% of total) ← NEVER skip or rush this act
-  • Clear the screen first: FadeOut all remaining objects
+  • KEEP the main diagram/figure visible — do NOT FadeOut the core visual. Only FadeOut
+    secondary text (explanations, proof steps, labels that clutter). The viewer should see
+    the diagram alongside the takeaway text.
+  • If the diagram is complex, scale it down (e.g., .scale(0.6)) and shift it to one side
+    to make room for the takeaway text on the other side.
   • Show "Key Takeaway:" header in GOLD at top center
-  • Display 1-2 sentence summary of the core concept below it
+  • Display 1-2 sentence summary of the core concept (positioned to avoid overlapping the diagram)
   • self.wait(3) — let the viewer read the takeaway
   • Show the key formula one final time in the center (if applicable)
   • End with self.wait(5) — the animation MUST hold on the final frame for several seconds
@@ -90,9 +94,12 @@ ACT 4 — FORMULA / SUMMARY (~15% of total)
   • Highlight key parts of the formula in different colors
 
 ACT 5 — CONCLUSION (~15% of total) ← NEVER skip or rush this act
-  • Clear the screen first: FadeOut all remaining objects
+  • KEEP the main diagram/figure visible — do NOT FadeOut the core visual. Only FadeOut
+    secondary text (explanations, proof steps, labels that clutter). The viewer should see
+    the diagram alongside the takeaway text.
+  • If the diagram is complex, scale it down and shift it to one side for the takeaway text.
   • Show "Key Takeaway:" header in GOLD at top center
-  • Display 1-2 sentence summary below it
+  • Display 1-2 sentence summary (positioned to avoid overlapping the diagram)
   • self.wait(2) — let the viewer read
   • End with self.wait(4) — the animation MUST hold on the final frame
   • The voiceover MUST have a proper closing sentence and finish speaking before the animation ends"""
@@ -272,7 +279,8 @@ ENDING_RULES = """
 ENDING AND PACING RULES
 ═══════════════════════════════════════════
   • Last self.wait() must be self.wait(5) minimum
-  • Before final wait: FadeOut ALL objects, then show takeaway summary
+  • Before final wait: FadeOut secondary text/labels, but KEEP the main diagram visible
+  • Show the diagram alongside the takeaway summary — scale down and shift if needed
   • Takeaway text on screen for at least 4 seconds
   • Total self.wait() calls should sum to at least 20% of animation time
   • Between every Create/Write/Transform: self.wait(1) minimum

@@ -28,12 +28,16 @@ class CircleTangentTheoremsScene(Scene):
         t_dot = Dot(T, color=YELLOW)
         t_lbl = MathTex("T", font_size=28, color=YELLOW).next_to(t_dot, UR, buff=0.1)
         radius_line = Line(O, T, color=BLUE, stroke_width=3)
-        tangent = Line(T + UP * 1.8, T + DOWN * 1.8, color=GREEN, stroke_width=2)
+        tangent = Line(T + DOWN * 1.8, T + UP * 1.8, color=GREEN, stroke_width=2)
         self.play(Create(radius_line), FadeIn(t_dot), Write(t_lbl), run_time=0.8)
         self.play(Create(tangent), run_time=0.6)
         self.wait(d[2] - 1.4)
 
-        ra = RightAngle(radius_line, tangent, length=0.2, color=YELLOW)
+        sq_size = 0.2
+        ra = VGroup(
+            Line(T + LEFT * sq_size, T + LEFT * sq_size + UP * sq_size, stroke_width=2, color=YELLOW),
+            Line(T + UP * sq_size, T + LEFT * sq_size + UP * sq_size, stroke_width=2, color=YELLOW),
+        )
         perp_text = MathTex(r"OT \perp \text{tangent}", font_size=30).to_edge(DOWN, buff=0.5)
         self.play(Create(ra), Write(perp_text), run_time=0.8)
         self.wait(d[3] - 0.8)

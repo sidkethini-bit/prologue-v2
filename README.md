@@ -1,143 +1,212 @@
-# Prologue
+# Prologue v2
 
-**Math Animation App for Teachers**  
-Generate, narrate, and present animated math explanations — powered by Manim, Claude AI, and ElevenLabs.
+**Math animation app for teachers** — generate, narrate, and present animated math explanations powered by Manim, Claude/OpenAI, and TTS.
 
 ![Prologue](https://img.shields.io/badge/stack-React%20%2B%20Manim%20%2B%20Claude-CC785C?style=flat-square)
 
 ---
 
-## What It Does
+## Quick start
 
-Teachers type any math concept (e.g. "Pythagorean theorem", "Taylor series", "matrix transformations") and Prologue:
+```bash
+# 1. Install dependencies
+npm install
+pip install manim==0.20.1 edge-tts
 
-1. **Writes** a 75-second Manim animation script via Claude Sonnet
-2. **Renders** it with Manim v0.20.1
-3. **Narrates** it with ElevenLabs TTS (Brian voice)
-4. **Syncs** audio and subtitles to the video timeline
-5. **Saves** every generation to history (up to 50 entries, pin to keep forever)
+# 2. Configure API keys (never commit .env)
+cp .env.example .env
+# Edit .env — at minimum set ANTHROPIC_API_KEY
 
-There is also a **Library** of 9 pre-built concepts and a **Code editor** for writing raw Manim scenes.
+# 3. Start the dev server
+npm run dev
+```
+
+Open **http://localhost:4444** in your browser.
 
 ---
 
-## Tech Stack
+## What it does
 
-| Layer | Technology |
-|-------|-----------|
-| Frontend | React 18 + TypeScript + Vite + Tailwind CSS v3 + shadcn/ui |
-| Backend | Express + TypeScript (Node 20) |
-| Animation | Manim Community v0.20.1 (Python 3.12) |
-| AI | Claude (`claude-sonnet-4-6` by default; override with `ANTHROPIC_MODEL`) via `@anthropic-ai/sdk` |
-| TTS | ElevenLabs (`ELEVENLABS_API_KEY`); optional legacy Perplexity `pplx` SDK |
-| Muxing | ffmpeg (audio/video sync, atempo speed adjustment) |
+Type any math concept (e.g. "Pythagorean theorem", "circle tangent theorems") and Prologue:
+
+1. **Plans** the animation with an LLM (Claude or OpenAI)
+2. **Writes** Manim Python code
+3. **Renders** the animation with Manim v0.20.1
+4. **Narrates** it with TTS (ElevenLabs, edge-tts, or macOS `say`)
+5. **Syncs** audio and subtitles to the video timeline
+6. **Validates** quality with optional Claude Vision keyframe review
+7. **Saves** generations to history and a batch library
 
 ---
 
 ## Prerequisites
 
-- **Node.js** 20+
-- **Python** 3.12+
-- **Manim Community** v0.20.1: `pip install manim==0.20.1`
-- **ffmpeg**: `apt install ffmpeg` or `brew install ffmpeg`
-- **Anthropic API key** — set `ANTHROPIC_API_KEY` in the environment or in a `.env` file at the project root (loaded automatically on server start). Optional: `ANTHROPIC_MODEL`, `ANTHROPIC_BASE_URL` (corporate gateway)
+| Requirement | Install |
+|-------------|---------|
+| Node.js 20+ | `node --version` |
+| Python 3.12+ | `python3 --version` |
+| Manim Community 0.20.1 | `pip install manim==0.20.1` |
+| ffmpeg | `brew install ffmpeg` or `apt install ffmpeg` |
+| edge-tts (free TTS) | `pip install edge-tts` |
 
-**Corporate TLS / “unable to get local issuer certificate”:** Your network may MITM HTTPS with an internal CA that Node’s built-in bundle does not trust. On **Node 22.19+**, run **`npm run dev:with-system-ca`** (sets `NODE_USE_SYSTEM_CA=1` so Node uses the OS trust store for **Claude**). That flag does **not** apply to **Python** (Manim / ElevenLabs TTS): add the same org PEM to **`.env`** as **`NODE_EXTRA_CA_CERTS=/absolute/path/to/corp-root.pem`** (loaded into the server process and inherited by `python3`), or use the other bundle vars listed under ElevenLabs below.
+**API keys** (in `.env`, not committed):
 
-- **ElevenLabs (voiceover)** — set **`ELEVENLABS_API_KEY`** in `.env` (from [ElevenLabs](https://elevenlabs.io/)). Optional: **`ELEVENLABS_VOICE_ID`** (default Brian), **`ELEVENLABS_MODEL_ID`** (default `eleven_multilingual_v2`). TTS runs in **Python** against `api.elevenlabs.io`. For corporate TLS inspection, put your org root PEM in **`NODE_EXTRA_CA_CERTS`** (same as Node) or **`ELEVENLABS_CA_BUNDLE`** / **`SSL_CERT_FILE`** / **`REQUESTS_CA_BUNDLE`** — `generate_tts.py` loads the first file that exists. Last-resort dev only: **`PROLOGUE_INSECURE_TTS_SSL=1`** (disables TLS verify for ElevenLabs calls only).
-- **Perplexity `pplx` SDK** (optional) — only if you use TTS **without** `ELEVENLABS_API_KEY` in an environment that provides `pplx.python.sdks.llm_api`.
+- `ANTHROPIC_API_KEY` — required for AI generation (or use `OPENAI_API_KEY`)
+- `ELEVENLABS_API_KEY` — optional; higher-quality voiceover (otherwise uses edge-tts)
 
 ---
 
-## Setup & Running
+## Running the server
 
 ```bash
-# 1. Install dependencies
-npm install
-
-# 2. API keys — create `.env` in the project root (do not commit it), e.g.:
-#    ANTHROPIC_API_KEY=sk-ant-...
-#    ELEVENLABS_API_KEY=...   # required for narrated video (ElevenLabs)
-#    The dev server loads `.env` on startup.
-
-# 3a. Development
+# Standard dev server (port 4444)
 npm run dev
 
-# 3b. Production — build then run
-npm run build
-ANTHROPIC_API_KEY=your_key_here node dist/index.cjs
+# Use OS certificate store (corporate networks / Node 22.19+)
+npm run dev:with-system-ca
+
+# Enable visual quality validation on generated animations
+PROLOGUE_VALIDATE=1 npm run dev
+
+# Bypass TLS certificate verification (local dev only — insecure)
+NODE_TLS_REJECT_UNAUTHORIZED=0 npm run dev
 ```
 
-The app runs on **http://localhost:4444** (override with `PORT`).
+**Production:**
 
-> **Note on TTS:** Voiceover uses **ElevenLabs** when `ELEVENLABS_API_KEY` is set. Without it, the app still renders video but **without** narration (unless the legacy Perplexity `pplx` SDK is available).
+```bash
+npm run build
+ANTHROPIC_API_KEY=your_key node dist/index.cjs
+```
+
+Override port with `PORT=3000 npm run dev`.
 
 ---
 
-## Project Structure
+## Environment variables
+
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `ANTHROPIC_API_KEY` | — | Anthropic API key for LLM generation |
+| `OPENAI_API_KEY` | — | OpenAI API key (alternative LLM) |
+| `PROLOGUE_LLM_PROVIDER` | auto | `anthropic` or `openai` |
+| `ANTHROPIC_MODEL` | `claude-sonnet-4-6` | Claude model name |
+| `PROLOGUE_TTS_BACKEND` | auto | `elevenlabs`, `edge`, `macos`, or `auto` |
+| `ELEVENLABS_API_KEY` | — | ElevenLabs TTS key |
+| `PROLOGUE_VALIDATE` | `0` | Set `1` to run vision-based QC |
+| `PROLOGUE_TTS_ENABLED` | `1` | Set `0` to skip voiceover |
+| `PORT` | `4444` | Server port |
+| `BATCH_API_BASE` | `http://localhost:4444` | URL for batch generator |
+
+See `.env.example` for the full list.
+
+---
+
+## Using the web UI
+
+1. Start the server (`npm run dev`)
+2. Open http://localhost:4444
+3. Enter a math prompt in the generator (e.g. "Show the quadratic formula")
+4. Wait for render + optional narration (can take 1–3 minutes)
+5. Play the video; toggle closed captions with the CC button
+6. Browse **History** for past generations or **Library** for pre-built concepts
+7. Use the **Code editor** to write and run raw Manim scenes
+
+---
+
+## Batch generation (CLI)
+
+Generate many animations from `server/batch-prompts.json`:
+
+```bash
+# Terminal 1 — start server with validation
+PROLOGUE_VALIDATE=1 npm run dev
+
+# Terminal 2 — run batch generator
+npx tsx server/batch-generate.ts --first-per-topic
+npx tsx server/batch-generate.ts --ids 251,252
+npx tsx server/batch-generate.ts --workers 2 --tts
+```
+
+Options: `--ids`, `--first-per-topic`, `--workers N`, `--tts`, `--reuse-feedback`.
+
+---
+
+## Sync pipeline (Python)
+
+For pre-generated `scene.py` + `narration.json` in a temp folder:
+
+```bash
+python3 scripts/sync_pipeline.py 251
+```
+
+This runs TTS, patches timing, renders Manim, muxes audio, extracts validation keyframes, and saves to `media/batch-library/`.
+
+**Visual validation workflow:**
+
+```bash
+# Extract keyframes for inspection
+python3 scripts/batch_validate_keyframes.py --ids 251,252
+
+# Save an agent-produced quality report
+python3 scripts/save_validation.py 251 '{"score":68,"overall":"warn","checks":[...]}'
+```
+
+---
+
+## Project structure
 
 ```
-mathviz/
-├── client/
-│   └── src/
-│       ├── pages/
-│       │   └── Home.tsx          # Main UI (video player, AI generator, history, library)
-│       ├── assets/videos/        # Static library MP4s (bundled at build time)
-│       └── index.css             # Global styles + Prologue color palette
+prologue-v2/
+├── client/src/          # React UI (Vite + Tailwind + shadcn)
 ├── server/
-│   ├── routes.ts                 # Express API routes + LLM orchestration
-│   ├── render_custom_helper.py   # Manim render script with 16-rule sanitizer
-│   ├── generate_tts.py           # ElevenLabs TTS script
-│   └── manim_scenes/
-│       └── concepts.py           # Pre-built library scene classes
+│   ├── routes.ts        # Express API + LLM orchestration
+│   ├── batch-generate.ts
+│   ├── generate_tts.py
+│   └── render_custom_helper.py
+├── scripts/
+│   ├── animation_prompt.py   # LLM prompt templates
+│   ├── sync_pipeline.py      # Batch render + TTS pipeline
+│   └── batch_validate_keyframes.py
 ├── media/
-│   ├── history/history.json      # Persistent generation history
-│   ├── library/*.json            # AI-generated library entries (video + subtitles)
-│   └── tts_cache/                # Cached TTS audio files
-├── dist/                         # Built output (gitignored)
+│   ├── batch-library/   # Generated animations (scene.py + metadata)
+│   └── history/         # User generation history (gitignored)
+├── .env.example         # Template — copy to .env
 └── README.md
 ```
 
 ---
 
-## API Endpoints
+## API endpoints
 
 | Method | Path | Description |
 |--------|------|-------------|
-| `POST` | `/api/generate` | Generate animation from prompt (AI pipeline) |
-| `GET` | `/api/history` | List history entries (metadata only) |
-| `GET` | `/api/history/:id/video` | Fetch video + subtitles for a history entry |
-| `DELETE` | `/api/history/:id` | Delete a history entry |
-| `PATCH` | `/api/history/:id/pin` | Pin/unpin a history entry |
-| `GET` | `/api/library/:id` | Fetch a pre-generated library entry |
-| `GET` | `/api/scenes` | List available library scene IDs |
-| `POST` | `/api/render` | Render a pre-built library scene |
-| `POST` | `/api/render-custom` | Render raw user-written Manim code |
+| `POST` | `/api/generate` | Generate animation from prompt |
+| `GET` | `/api/batch-library` | List batch library entries |
+| `GET` | `/api/history` | List generation history |
+| `GET` | `/api/history/:id/video` | Fetch video + subtitles |
+| `POST` | `/api/render-custom` | Render raw Manim code |
+| `GET` | `/api/scenes` | List pre-built library scenes |
 
 ---
 
-## Color Palette (Prologue Brand)
+## Corporate TLS / certificate issues
 
-| Token | Hex | Use |
-|-------|-----|-----|
-| `--color-terracotta` | `#CC785C` | Primary accent, buttons |
-| `--color-sand` | `#D4A27F` | Secondary warm accent |
-| `--color-parchment` | `#EBDBBC` | Headings, important text |
-| `--color-ink` | `#191919` | Deepest background |
-| `--color-surface-1` | `#262625` | Card backgrounds |
-| `--color-surface-2` | `#40403E` | Elevated surfaces, borders |
-| `--color-surface-3` | `#666663` | Subtle borders |
+If you see `unable to get local issuer certificate`:
+
+1. Try `npm run dev:with-system-ca` (Node 22.19+)
+2. Add your org root CA: `NODE_EXTRA_CA_CERTS=/path/to/corp.pem` in `.env`
+3. Last resort (dev only): `NODE_TLS_REJECT_UNAUTHORIZED=0 npm run dev`
+
+For Python TTS/Manim TLS, use `NODE_EXTRA_CA_CERTS` or `ELEVENLABS_CA_BUNDLE` in `.env`.
 
 ---
 
-## Features
+## Security notes
 
-- **In-page fullscreen** — click the maximize button to go fullscreen in the same tab; press Escape or click again to exit
-- **Closed captions** — off by default, toggle with the CC button; subtitles are synced to the animation timeline
-- **Narrated voiceover** — every AI-generated animation includes a synchronized voiceover
-- **History** — last 50 generations saved; pin entries to keep them forever
-- **Library** — 9 pre-built animations covering Geometry, Calculus, Algebra, Trigonometry, Linear Algebra, and Statistics
-- **Code editor** — write and run raw Manim scenes directly in the browser
+- **Never commit `.env`** — it is gitignored. Use `.env.example` as a template.
+- Do not use `NODE_TLS_REJECT_UNAUTHORIZED=0` in production.
+- API keys are read from environment variables only; no secrets are stored in source code.
 
 ---
 

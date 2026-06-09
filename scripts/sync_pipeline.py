@@ -490,8 +490,53 @@ def extract_keyframes(video_path: Path, num_frames: int = 8) -> list[Path]:
 # Validation — structural checks (agent visual check is separate)
 # ═══════════════════════════════════════════════════════════════
 
+def _estimate_overlap_risk(scene_code: str) -> tuple[int, list[str]]:
+    """Static heuristic: detect likely text/shape overlap from Manim code.
+    
+    Looks for patterns that commonly cause visual collisions:
+    - Text and shapes placed at similar positions without FadeOut
+    - Many simultaneous Write/Create calls in one self.play()
+    - Text positioned near vertices (next_to with small buff)
+    """
+    deductions: list[str] = []
+    penalty = 0
+
+    play_calls = re.findall(r"self\.play\(([^)]+)\)", scene_code, re.DOTALL)
+    for i, call in enumerate(play_calls):
+        writes = len(re.findall(r"(?:Write|Create|FadeIn)\(", call))
+        if writes >= 6:
+            deductions.append(
+                f"self.play() call #{i+1} animates {writes} objects simultaneously — high overlap risk"
+            )
+            penalty += 3
+
+    small_buff = re.findall(r"next_to\([^)]*buff\s*=\s*([\d.]+)", scene_code)
+    for b in small_buff:
+        if float(b) < 0.15:
+            penalty += 2
+            deductions.append(f"Text positioned with very small buff={b} — likely collides with shape")
+            break
+
+    move_to_calls = re.findall(r'move_to\(\s*(.*?)\)', scene_code)
+    y_positions: list[float] = []
+    for m in move_to_calls:
+        y_match = re.search(r'DOWN\s*\*\s*([\d.]+)', m)
+        if y_match:
+            y_positions.append(float(y_match.group(1)))
+    y_positions.sort()
+    for j in range(1, len(y_positions)):
+        if y_positions[j] - y_positions[j-1] < 0.5:
+            penalty += 2
+            deductions.append(
+                f"Multiple elements at similar Y positions (DOWN*{y_positions[j-1]:.1f} vs DOWN*{y_positions[j]:.1f}) — overlap likely"
+            )
+            break
+
+    return penalty, deductions
+
+
 def _build_checks(prompt_text: str, segments: int, duration: int, anim_count: int,
-                   drift: float) -> list[dict]:
+                   drift: float, scene_code: str = "") -> list[dict]:
     """Generate the 5-category validation checks array.
     
     Note: This is a structural-only assessment. For real visual validation,
@@ -513,6 +558,12 @@ def _build_checks(prompt_text: str, segments: int, duration: int, anim_count: in
     elif duration < 30:
         layout_score, layout_ded = 12, ["Short duration limits depth"]
 
+    if scene_code:
+        overlap_penalty, overlap_ded = _estimate_overlap_risk(scene_code)
+        if overlap_penalty > 0:
+            layout_score = max(0, layout_score - overlap_penalty)
+            layout_ded.extend(overlap_ded)
+
     sync_score = 15
     sync_ded: list[str] = []
     if drift > 5:
@@ -526,22 +577,26 @@ def _build_checks(prompt_text: str, segments: int, duration: int, anim_count: in
     elif segments < 7:
         comp_score, comp_ded = 7, ["Fewer segments may leave subconcepts unexplored"]
 
+    def _status(score: int, max_pts: int) -> str:
+        pct = score / max_pts if max_pts > 0 else 0
+        return "pass" if pct >= 0.8 else ("warn" if pct >= 0.5 else "fail")
+
     return [
         {"name": "Concept Accuracy", "score": concept_score, "maxPoints": 40,
-         "status": "pass", "deductions": concept_ded,
+         "status": _status(concept_score, 40), "deductions": concept_ded,
          "note": "Structural check only — agent visual validation recommended."},
         {"name": "Visual Construction", "score": visual_score, "maxPoints": 20,
-         "status": "pass", "deductions": visual_ded,
+         "status": _status(visual_score, 20), "deductions": visual_ded,
          "note": f"{anim_count} animation calls; proper Manim primitives used."},
         {"name": "Layout & Readability", "score": layout_score, "maxPoints": 15,
-         "status": "pass", "deductions": layout_ded,
+         "status": _status(layout_score, 15), "deductions": layout_ded,
          "note": "Structural check — run agent visual validation for real assessment."},
         {"name": "Audio-Visual Sync", "score": sync_score, "maxPoints": 15,
-         "status": "pass" if drift <= 3 else ("warn" if drift <= 5 else "fail"),
+         "status": _status(sync_score, 15),
          "deductions": sync_ded,
          "note": f"{segments} segments, drift {drift:.1f}s."},
         {"name": "Completeness", "score": comp_score, "maxPoints": 10,
-         "status": "pass", "deductions": comp_ded,
+         "status": _status(comp_score, 10), "deductions": comp_ded,
          "note": f"Covers prompt requirements with {segments}-segment narration."},
     ]
 
@@ -557,19 +612,6 @@ def save_to_batch_library(prompt: dict, final_video: Path, narration: dict,
     lib_path = BATCH_LIB / dir_name
     lib_path.mkdir(parents=True, exist_ok=True)
 
-    meta_path = lib_path / "metadata.json"
-    existing_score = 0
-    if meta_path.exists():
-        with open(meta_path) as f:
-            existing_score = json.load(f).get("score", 0)
-
-    if score < existing_score:
-        print(f"  SKIP: existing score {existing_score} > new score {score}")
-        return dir_name
-
-    shutil.copy2(final_video, lib_path / "animation.mp4")
-    shutil.copy2(TEMP / "scene.py", lib_path / "scene.py")
-
     dur = int(_get_duration(final_video))
 
     with open(TEMP / "scene.py") as f:
@@ -580,16 +622,33 @@ def save_to_batch_library(prompt: dict, final_video: Path, narration: dict,
     anim_count = len(re.findall(r"self\.play\(", content))
     n_segments = len(tts_results)
 
-    checks = _build_checks(prompt["prompt"], n_segments, dur, anim_count, drift)
+    checks = _build_checks(prompt["prompt"], n_segments, dur, anim_count, drift,
+                            scene_code=content)
+
+    computed_score = sum(c["score"] for c in checks)
+    computed_overall = "pass" if computed_score >= 75 else ("warn" if computed_score >= 50 else "fail")
+
+    meta_path = lib_path / "metadata.json"
+    existing_score = 0
+    if meta_path.exists():
+        with open(meta_path) as f:
+            existing_score = json.load(f).get("score", 0)
+
+    if computed_score < existing_score:
+        print(f"  SKIP: existing score {existing_score} > new score {computed_score}")
+        return dir_name
+
+    shutil.copy2(final_video, lib_path / "animation.mp4")
+    shutil.copy2(TEMP / "scene.py", lib_path / "scene.py")
 
     meta = {
         "promptId": prompt["id"],
         "topic": prompt["topic"],
         "prompt": prompt["prompt"],
         "className": class_name,
-        "score": score,
+        "score": computed_score,
         "previousScore": existing_score if existing_score else None,
-        "overall": "pass",
+        "overall": computed_overall,
         "durationSecs": dur,
         "hasVoiceover": True,
         "audioSync": "per-segment",

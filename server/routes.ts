@@ -343,15 +343,29 @@ Deduction guide:
 
 3. LAYOUT & READABILITY — 15 points max
 ═══════════════════════════════════════════
+THIS IS THE MOST COMMONLY MISSED ISSUE. Examine EVERY frame carefully for overlap.
+
+For EACH frame, check:
+- Do any text labels, formulas, or annotations overlap with shapes (lines, triangles, circles, arcs)?
+- Do any text elements overlap with OTHER text elements?
+- Are vertex/point labels colliding with nearby text (e.g., proof steps, descriptions)?
+- When multiple elements are shown simultaneously (e.g., a geometric figure + proof text), do they share the same vertical/horizontal space and collide?
 - Is text readable and appropriately sized?
-- Are text labels, formulas, or shapes overlapping or obscuring each other in ANY frame?
 - Are objects within the visible frame (nothing cut off at edges)?
 - Is the screen well-organized or cluttered?
 
+Common overlap patterns to watch for:
+- Proof text rows placed at the same Y-coordinate as shape vertices
+- Labels like "CPCTC", "Given", etc. colliding with vertex labels (A, B, C)
+- Text placed along or near geometric edges (triangle sides, lines)
+- Multiple text items stacked without sufficient vertical spacing
+
 Deduction guide:
-- Critical text unreadable or major overlap: -10 to -15
-- Moderate overlap or clutter: -5 to -8
-- Minor spacing issues: -2 to -4
+- Text overlapping shapes or other text, making content unreadable: -10 to -15
+- Moderate overlap where content is partially obscured but still guessable: -5 to -8
+- Crowded layout with elements very close but not directly overlapping: -3 to -5
+- Minor spacing issues: -2 to -3
+- IMPORTANT: Deduct for EACH frame where overlap occurs, not just once overall
 
 4. ENDING & PACING — 15 points max
 ═══════════════════════════════════════════
@@ -361,12 +375,14 @@ IMPORTANT: Look carefully at the LAST 2-3 frames.
 - Is the final frame a proper ending screen, or does it look like the animation was cut off?
 - Does the pacing feel rushed at the end? (lots of new content crammed into final frames)
 - Is there a proper self.wait() at the end giving the viewer time to absorb the final content?
+- Is the main diagram/figure STILL VISIBLE during the Key Takeaway? The diagram should remain on screen (possibly scaled down and shifted to one side) so the viewer can see both the visual and the summary text together. If the ending shows ONLY text with no diagram, that is a deduction.
 
 Deduction guide:
 - Animation clearly cut off mid-sentence or mid-animation: -12 to -15
 - Ends too abruptly (no summary, no final pause, content still appearing): -8 to -12
+- Diagram completely removed during Key Takeaway (only text visible): -4 to -6
 - Ending exists but feels rushed: -4 to -6
-- Proper conclusion with final pause: 0 deductions
+- Proper conclusion with diagram visible and final pause: 0 deductions
 
 5. COMPLETENESS — 10 points max
 ═══════════════════════════════════════════
@@ -759,9 +775,13 @@ ACT 4 — FORMULA / SUMMARY (~15% of total)
   • self.wait(3) so the viewer can study the formula
 
 ACT 5 — CONCLUSION (~15% of total) ← NEVER skip or rush this act
-  • Clear the screen first: FadeOut all remaining objects
+  • KEEP the main diagram/figure visible — do NOT FadeOut the core visual. Only FadeOut
+    secondary text (explanations, proof steps, labels that clutter). The viewer should see
+    the diagram alongside the takeaway text.
+  • If the diagram is complex, scale it down (e.g., .scale(0.6)) and shift it to one side
+    to make room for the takeaway text on the other side.
   • Show "Key Takeaway:" header in GOLD at top center
-  • Display 1-2 sentence summary of the core concept below it
+  • Display 1-2 sentence summary of the core concept (positioned to avoid overlapping the diagram)
   • self.wait(3) — let the viewer read the takeaway
   • Show the key formula one final time in the center (if applicable)
   • End with self.wait(5) — the animation MUST hold on the final frame for several seconds
@@ -790,9 +810,12 @@ ACT 4 — FORMULA / SUMMARY (~15% of total)
   • Highlight key parts of the formula in different colors
 
 ACT 5 — CONCLUSION (~15% of total) ← NEVER skip or rush this act
-  • Clear the screen first: FadeOut all remaining objects
+  • KEEP the main diagram/figure visible — do NOT FadeOut the core visual. Only FadeOut
+    secondary text (explanations, proof steps, labels that clutter). The viewer should see
+    the diagram alongside the takeaway text.
+  • If the diagram is complex, scale it down and shift it to one side for the takeaway text.
   • Show "Key Takeaway:" header in GOLD at top center
-  • Display 1-2 sentence summary below it
+  • Display 1-2 sentence summary (positioned to avoid overlapping the diagram)
   • self.wait(2) — let the viewer read
   • End with self.wait(4) — the animation MUST hold on the final frame
   • The voiceover MUST have a proper closing sentence and finish speaking before the animation ends`}
@@ -903,7 +926,8 @@ GEOMETRIC PRECISION RULES — prevents inaccuracy
 ENDING AND PACING RULES — prevents abrupt cutoff
 ═══════════════════════════════════════════
   • The LAST self.wait() in construct() must be self.wait(5) minimum
-  • Before the final wait, FadeOut ALL objects, then show the takeaway summary
+  • Before the final wait: FadeOut secondary text/labels, but KEEP the main diagram visible
+  • Show the diagram alongside the takeaway summary — scale down and shift to one side if needed
   • The takeaway text must be on screen for at least 4 seconds (self.wait(4) after creating it)
   • Count your total self.wait() calls — they should sum to at least 20% of total animation time
   • Between every Create/Write/Transform, add self.wait(1) minimum so the viewer can process
