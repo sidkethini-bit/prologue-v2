@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T05:58:27.454625+00:00",
-  "agentVisualScore": 70,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Fibonacci arrows overlap numeric sequence"
-  ]
+  "agentVisualScore": 91,
+  "agentVisualPass": true,
+  "agentVisualIssues": []
 }

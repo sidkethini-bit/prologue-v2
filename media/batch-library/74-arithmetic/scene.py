@@ -64,7 +64,7 @@ class SignedNumbersLineScene(Scene):
         self.wait(d[7] - 2.25)
 
         self.play(FadeOut(ar3), FadeOut(cap3), FadeOut(e), FadeOut(f), run_time=0.5)
-        sumtxt = Text("Each +/− is a move along the line", font_size=32)
+        sumtxt = Text("Each +/− is a move along the line", font_size=32).to_edge(UP, buff=0.3)
         self.play(FadeIn(sumtxt), run_time=0.75)
         self.wait(d[8] - 1.25)
 

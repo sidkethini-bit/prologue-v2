@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T04:58:54.776952+00:00",
-  "agentVisualScore": 88,
+  "agentVisualScore": 93,
   "agentVisualPass": true,
-  "agentVisualIssues": [
-    "Typo/extra space in title"
-  ]
+  "agentVisualIssues": []
 }

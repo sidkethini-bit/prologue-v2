@@ -54,7 +54,7 @@ class FractionNumberLineAddScene(Scene):
         self.wait(d[4] - 0.7)
 
         self.play(FadeOut(cap2), run_time=0.35)
-        hint = Text(r"Add $\frac{1}{3}+\frac{1}{4}$ by chaining jumps from 0", font_size=28).to_edge(DOWN)
+        hint = Text("Add 1/3 + 1/4 by chaining jumps from 0", font_size=28).to_edge(DOWN)
         self.play(Write(hint), run_time=0.85)
         self.play(Indicate(d_third, scale_factor=1.15), Indicate(d_quarter, scale_factor=1.15), run_time=0.9)
         self.wait(d[5] - 0.85 - 0.9 - 0.35)
@@ -84,7 +84,7 @@ class FractionNumberLineAddScene(Scene):
             color=YELLOW,
             stroke_width=4,
         )
-        lab_a = MathTex(r"4\text{ twelfths}", font_size=28).next_to(a0, UP, buff=0.15)
+        lab_a = MathTex(r"4\text{ twelfths}", font_size=28).next_to(a0, UP, buff=0.25)
         self.play(GrowFromCenter(a0), Write(lab_a), run_time=0.85)
         a1 = Arrow(
             fp(4 / 12) + UP * 0.35,
@@ -93,7 +93,7 @@ class FractionNumberLineAddScene(Scene):
             color=GREEN,
             stroke_width=4,
         )
-        lab_b = MathTex(r"+3\text{ twelfths}", font_size=28).next_to(a1, UP, buff=0.12)
+        lab_b = MathTex(r"+3\text{ twelfths}", font_size=28).next_to(a1, UP, buff=0.25)
         self.play(GrowFromCenter(a1), Write(lab_b), run_time=0.85)
         d_sum = Dot(fp(7 / 12), color=RED, radius=0.1)
         lab_sum = MathTex(r"\frac{7}{12}", font_size=36, color=RED).next_to(d_sum, DOWN, buff=0.3)

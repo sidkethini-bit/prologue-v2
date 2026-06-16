@@ -1,68 +1,99 @@
 from manim import *
 
-
 class EqualityScaleScene(Scene):
-    D = [5.17, 4.35, 5.02, 5.17, 5.17, 4.35, 5.25, 5.85, 6.22]
+    D = [7.77, 7.94, 9.74, 7.05, 8.83, 10.1, 6.84, 9.24, 11.88, 8.8]
 
     def construct(self):
         d = self.D
-        t = Text("Equality in an equation", font_size=40, color=BLUE)
-        self.play(Write(t), run_time=1.6)
-        self.wait(d[0] - 1.6)
 
-        self.play(FadeOut(t), run_time=0.35)
-        scale_txt = Text("A balance scale models equality", font_size=30).to_edge(UP)
-        self.play(Write(scale_txt), run_time=1.1)
-        self.wait(d[1] - 1.45)
+        # --- Segment 0: Title ---
+        title = Text("Equality", font_size=44, color=BLUE)
+        subtitle = Text("Balancing Both Sides", font_size=30, color=WHITE)
+        subtitle.next_to(title, DOWN, buff=0.5)
+        self.play(Write(title), FadeIn(subtitle))
+        self.wait(d[0] - 2)
+        self.play(FadeOut(title), FadeOut(subtitle))
 
-        fulcrum = Triangle(fill_opacity=0.6, color=GREY_B).scale(0.25).rotate(PI).shift(DOWN * 1.85)
-        beam = Line(LEFT * 2.4, RIGHT * 2.4, color=GREY).shift(UP * 0.35)
-        left_cord = Line(beam.get_start() + DOWN * 0.05, beam.get_start() + DOWN * 0.85, color=GREY)
-        right_cord = Line(beam.get_end() + DOWN * 0.05, beam.get_end() + DOWN * 0.85, color=GREY)
-        left_pan = Rectangle(width=1.4, height=0.35, color=BLUE, fill_opacity=0.2).next_to(left_cord, DOWN, buff=0.02)
-        right_pan = Rectangle(width=1.4, height=0.35, color=BLUE, fill_opacity=0.2).next_to(right_cord, DOWN, buff=0.02)
-        self.play(Create(fulcrum), Create(beam), run_time=0.85)
-        self.play(Create(left_cord), Create(left_pan), run_time=0.55)
-        self.wait(d[2] - 0.85 - 0.55)
+        # --- Segment 1: Balance scale ---
+        header = Text("A Balance Scale", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        base = Triangle(fill_opacity=0.5, fill_color=GREY, color=WHITE).scale(0.5).move_to(DOWN * 1.5)
+        beam = Line(LEFT * 3, RIGHT * 3, color=WHITE, stroke_width=4).move_to(DOWN * 0.5)
+        left_pan = Line(LEFT * 0.5, RIGHT * 0.5, color=WHITE, stroke_width=3).move_to(beam.get_left() + DOWN * 0.5)
+        right_pan = Line(LEFT * 0.5, RIGHT * 0.5, color=WHITE, stroke_width=3).move_to(beam.get_right() + DOWN * 0.5)
+        l_string = Line(beam.get_left(), left_pan.get_center(), color=GREY, stroke_width=2)
+        r_string = Line(beam.get_right(), right_pan.get_center(), color=GREY, stroke_width=2)
+        scale = VGroup(base, beam, left_pan, right_pan, l_string, r_string)
+        self.play(Write(header), FadeIn(scale))
+        self.wait(d[1] - 2)
 
-        lhs = Text("x + 2", font_size=32, color=YELLOW).move_to(left_pan.get_center() + UP * 0.45)
-        self.play(FadeIn(lhs, shift=UP), run_time=0.9)
-        self.wait(d[3] - 0.9)
+        # --- Segment 2: Put 5 on left ---
+        left_val = MathTex("5", font_size=44, color=YELLOW).next_to(left_pan, UP, buff=0.2)
+        self.play(FadeIn(left_val))
+        self.wait(d[2] - 1)
 
-        self.play(Create(right_cord), Create(right_pan), run_time=0.65)
-        rhs = Text("5", font_size=32, color=YELLOW).move_to(right_pan.get_center() + UP * 0.45)
-        self.play(FadeIn(rhs, shift=UP), run_time=0.75)
-        self.wait(d[4] - 0.65 - 0.75)
+        # --- Segment 3: Put 5 on right → balanced ---
+        right_val = MathTex("5", font_size=44, color=YELLOW).next_to(right_pan, UP, buff=0.2)
+        balanced = Text("Balanced = Equal!", font_size=32, color=GREEN).to_edge(DOWN, buff=0.5)
+        self.play(FadeIn(right_val))
+        self.play(Write(balanced))
+        self.wait(d[3] - 2)
+        self.play(FadeOut(balanced))
 
-        level = Text("Equal quantities: level beam", font_size=26, color=GREEN).next_to(scale_txt, DOWN, buff=0.15)
-        self.play(Write(level), run_time=0.95)
-        self.play(Indicate(VGroup(lhs, rhs), color=GREEN), run_time=0.65)
-        self.wait(d[5] - 0.95 - 0.65)
+        # --- Segment 4: Add 3 to left → tips ---
+        plus_left = MathTex("+3", font_size=36, color=RED).next_to(left_val, UP, buff=0.2)
+        tipped = Text("Scale tips! Unequal!", font_size=32, color=RED).to_edge(DOWN, buff=0.5)
+        self.play(FadeIn(plus_left))
+        self.play(beam.animate.rotate(-0.15, about_point=beam.get_center()), Write(tipped))
+        self.wait(d[4] - 2.5)
+        self.play(FadeOut(tipped))
 
-        add_txt = Text("Add the same weight to both pans", font_size=26).to_edge(DOWN)
-        ld = Dot(color=GOLD).scale(1.1).next_to(lhs, RIGHT, buff=0.1)
-        rd = Dot(color=GOLD).scale(1.1).next_to(rhs, LEFT, buff=0.1)
-        self.play(Write(add_txt), FadeIn(ld, shift=DOWN), FadeIn(rd, shift=DOWN), run_time=1.05)
-        self.wait(d[6] - 1.05)
+        # --- Segment 5: Add 3 to right → balanced again ---
+        plus_right = MathTex("+3", font_size=36, color=GREEN).next_to(right_val, UP, buff=0.2)
+        balanced2 = Text("Balanced again!", font_size=32, color=GREEN).to_edge(DOWN, buff=0.5)
+        self.play(FadeIn(plus_right))
+        self.play(beam.animate.rotate(0.15, about_point=beam.get_center()), Write(balanced2))
+        self.wait(d[5] - 2.5)
+        self.play(FadeOut(balanced2), FadeOut(header), FadeOut(scale), FadeOut(left_val), FadeOut(right_val), FadeOut(plus_left), FadeOut(plus_right))
 
-        self.play(FadeOut(ld), FadeOut(rd), FadeOut(add_txt), run_time=0.35)
-        rem_txt = Text("Remove the same amount from each side", font_size=26).to_edge(DOWN)
-        self.play(Write(rem_txt), run_time=1.0)
-        self.play(lhs.animate.shift(DOWN * 0.05), rhs.animate.shift(DOWN * 0.05), run_time=0.5)
-        self.wait(d[7] - 0.35 - 1.0 - 0.5)
+        # --- Segment 6: The golden rule ---
+        header = Text("The Golden Rule of Equations", font_size=38, color=BLUE).to_edge(UP, buff=0.5)
+        rule = Text("Whatever you do to one side,\nyou must do to the other", font_size=34, color=YELLOW)
+        self.play(Write(header), Write(rule))
+        self.wait(d[6] - 2)
+        self.play(FadeOut(header), FadeOut(rule))
 
-        self.play(FadeOut(rem_txt), run_time=0.3)
-        same = Text("Same value, not the same symbols", font_size=28, color=TEAL).to_edge(DOWN)
-        self.play(Write(same), run_time=1.05)
-        self.play(Indicate(VGroup(lhs, rhs), color=TEAL), run_time=0.55)
-        self.wait(d[8] - 0.3 - 1.05 - 0.55 - 0.45 - 1.0 - 0.6 - 0.5 - 0.5)
-        self.play(FadeOut(scale_txt), FadeOut(level), FadeOut(same), run_time=0.45)
-        tip = Text("Keep the scale balanced with every step", font_size=28, color=BLUE_B)
-        self.play(Write(tip), run_time=1.0)
-        self.play(Indicate(beam, color=BLUE), run_time=0.6)
-        self.wait(0.5)
-        self.play(
-            FadeOut(VGroup(fulcrum, beam, left_cord, right_cord, left_pan, right_pan, lhs, rhs, tip)),
-            run_time=0.5,
-        )
-        self.wait(0.5)
+        # --- Segment 7: Equation example ---
+        header = Text("Example", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        eq1 = MathTex(r"x + 3 = 10", font_size=44, color=WHITE)
+        eq2 = MathTex(r"x + 3 - 3 = 10 - 3", font_size=40, color=YELLOW)
+        eq2.next_to(eq1, DOWN, buff=0.5)
+        eq3 = MathTex(r"x = 7", font_size=48, color=GREEN)
+        eq3.next_to(eq2, DOWN, buff=0.5)
+        self.play(Write(header), Write(eq1))
+        self.play(Write(eq2))
+        self.play(Write(eq3))
+        self.wait(d[7] - 3.5)
+        self.play(FadeOut(header), FadeOut(eq1), FadeOut(eq2), FadeOut(eq3))
+
+        # --- Segment 8: Operations preserve equality ---
+        header = Text("Equality-Preserving Operations", font_size=36, color=BLUE).to_edge(UP, buff=0.5)
+        ops = VGroup(
+            Text("Add the same to both sides", font_size=28, color=WHITE),
+            Text("Subtract the same from both sides", font_size=28, color=WHITE),
+            Text("Multiply both sides by the same", font_size=28, color=WHITE),
+            Text("Divide both sides by the same (not 0)", font_size=28, color=WHITE),
+        ).arrange(DOWN, buff=0.35)
+        self.play(Write(header))
+        self.play(LaggedStart(*[FadeIn(o) for o in ops], lag_ratio=0.3))
+        self.wait(d[8] - 2.5)
+        self.play(FadeOut(header), FadeOut(ops))
+
+        # --- Segment 9: Takeaway ---
+        star = Text("★", font_size=48, color=GOLD).to_edge(UP, buff=0.8)
+        msg = Text("Equality means both sides\nhave the same value", font_size=36, color=GOLD)
+        sub = Text("Keep the balance: same operation on both sides", font_size=28, color=WHITE)
+        sub.next_to(msg, DOWN, buff=0.5)
+        self.play(FadeIn(star), Write(msg))
+        self.play(FadeIn(sub))
+        self.wait(d[9] - 2.5)
+        self.play(FadeOut(star), FadeOut(msg), FadeOut(sub))

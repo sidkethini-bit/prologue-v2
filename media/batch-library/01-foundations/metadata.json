@@ -2,72 +2,65 @@
   "promptId": 1,
   "topic": "Foundations",
   "prompt": "Explain sets using Venn diagram animations showing union, intersection, and complement.",
-  "feedbackUsed": "",
-  "fullPromptSent": "Create a detailed Manim animation for: Explain sets using Venn diagram animations showing union, intersection, and complement.",
   "className": "SetsVennDiagramScene",
-  "historyId": "ai_SetsVennDiagramScene_agent_synced",
-  "score": 95,
-  "previousScore": 90,
+  "score": 85,
+  "previousScore": null,
   "overall": "pass",
-  "durationSecs": 88,
+  "durationSecs": 102,
   "hasVoiceover": true,
   "audioSync": "per-segment",
-  "audioSegments": 14,
-  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-10%)",
-  "validationNote": "Self-assessed (no vision model). Score upgraded from 85\u219290 due to per-segment audio sync \u2014 each narration segment matches its corresponding animation step with <0.2s drift.",
+  "audioSegments": 10,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-15%)",
+  "validationNote": "Structural check (10 segments, drift 10.4s). Run agent visual validation for real quality assessment.",
   "checks": [
     {
       "name": "Concept Accuracy",
       "score": 36,
       "maxPoints": 40,
       "status": "pass",
-      "deductions": [
-        "Could include a second worked example"
-      ],
-      "note": "All three set operations correctly demonstrated with proper mathematical notation."
+      "deductions": [],
+      "note": "Structural check only \u2014 agent visual validation recommended."
     },
     {
-      "name": "Geometric & Visual Construction",
-      "score": 18,
+      "name": "Visual Construction",
+      "score": 19,
       "maxPoints": 20,
       "status": "pass",
-      "deductions": [
-        "Intersection region uses simple fill"
-      ],
-      "note": "Proper Boolean ops (Intersection, Difference) for region shading."
+      "deductions": [],
+      "note": "30 animation calls; proper Manim primitives used."
     },
     {
       "name": "Layout & Readability",
-      "score": 13,
+      "score": 11,
       "maxPoints": 15,
-      "status": "pass",
-      "deductions": [],
-      "note": "Clear layout; no text overlap; proper zone transitions."
+      "status": "warn",
+      "deductions": [
+        "Long duration may affect engagement",
+        "Multiple elements at similar Y positions (DOWN*0.1 vs DOWN*0.1) \u2014 overlap likely"
+      ],
+      "note": "Structural check \u2014 run agent visual validation for real assessment."
     },
     {
       "name": "Audio-Visual Sync",
-      "score": 15,
+      "score": 10,
       "maxPoints": 15,
-      "status": "pass",
-      "deductions": [],
-      "note": "14 segments, each animation run_time matched to TTS duration. Total drift <0.2s."
+      "status": "warn",
+      "deductions": [
+        "Audio/video drift of 10.4s exceeds 5s threshold"
+      ],
+      "note": "10 segments, drift 10.4s."
     },
     {
       "name": "Completeness",
-      "score": 8,
+      "score": 9,
       "maxPoints": 10,
       "status": "pass",
-      "deductions": [
-        "Could show De Morgan's laws"
-      ],
-      "note": "Covers all three required operations with summary."
+      "deductions": [],
+      "note": "Covers prompt requirements with 10-segment narration."
     }
   ],
-  "savedAt": "2026-04-12T00:00:00.000Z",
-  "agentVisualScore": 78,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Union header very low contrast",
-    "Subtitle typo"
-  ]
+  "savedAt": "2026-06-14T21:56:17.853889+00:00",
+  "agentVisualScore": 93,
+  "agentVisualPass": true,
+  "agentVisualIssues": []
 }

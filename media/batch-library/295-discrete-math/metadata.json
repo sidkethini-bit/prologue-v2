@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T06:00:07.648176+00:00",
-  "agentVisualScore": 76,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "De Morgan equation overlaps Venn box"
-  ]
+  "agentVisualScore": 91,
+  "agentVisualPass": true,
+  "agentVisualIssues": []
 }

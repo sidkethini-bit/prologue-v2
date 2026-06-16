@@ -57,9 +57,7 @@
     }
   ],
   "savedAt": "2026-04-13T06:00:26.836624+00:00",
-  "agentVisualScore": 84,
+  "agentVisualScore": 92,
   "agentVisualPass": true,
-  "agentVisualIssues": [
-    "Omits bottom takeaway line"
-  ]
+  "agentVisualIssues": []
 }

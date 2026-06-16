@@ -57,9 +57,7 @@
     }
   ],
   "savedAt": "2026-04-13T04:38:50.387046+00:00",
-  "agentVisualScore": 83,
+  "agentVisualScore": 91,
   "agentVisualPass": true,
-  "agentVisualIssues": [
-    "Axes lack labels/units"
-  ]
+  "agentVisualIssues": []
 }

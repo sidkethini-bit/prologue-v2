@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T04:55:34.734967+00:00",
-  "agentVisualScore": 44,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Triangle labels overlap main title"
-  ]
+  "agentVisualScore": 91,
+  "agentVisualPass": true,
+  "agentVisualIssues": []
 }

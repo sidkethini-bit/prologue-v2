@@ -57,9 +57,7 @@
     }
   ],
   "savedAt": "2026-04-13T04:37:57.702072+00:00",
-  "agentVisualScore": 83,
+  "agentVisualScore": 93,
   "agentVisualPass": true,
-  "agentVisualIssues": [
-    "Equal quadrants static while text describes varying sectors"
-  ]
+  "agentVisualIssues": []
 }

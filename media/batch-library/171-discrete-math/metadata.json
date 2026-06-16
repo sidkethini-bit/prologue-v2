@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T05:59:34.624676+00:00",
-  "agentVisualScore": 71,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Edge weight sits on crossing diagonals"
-  ]
+  "agentVisualScore": 92,
+  "agentVisualPass": true,
+  "agentVisualIssues": []
 }

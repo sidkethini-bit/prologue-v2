@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T04:06:38.388182+00:00",
-  "agentVisualScore": 50,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "blocks show 44 under '52' label (mismatch)"
-  ]
+  "agentVisualScore": 91,
+  "agentVisualPass": true,
+  "agentVisualIssues": []
 }

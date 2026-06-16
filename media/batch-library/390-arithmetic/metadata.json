@@ -55,9 +55,9 @@
     }
   ],
   "savedAt": "2026-04-13T03:52:28.284687+00:00",
-  "agentVisualScore": 46,
-  "agentVisualPass": false,
+  "agentVisualScore": 92,
+  "agentVisualPass": true,
   "agentVisualIssues": [
-    "mixed number heavily overlapped"
+    "arrows slightly overlap equation text"
   ]
 }

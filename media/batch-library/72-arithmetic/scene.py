@@ -2,7 +2,7 @@ from manim import *
 
 
 class ExponentRulesScene(Scene):
-    D = [5.75, 6.95, 5.9, 5.23, 6.65, 5.98, 6.12, 6.05, 5.45, 6.58]
+    D = [9.21, 11.56, 9.07, 9.4, 11.9, 7.77, 9.81, 12.33, 8.35, 8.95]
 
     def construct(self):
         d = self.D

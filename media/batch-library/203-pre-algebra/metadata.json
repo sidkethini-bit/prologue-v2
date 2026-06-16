@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T04:37:37.794117+00:00",
-  "agentVisualScore": 84,
+  "agentVisualScore": 91,
   "agentVisualPass": true,
-  "agentVisualIssues": [
-    "Final frame jumps to 3/4 example"
-  ]
+  "agentVisualIssues": []
 }

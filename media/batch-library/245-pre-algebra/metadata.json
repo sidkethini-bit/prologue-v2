@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T04:37:23.378223+00:00",
-  "agentVisualScore": 88,
+  "agentVisualScore": 91,
   "agentVisualPass": true,
-  "agentVisualIssues": [
-    "Header text quite small"
-  ]
+  "agentVisualIssues": []
 }

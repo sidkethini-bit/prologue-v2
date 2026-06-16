@@ -1,126 +1,113 @@
 from manim import *
 
 class FunctionMappingScene(Scene):
-    D = [5.42, 8.47, 7.85, 7.13, 7.39, 6.96, 7.15, 9.22, 8.28]
+    D = [9.07, 9.0, 9.36, 12.12, 9.64, 11.2, 9.28, 7.94, 10.6, 10.22]
 
     def construct(self):
         d = self.D
 
-        # seg_00: "A function is a rule …"
-        title = Text("Functions", font_size=48, color=BLUE)
-        sub = Text("One input → exactly one output", font_size=28, color=GREY_B).next_to(title, DOWN, buff=0.4)
-        self.play(Write(title), run_time=2.0)
-        self.play(FadeIn(sub, shift=UP * 0.3), run_time=1.5)
-        self.wait(d[0] - 3.5)
+        # --- Segment 0: Title ---
+        title = Text("Functions", font_size=44, color=BLUE)
+        subtitle = Text("Mapping Inputs to Outputs", font_size=28, color=WHITE)
+        subtitle.next_to(title, DOWN, buff=0.5)
+        self.play(Write(title), FadeIn(subtitle))
+        self.wait(d[0] - 2)
+        self.play(FadeOut(title), FadeOut(subtitle))
 
-        self.play(FadeOut(title), FadeOut(sub), run_time=0.6)
+        # --- Segment 1: Input set (domain) ---
+        header = Text("Domain: The Input Set", font_size=38, color=BLUE).to_edge(UP, buff=0.5)
+        domain_box = Ellipse(width=2.5, height=3.5, color=YELLOW, stroke_width=3).move_to(LEFT * 3)
+        d_lbl = Text("Domain", font_size=26, color=YELLOW).next_to(domain_box, UP, buff=0.2)
+        d_elems = VGroup(*[
+            MathTex(str(i), font_size=32, color=WHITE).move_to(domain_box.get_center() + UP * (1 - i * 0.8))
+            for i in range(1, 4)
+        ])
+        self.play(Write(header), Create(domain_box), FadeIn(d_lbl))
+        self.play(FadeIn(d_elems))
+        self.wait(d[1] - 2.5)
 
-        # seg_01: "Let's visualize this … domain … range."
-        domain_rect = RoundedRectangle(width=2.2, height=4, corner_radius=0.3, color=BLUE, stroke_width=2).shift(LEFT * 3)
-        range_rect = RoundedRectangle(width=2.2, height=4, corner_radius=0.3, color=RED, stroke_width=2).shift(RIGHT * 3)
-        d_label = Text("Domain", font_size=26, color=BLUE).next_to(domain_rect, UP, buff=0.2)
-        r_label = Text("Range", font_size=26, color=RED).next_to(range_rect, UP, buff=0.2)
+        # --- Segment 2: Output set (range) ---
+        range_box = Ellipse(width=2.5, height=3.5, color=GREEN, stroke_width=3).move_to(RIGHT * 3)
+        r_lbl = Text("Range", font_size=26, color=GREEN).next_to(range_box, UP, buff=0.2)
+        r_elems = VGroup(*[
+            MathTex(str(i * 2), font_size=32, color=WHITE).move_to(range_box.get_center() + UP * (1 - (i - 1) * 0.8))
+            for i in range(1, 4)
+        ])
+        self.play(Create(range_box), FadeIn(r_lbl))
+        self.play(FadeIn(r_elems))
+        self.wait(d[2] - 2)
 
-        d_dots = VGroup(*[Dot(color=BLUE).move_to(domain_rect.get_center() + UP * (1 - i * 1.0)) for i in range(3)])
-        d_texts = VGroup(*[MathTex(str(i + 1), font_size=30).next_to(d_dots[i], LEFT, buff=0.15) for i in range(3)])
-
-        r_dots = VGroup(*[Dot(color=RED).move_to(range_rect.get_center() + UP * (1 - i * 1.0)) for i in range(3)])
-        r_texts = VGroup(*[MathTex(str((i + 1) * 2), font_size=30).next_to(r_dots[i], RIGHT, buff=0.15) for i in range(3)])
-
-        self.play(
-            Create(domain_rect), Create(range_rect),
-            FadeIn(d_label), FadeIn(r_label),
-            run_time=2.5,
-        )
-        self.play(FadeIn(d_dots), FadeIn(d_texts), FadeIn(r_dots), FadeIn(r_texts), run_time=2.5)
-        self.wait(d[1] - 5.0)
-
-        # transition
-        self.wait(0.8)
-
-        # seg_02: "Watch as arrows connect … f(x) = 2x."
-        f_label = MathTex(r"f(x) = 2x", font_size=38, color=YELLOW).to_edge(UP, buff=0.4)
-        self.play(Write(f_label), run_time=2.0)
+        # --- Segment 3: Arrows mapping ---
         arrows = VGroup()
         for i in range(3):
-            arr = Arrow(d_dots[i].get_right(), r_dots[i].get_left(), buff=0.15, color=YELLOW, stroke_width=2)
+            arr = Arrow(d_elems[i].get_right(), r_elems[i].get_left(), color=WHITE, buff=0.2, stroke_width=2)
             arrows.add(arr)
-        self.play(Create(arrows[0]), Create(arrows[1]), Create(arrows[2]), run_time=3.0)
-        self.wait(d[2] - 5.0)
+        self.play(LaggedStart(*[GrowArrow(a) for a in arrows], lag_ratio=0.3))
+        self.wait(d[3] - 1.5)
 
-        # seg_03: "One maps to two. Two maps to four. Three maps to six."
-        for i, (inp, out) in enumerate([(1, 2), (2, 4), (3, 6)]):
-            hl = SurroundingRectangle(VGroup(d_texts[i], arrows[i], r_texts[i]), color=GREEN, buff=0.1)
-            note = MathTex(f"f({inp}) = {out}", font_size=30, color=GREEN).to_edge(DOWN, buff=0.5 + i * 0.5)
-            anim_time = (d[3] - 0.5) / 3
-            self.play(Create(hl), Write(note), run_time=anim_time * 0.6)
-            self.wait(anim_time * 0.4)
-            self.play(FadeOut(hl), run_time=0.15)
+        # --- Segment 4: One input → one output ---
+        rule_header = Text("One Input, One Output", font_size=38, color=GREEN).to_edge(UP, buff=0.5)
+        rule = Text("Each input maps to exactly\none output", font_size=30, color=WHITE).to_edge(DOWN, buff=0.5)
+        self.play(Transform(header, rule_header), Write(rule))
+        self.wait(d[4] - 2)
+        self.play(FadeOut(rule), FadeOut(header), FadeOut(domain_box), FadeOut(range_box), FadeOut(d_lbl), FadeOut(r_lbl), FadeOut(d_elems), FadeOut(r_elems), FadeOut(arrows))
 
-        # seg_04: "Every input has exactly one arrow … that's what makes it a function."
-        one_arrow_note = Text("Each input → exactly one output", font_size=26, color=GREEN).to_edge(DOWN, buff=0.4)
-        self.play(
-            *[Indicate(arrows[i], color=GREEN, scale_factor=1.1) for i in range(3)],
-            FadeIn(one_arrow_note),
-            run_time=3.0,
-        )
-        self.wait(d[4] - 3.0)
+        # --- Segment 5: f(x) = 2x ---
+        header = Text("Example: f(x) = 2x", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        formula = MathTex(r"f(x) = 2x", font_size=48, color=YELLOW)
+        mappings = VGroup(
+            MathTex(r"f(1) = 2", font_size=36, color=WHITE),
+            MathTex(r"f(2) = 4", font_size=36, color=WHITE),
+            MathTex(r"f(3) = 6", font_size=36, color=WHITE),
+        ).arrange(DOWN, buff=0.3).next_to(formula, DOWN, buff=0.5)
+        self.play(Write(header), Write(formula))
+        self.play(LaggedStart(*[FadeIn(m) for m in mappings], lag_ratio=0.3))
+        self.wait(d[5] - 3)
+        self.play(FadeOut(header), FadeOut(formula), FadeOut(mappings))
 
-        # transition: clear for non-example
-        self.play(
-            FadeOut(arrows), FadeOut(f_label), FadeOut(one_arrow_note),
-            *[FadeOut(m) for m in self.mobjects if m not in [domain_rect, range_rect, d_label, r_label, d_dots, d_texts, r_dots, r_texts]],
-            run_time=0.6,
-        )
+        # --- Segment 6: Mapping diagram for f(x)=2x ---
+        header = Text("Mapping Diagram", font_size=38, color=BLUE).to_edge(UP, buff=0.5)
+        lbox = Ellipse(width=2, height=3, color=YELLOW, stroke_width=3).move_to(LEFT * 3)
+        rbox = Ellipse(width=2, height=3, color=GREEN, stroke_width=3).move_to(RIGHT * 3)
+        inputs = VGroup(*[MathTex(str(i), font_size=30, color=WHITE).move_to(lbox.get_center() + UP * (0.8 - (i - 1) * 0.8)) for i in range(1, 4)])
+        outputs = VGroup(*[MathTex(str(i * 2), font_size=30, color=WHITE).move_to(rbox.get_center() + UP * (0.8 - (i - 1) * 0.8)) for i in range(1, 4)])
+        farrows = VGroup(*[Arrow(inputs[i].get_right(), outputs[i].get_left(), color=YELLOW, buff=0.2, stroke_width=2) for i in range(3)])
+        self.play(Write(header), Create(lbox), Create(rbox))
+        self.play(FadeIn(inputs), FadeIn(outputs))
+        self.play(LaggedStart(*[GrowArrow(a) for a in farrows], lag_ratio=0.2))
+        self.wait(d[6] - 3.5)
+        self.play(FadeOut(header), FadeOut(lbox), FadeOut(rbox), FadeOut(inputs), FadeOut(outputs), FadeOut(farrows))
 
-        # seg_05: "Now let's see a non-example …"
-        not_f_label = Text("NOT a function", font_size=36, color=RED_A).to_edge(UP, buff=0.4)
-        bad_arrow1 = Arrow(d_dots[0].get_right(), r_dots[0].get_left(), buff=0.15, color=RED_A, stroke_width=2)
-        bad_arrow2 = Arrow(d_dots[0].get_right(), r_dots[1].get_left(), buff=0.15, color=RED_A, stroke_width=2)
-        self.play(Write(not_f_label), run_time=1.5)
-        self.play(Create(bad_arrow1), Create(bad_arrow2), run_time=2.5)
-        self.wait(d[5] - 4.0)
+        # --- Segment 7: Not a function ---
+        header = Text("NOT a Function", font_size=40, color=RED).to_edge(UP, buff=0.5)
+        lbox2 = Ellipse(width=2, height=2.5, color=RED, stroke_width=3).move_to(LEFT * 3)
+        rbox2 = Ellipse(width=2, height=2.5, color=GREY, stroke_width=3).move_to(RIGHT * 3)
+        inp = MathTex("1", font_size=32, color=WHITE).move_to(lbox2)
+        out1 = MathTex("2", font_size=32, color=WHITE).move_to(rbox2.get_center() + UP * 0.5)
+        out2 = MathTex("5", font_size=32, color=WHITE).move_to(rbox2.get_center() + DOWN * 0.5)
+        bad1 = Arrow(inp.get_right(), out1.get_left(), color=RED, buff=0.2, stroke_width=2)
+        bad2 = Arrow(inp.get_right(), out2.get_left(), color=RED, buff=0.2, stroke_width=2)
+        warning = Text("One input, TWO outputs!", font_size=30, color=RED).to_edge(DOWN, buff=0.5)
+        self.play(Write(header), Create(lbox2), Create(rbox2))
+        self.play(FadeIn(inp), FadeIn(out1), FadeIn(out2))
+        self.play(GrowArrow(bad1), GrowArrow(bad2))
+        self.play(Write(warning))
+        self.wait(d[7] - 3.5)
+        self.play(FadeOut(header), FadeOut(lbox2), FadeOut(rbox2), FadeOut(inp), FadeOut(out1), FadeOut(out2), FadeOut(bad1), FadeOut(bad2), FadeOut(warning))
 
-        # transition
-        self.wait(0.8)
+        # --- Segment 8: Vertical line test ---
+        header = Text("The Vertical Line Test", font_size=38, color=BLUE).to_edge(UP, buff=0.5)
+        desc = Text("If a vertical line crosses the graph\nmore than once, it is NOT a function", font_size=30, color=WHITE)
+        self.play(Write(header), FadeIn(desc))
+        self.wait(d[8] - 2)
+        self.play(FadeOut(header), FadeOut(desc))
 
-        # seg_06: "That violates the rule …"
-        cross = Cross(stroke_color=RED, stroke_width=5).scale(0.5).move_to(d_dots[0])
-        violation = Text("One input → two outputs = invalid!", font_size=24, color=RED_A).to_edge(DOWN, buff=0.5)
-        self.play(Create(cross), FadeIn(violation), run_time=2.5)
-        self.wait(d[6] - 2.5)
-
-        # transition: clear mapping diagram
-        self.play(
-            *[FadeOut(m) for m in self.mobjects],
-            run_time=0.8,
-        )
-
-        # seg_07: "Vertical line test …"
-        axes = Axes(x_range=[-3, 3, 1], y_range=[-2, 4, 1], x_length=5, y_length=4,
-                    axis_config={"include_numbers": True, "font_size": 22}).shift(DOWN * 0.3)
-        parabola = axes.plot(lambda x: x ** 2, x_range=[-1.8, 1.8], color=BLUE)
-        vline = DashedLine(axes.c2p(1, -2), axes.c2p(1, 4), color=GREEN, stroke_width=2)
-        vlt_label = Text("Vertical Line Test", font_size=30, color=GREEN).to_edge(UP, buff=0.4)
-        pass_label = Text("Crosses once → IS a function", font_size=22, color=GREEN).to_edge(DOWN, buff=0.4)
-
-        self.play(Create(axes), Create(parabola), run_time=3.0)
-        self.play(FadeIn(vlt_label), run_time=1.0)
-        self.play(Create(vline), run_time=1.5)
-        self.play(FadeIn(pass_label), run_time=1.5)
-        self.wait(d[7] - 7.0)
-
-        # transition
-        self.wait(0.6)
-
-        # seg_08: "Functions are everywhere …"
-        self.play(*[FadeOut(m) for m in self.mobjects], run_time=0.8)
-        takeaway = VGroup(
-            Text("Functions are everywhere", font_size=40, color=BLUE),
-            Text("The building blocks of mathematics", font_size=28, color=GREY_B),
-        ).arrange(DOWN, buff=0.4)
-        self.play(FadeIn(takeaway, shift=UP * 0.3), run_time=2.5)
-        self.wait(d[8] - 3.3)
-
-        self.play(FadeOut(takeaway), run_time=0.8)
-        self.wait(0.3)
+        # --- Segment 9: Takeaway ---
+        star = Text("★", font_size=48, color=GOLD).to_edge(UP, buff=0.8)
+        msg = Text("A function maps each input\nto exactly one output", font_size=36, color=GOLD)
+        sub = Text("f: Domain -> Range, one arrow per input", font_size=28, color=WHITE)
+        sub.next_to(msg, DOWN, buff=0.5)
+        self.play(FadeIn(star), Write(msg))
+        self.play(FadeIn(sub))
+        self.wait(d[9] - 2.5)
+        self.play(FadeOut(star), FadeOut(msg), FadeOut(sub))

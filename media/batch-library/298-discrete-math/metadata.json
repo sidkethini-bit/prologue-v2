@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T06:00:57.841068+00:00",
-  "agentVisualScore": 32,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Critical: middle line rendered glitched/unreadable"
-  ]
+  "agentVisualScore": 91,
+  "agentVisualPass": true,
+  "agentVisualIssues": []
 }

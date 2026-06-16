@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T03:47:55.467476+00:00",
-  "agentVisualScore": 64,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "'fully simplified' overlaps fraction bar"
-  ]
+  "agentVisualScore": 93,
+  "agentVisualPass": true,
+  "agentVisualIssues": []
 }

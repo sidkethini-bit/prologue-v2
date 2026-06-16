@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T04:02:59.580927+00:00",
-  "agentVisualScore": 52,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "hands indicate 3:30 while text says 3 o'clock"
-  ]
+  "agentVisualScore": 91,
+  "agentVisualPass": true,
+  "agentVisualIssues": []
 }

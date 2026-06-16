@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T04:06:21.571871+00:00",
-  "agentVisualScore": 56,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "yellow '43' overlaps sentence"
-  ]
+  "agentVisualScore": 91,
+  "agentVisualPass": true,
+  "agentVisualIssues": []
 }

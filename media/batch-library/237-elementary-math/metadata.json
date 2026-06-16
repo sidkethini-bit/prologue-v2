@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T04:03:36.167172+00:00",
-  "agentVisualScore": 86,
+  "agentVisualScore": 90,
   "agentVisualPass": true,
-  "agentVisualIssues": [
-    "Muted purple on black"
-  ]
+  "agentVisualIssues": []
 }

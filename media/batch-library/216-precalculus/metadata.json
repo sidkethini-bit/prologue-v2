@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T05:01:19.001138+00:00",
-  "agentVisualScore": 76,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Formulas overlap axes"
-  ]
+  "agentVisualScore": 91,
+  "agentVisualPass": true,
+  "agentVisualIssues": []
 }

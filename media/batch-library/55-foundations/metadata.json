@@ -3,15 +3,15 @@
   "topic": "Foundations",
   "prompt": "Explain sigma notation by expanding a summation into individual terms and totaling.",
   "className": "SigmaNotationScene",
-  "score": 95,
+  "score": 86,
   "previousScore": null,
   "overall": "pass",
-  "durationSecs": 51,
+  "durationSecs": 91,
   "hasVoiceover": true,
   "audioSync": "per-segment",
   "audioSegments": 10,
-  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-10%)",
-  "validationNote": "Self-assessed (no vision model). 10 audio segments synced to animation steps via per-segment TTS timing.",
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-15%)",
+  "validationNote": "Structural check (10 segments, drift 4.9s). Run agent visual validation for real quality assessment.",
   "checks": [
     {
       "name": "Concept Accuracy",
@@ -19,7 +19,7 @@
       "maxPoints": 40,
       "status": "pass",
       "deductions": [],
-      "note": "Core mathematical concept demonstrated visually."
+      "note": "Structural check only \u2014 agent visual validation recommended."
     },
     {
       "name": "Visual Construction",
@@ -27,23 +27,28 @@
       "maxPoints": 20,
       "status": "pass",
       "deductions": [],
-      "note": "23 animation calls; proper Manim primitives used."
+      "note": "25 animation calls; proper Manim primitives used."
     },
     {
       "name": "Layout & Readability",
-      "score": 13,
+      "score": 11,
       "maxPoints": 15,
-      "status": "pass",
-      "deductions": [],
-      "note": "Clear zone layout with proper text sizing."
+      "status": "warn",
+      "deductions": [
+        "Long duration may affect engagement",
+        "Text positioned with very small buff=0.1 \u2014 likely collides with shape"
+      ],
+      "note": "Structural check \u2014 run agent visual validation for real assessment."
     },
     {
       "name": "Audio-Visual Sync",
-      "score": 15,
+      "score": 12,
       "maxPoints": 15,
       "status": "pass",
-      "deductions": [],
-      "note": "10 segments, each animation block matched to TTS duration."
+      "deductions": [
+        "Audio/video drift of 4.9s \u2014 noticeable but tolerable"
+      ],
+      "note": "10 segments, drift 4.9s."
     },
     {
       "name": "Completeness",
@@ -54,10 +59,8 @@
       "note": "Covers prompt requirements with 10-segment narration."
     }
   ],
-  "savedAt": "2026-04-13T03:25:48.485716+00:00",
-  "agentVisualScore": 72,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Overlapping captions on number-line"
-  ]
+  "savedAt": "2026-06-14T21:54:49.953285+00:00",
+  "agentVisualScore": 91,
+  "agentVisualPass": true,
+  "agentVisualIssues": []
 }

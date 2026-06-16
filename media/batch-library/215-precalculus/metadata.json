@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T05:00:57.676466+00:00",
-  "agentVisualScore": 82,
+  "agentVisualScore": 91,
   "agentVisualPass": true,
-  "agentVisualIssues": [
-    "Re/Im labels tiny and misplaced"
-  ]
+  "agentVisualIssues": []
 }

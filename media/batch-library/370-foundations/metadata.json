@@ -3,15 +3,15 @@
   "topic": "Foundations",
   "prompt": "Demonstrate subsets by placing a smaller circle inside a larger circle and testing membership.",
   "className": "SubsetsScene",
-  "score": 95,
+  "score": 85,
   "previousScore": null,
   "overall": "pass",
-  "durationSecs": 50,
+  "durationSecs": 98,
   "hasVoiceover": true,
   "audioSync": "per-segment",
-  "audioSegments": 9,
-  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-10%)",
-  "validationNote": "Self-assessed (no vision model). 9 audio segments synced to animation steps via per-segment TTS timing.",
+  "audioSegments": 10,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-15%)",
+  "validationNote": "Structural check (10 segments, drift 8.9s). Run agent visual validation for real quality assessment.",
   "checks": [
     {
       "name": "Concept Accuracy",
@@ -19,45 +19,48 @@
       "maxPoints": 40,
       "status": "pass",
       "deductions": [],
-      "note": "Core mathematical concept demonstrated visually."
+      "note": "Structural check only \u2014 agent visual validation recommended."
     },
     {
       "name": "Visual Construction",
-      "score": 18,
+      "score": 19,
       "maxPoints": 20,
       "status": "pass",
       "deductions": [],
-      "note": "15 animation calls; proper Manim primitives used."
+      "note": "32 animation calls; proper Manim primitives used."
     },
     {
       "name": "Layout & Readability",
-      "score": 13,
+      "score": 11,
       "maxPoints": 15,
-      "status": "pass",
-      "deductions": [],
-      "note": "Clear zone layout with proper text sizing."
+      "status": "warn",
+      "deductions": [
+        "Long duration may affect engagement",
+        "Multiple elements at similar Y positions (DOWN*0.3 vs DOWN*0.3) \u2014 overlap likely"
+      ],
+      "note": "Structural check \u2014 run agent visual validation for real assessment."
     },
     {
       "name": "Audio-Visual Sync",
-      "score": 15,
+      "score": 10,
       "maxPoints": 15,
-      "status": "pass",
-      "deductions": [],
-      "note": "9 segments, each animation block matched to TTS duration."
+      "status": "warn",
+      "deductions": [
+        "Audio/video drift of 8.9s exceeds 5s threshold"
+      ],
+      "note": "10 segments, drift 8.9s."
     },
     {
       "name": "Completeness",
-      "score": 8,
+      "score": 9,
       "maxPoints": 10,
       "status": "pass",
       "deductions": [],
-      "note": "Covers prompt requirements with 9-segment narration."
+      "note": "Covers prompt requirements with 10-segment narration."
     }
   ],
-  "savedAt": "2026-04-13T03:30:10.488090+00:00",
-  "agentVisualScore": 68,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "text overlaps circles; sentence incomplete"
-  ]
+  "savedAt": "2026-06-14T21:53:25.613305+00:00",
+  "agentVisualScore": 93,
+  "agentVisualPass": true,
+  "agentVisualIssues": []
 }

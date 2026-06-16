@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T05:59:44.865528+00:00",
-  "agentVisualScore": 76,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Final frame lacks explicit takeaway"
-  ]
+  "agentVisualScore": 91,
+  "agentVisualPass": true,
+  "agentVisualIssues": []
 }

@@ -57,10 +57,7 @@
     }
   ],
   "savedAt": "2026-04-13T04:05:53.341223+00:00",
-  "agentVisualScore": 44,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "block stack clipped",
-    "line overlaps blocks"
-  ]
+  "agentVisualScore": 90,
+  "agentVisualPass": true,
+  "agentVisualIssues": []
 }

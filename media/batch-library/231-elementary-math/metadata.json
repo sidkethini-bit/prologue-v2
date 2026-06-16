@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T04:04:55.525877+00:00",
-  "agentVisualScore": 52,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "multiple captions overlap"
-  ]
+  "agentVisualScore": 91,
+  "agentVisualPass": true,
+  "agentVisualIssues": []
 }

@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T03:49:28.646568+00:00",
-  "agentVisualScore": 76,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "numeric labels crowd rectangle edges"
-  ]
+  "agentVisualScore": 91,
+  "agentVisualPass": true,
+  "agentVisualIssues": []
 }

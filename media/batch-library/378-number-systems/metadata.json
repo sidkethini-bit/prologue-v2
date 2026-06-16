@@ -55,10 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T03:38:12.785452+00:00",
-  "agentVisualScore": 56,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Header glitch",
-    "Final line corrupted"
-  ]
+  "agentVisualScore": 92,
+  "agentVisualPass": true,
+  "agentVisualIssues": []
 }

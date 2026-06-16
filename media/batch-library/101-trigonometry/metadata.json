@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T05:02:12.937683+00:00",
-  "agentVisualScore": 84,
+  "agentVisualScore": 93,
   "agentVisualPass": true,
-  "agentVisualIssues": [
-    "Stray partial label artifact"
-  ]
+  "agentVisualIssues": []
 }

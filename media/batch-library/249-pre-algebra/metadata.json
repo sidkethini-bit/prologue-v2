@@ -57,9 +57,7 @@
     }
   ],
   "savedAt": "2026-04-13T04:38:32.787224+00:00",
-  "agentVisualScore": 73,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Enlargement label overlaps nested rectangles"
-  ]
+  "agentVisualScore": 91,
+  "agentVisualPass": true,
+  "agentVisualIssues": []
 }

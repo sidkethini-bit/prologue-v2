@@ -1,101 +1,116 @@
 from manim import *
 
-
 class ProofByContradictionScene(Scene):
-    D = [6.05, 4.7, 5.53, 4.47, 5.67, 5.9, 4.78, 5.45, 4.55, 4.55]
+    D = [8.01, 8.25, 6.33, 7.36, 8.71, 8.64, 5.78, 8.23, 9.19, 8.04]
 
     def construct(self):
         d = self.D
 
-        # seg 0
-        title = Text("Proof by contradiction", font_size=40, color=BLUE)
-        title.to_edge(UP, buff=0.4)
-        sub = Text("Assume the opposite, then find impossibility", font_size=28, color=WHITE)
-        sub.next_to(title, DOWN, buff=0.3)
-        self.play(Write(title), run_time=1.5)
-        self.play(FadeIn(sub), run_time=1.4)
-        self.wait(d[0] - 2.9)
-        self.play(FadeOut(sub), run_time=0.4)
+        # --- Segment 0: Title ---
+        title = Text("Proof by Contradiction", font_size=44, color=BLUE)
+        subtitle = Text("Assume the Opposite, Find a Paradox", font_size=28, color=WHITE)
+        subtitle.next_to(title, DOWN, buff=0.5)
+        self.play(Write(title), FadeIn(subtitle))
+        self.wait(d[0] - 2)
+        self.play(FadeOut(title), FadeOut(subtitle))
 
-        # seg 1
-        bad = Text("Assume: this is a circle AND a square", font_size=30, color=RED)
-        bad.next_to(title, DOWN, buff=0.55)
-        self.play(Write(bad), run_time=1.6)
-        self.wait(d[1] - 1.6)
-        self.play(FadeOut(bad), run_time=0.35)
+        # --- Segment 1: Want to prove P ---
+        header = Text("The Strategy", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        goal = Text("We want to prove statement P", font_size=34, color=WHITE)
+        self.play(Write(header), FadeIn(goal))
+        self.wait(d[1] - 2)
+        self.play(FadeOut(header), FadeOut(goal))
 
-        # seg 2
-        circ = Circle(radius=1.1, color=BLUE, stroke_width=4).shift(LEFT * 1.8)
-        sq = Square(side_length=2.0, color=GREEN, stroke_width=4).shift(RIGHT * 1.8)
-        c_lbl = Text("smooth loop", font_size=24, color=BLUE).next_to(circ, DOWN, buff=0.35)
-        s_lbl = Text("four corners", font_size=24, color=GREEN).next_to(sq, DOWN, buff=0.35)
-        self.play(Create(circ), Write(c_lbl), run_time=1.35)
-        self.play(Create(sq), Write(s_lbl), run_time=1.35)
-        self.wait(d[2] - 2.7)
+        # --- Segment 2: Assume ¬P ---
+        header = Text("Step 1: Assume the Opposite", font_size=38, color=RED).to_edge(UP, buff=0.5)
+        assume = MathTex(r"\text{Assume } \neg P", font_size=48, color=RED)
+        desc = Text("Suppose P is FALSE", font_size=30, color=WHITE)
+        desc.next_to(assume, DOWN, buff=0.5)
+        self.play(Write(header), Write(assume))
+        self.play(FadeIn(desc))
+        self.wait(d[2] - 2.5)
+        self.play(FadeOut(header), FadeOut(assume), FadeOut(desc))
 
-        # seg 3 — paradox
-        clash = Text("Cannot be both", font_size=36, color=YELLOW)
-        clash.move_to(UP * 1.55)
-        cross = VGroup(
-            Line(UP * 0.45 + LEFT * 0.45, DOWN * 0.45 + RIGHT * 0.45, color=RED, stroke_width=5),
-            Line(UP * 0.45 + RIGHT * 0.45, DOWN * 0.45 + LEFT * 0.45, color=RED, stroke_width=5),
-        ).scale(1.3).move_to(ORIGIN)
-        self.play(Write(clash), run_time=1.0)
-        self.play(Indicate(circ, color=RED), Indicate(sq, color=RED), run_time=1.0)
-        self.play(FadeIn(cross, scale=0.5), run_time=0.85)
-        self.wait(d[3] - 2.85)
-        self.play(FadeOut(clash), FadeOut(cross), run_time=0.4)
+        # --- Segment 3: Follow logic ---
+        header = Text("Step 2: Follow the Logic", font_size=38, color=YELLOW).to_edge(UP, buff=0.5)
+        line1 = Text("Use logical reasoning from our", font_size=30, color=WHITE)
+        line2 = Text("assumption to derive consequences", font_size=30, color=WHITE)
+        VGroup(line1, line2).arrange(DOWN, buff=0.3)
+        self.play(Write(header), FadeIn(line1), FadeIn(line2))
+        self.wait(d[3] - 2)
+        self.play(FadeOut(header), FadeOut(line1), FadeOut(line2))
 
-        # seg 4
-        ok = Text("Reject the false assumption", font_size=32, color=GREEN)
-        ok.move_to(UP * 0.5)
-        self.play(Write(ok), run_time=1.3)
-        self.wait(d[4] - 1.3)
-        self.play(
-            FadeOut(ok),
-            FadeOut(circ),
-            FadeOut(sq),
-            FadeOut(c_lbl),
-            FadeOut(s_lbl),
-            FadeOut(title),
-            run_time=0.55,
-        )
+        # --- Segment 4: Reach contradiction ---
+        header = Text("Step 3: Contradiction!", font_size=40, color=RED).to_edge(UP, buff=0.5)
+        lightning = Text("CONTRADICTION", font_size=48, color=RED)
+        desc = Text("We reach something impossible!", font_size=30, color=YELLOW)
+        desc.next_to(lightning, DOWN, buff=0.5)
+        self.play(Write(header))
+        self.play(FadeIn(lightning, scale=1.5))
+        self.play(FadeIn(desc))
+        self.wait(d[4] - 3)
+        self.play(FadeOut(header), FadeOut(lightning), FadeOut(desc))
 
-        # seg 5
-        contra = Text("Contradiction", font_size=44, color=RED)
-        boom = Text("the assumption leads to nonsense", font_size=28, color=GREY_A)
-        boom.next_to(contra, DOWN, buff=0.35)
-        self.play(Write(contra), run_time=1.4)
-        self.play(FadeIn(boom), run_time=1.2)
-        self.wait(d[5] - 2.6)
-        self.play(FadeOut(contra), FadeOut(boom), run_time=0.45)
+        # --- Segment 5: Therefore P is true ---
+        header = Text("Therefore...", font_size=40, color=GREEN).to_edge(UP, buff=0.5)
+        line1 = Text("Our assumption was WRONG", font_size=32, color=RED)
+        line2 = Text("So P must be TRUE", font_size=36, color=GREEN)
+        line2.next_to(line1, DOWN, buff=0.5)
+        self.play(Write(header))
+        self.play(FadeIn(line1))
+        self.play(FadeIn(line2))
+        self.wait(d[5] - 3)
+        self.play(FadeOut(header), FadeOut(line1), FadeOut(line2))
 
-        # seg 6
-        powr = Text("Useful when a direct argument is unclear", font_size=30, color=WHITE)
-        powr.move_to(ORIGIN)
-        self.play(Write(powr), run_time=1.7)
-        self.wait(d[6] - 1.7)
-        self.play(FadeOut(powr), run_time=0.45)
+        # --- Segment 6: Classic example setup ---
+        header = Text("Classic Example", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        claim = MathTex(r"\sqrt{2} \text{ is irrational}", font_size=44, color=YELLOW)
+        step = Text("Assume the opposite:", font_size=30, color=WHITE)
+        step.next_to(claim, DOWN, buff=0.4)
+        opp = MathTex(r"\sqrt{2} = \frac{a}{b} \text{ in lowest terms}", font_size=36, color=RED)
+        opp.next_to(step, DOWN, buff=0.4)
+        self.play(Write(header), Write(claim))
+        self.play(FadeIn(step))
+        self.play(Write(opp))
+        self.wait(d[6] - 3.5)
+        self.play(FadeOut(header), FadeOut(claim), FadeOut(step), FadeOut(opp))
 
-        # seg 7
-        key = Text("Goal: force something impossible from 'assume not'", font_size=28, color=GOLD)
-        key.move_to(ORIGIN)
-        self.play(Write(key), run_time=1.9)
-        self.wait(d[7] - 1.9)
-        self.play(FadeOut(key), run_time=0.45)
+        # --- Segment 7: Derive contradiction ---
+        header = Text("Following the Logic...", font_size=38, color=BLUE).to_edge(UP, buff=0.5)
+        s1 = MathTex(r"2 = \frac{a^2}{b^2} \implies a^2 = 2b^2", font_size=34, color=WHITE)
+        s2 = Text("So a is even, write a = 2k", font_size=28, color=YELLOW)
+        s2.next_to(s1, DOWN, buff=0.4)
+        s3 = MathTex(r"4k^2 = 2b^2 \implies b^2 = 2k^2", font_size=34, color=WHITE)
+        s3.next_to(s2, DOWN, buff=0.4)
+        s4 = Text("So b is also even!", font_size=28, color=RED)
+        s4.next_to(s3, DOWN, buff=0.4)
+        self.play(Write(header))
+        self.play(Write(s1))
+        self.play(FadeIn(s2))
+        self.play(Write(s3))
+        self.play(FadeIn(s4))
+        self.wait(d[7] - 4)
+        self.play(FadeOut(header), FadeOut(s1), FadeOut(s2), FadeOut(s3), FadeOut(s4))
 
-        # seg 8
-        cla = Text("Classic tool in number theory proofs", font_size=30, color=TEAL)
-        cla.move_to(ORIGIN)
-        self.play(Write(cla), run_time=1.5)
-        self.wait(d[8] - 1.5)
-        self.play(FadeOut(cla), run_time=0.45)
+        # --- Segment 8: Contradiction found ---
+        header = Text("Contradiction Found!", font_size=40, color=RED).to_edge(UP, buff=0.5)
+        line1 = Text("Both a and b are even", font_size=32, color=RED)
+        line2 = Text("But we said a/b was in lowest terms!", font_size=32, color=RED)
+        line2.next_to(line1, DOWN, buff=0.4)
+        line3 = MathTex(r"\therefore\; \sqrt{2} \text{ is irrational } \checkmark", font_size=38, color=GREEN)
+        line3.next_to(line2, DOWN, buff=0.6)
+        self.play(Write(header))
+        self.play(FadeIn(line1), FadeIn(line2))
+        self.play(Write(line3))
+        self.wait(d[8] - 3)
+        self.play(FadeOut(header), FadeOut(line1), FadeOut(line2), FadeOut(line3))
 
-        # seg 9
-        recap = Text("Assume false, follow logic, discard if absurd", font_size=30, color=BLUE)
-        recap.move_to(ORIGIN)
-        self.play(Write(recap), run_time=1.6)
-        self.wait(d[9] - 1.6)
-        self.play(FadeOut(recap), run_time=0.45)
-
-        self.wait(0.5)
+        # --- Segment 9: Takeaway ---
+        star = Text("★", font_size=48, color=GOLD).to_edge(UP, buff=0.8)
+        msg = Text("Proof by contradiction assumes\nthe opposite and finds a paradox", font_size=36, color=GOLD)
+        sub = Text("If the opposite leads to impossibility, the original must be true", font_size=24, color=WHITE)
+        sub.next_to(msg, DOWN, buff=0.5)
+        self.play(FadeIn(star), Write(msg))
+        self.play(FadeIn(sub))
+        self.wait(d[9] - 2.5)
+        self.play(FadeOut(star), FadeOut(msg), FadeOut(sub))

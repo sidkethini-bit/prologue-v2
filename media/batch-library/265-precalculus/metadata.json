@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T04:58:04.910406+00:00",
-  "agentVisualScore": 85,
+  "agentVisualScore": 93,
   "agentVisualPass": true,
-  "agentVisualIssues": [
-    "Persistent header small"
-  ]
+  "agentVisualIssues": []
 }

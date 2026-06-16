@@ -2,7 +2,7 @@ from manim import *
 
 
 class MentalMathStrategiesScene(Scene):
-    D = [7.03, 8.32, 8.78, 8.04, 6.94, 7.4, 8.04, 6.29, 6.84, 7.21]
+    D = [6.4, 9.69, 11.49, 9.07, 10.96, 7.89, 9.6, 7.94, 7.82, 9.57]
 
     def construct(self):
         d = self.D
