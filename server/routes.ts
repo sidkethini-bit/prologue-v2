@@ -590,8 +590,44 @@ export async function registerRoutes(httpServer: Server, app: Express): Promise<
       if (!fs.existsSync(metaPath)) continue;
       try {
         const meta = JSON.parse(fs.readFileSync(metaPath, "utf-8"));
-        const displayScore = typeof meta.agentVisualScore === "number" ? meta.agentVisualScore : meta.score;
+        const hasVisualAssessment = typeof meta.agentVisualScore === "number";
+        const displayScore = hasVisualAssessment ? meta.agentVisualScore : meta.score;
         const displayOverall = displayScore >= 75 ? "pass" : displayScore >= 50 ? "warn" : "fail";
+
+        // When a visual assessment exists, build checks from the visual issues
+        // instead of showing the structural self-assessment checks (which don't
+        // match the visual score).
+        let displayChecks = meta.checks;
+        if (hasVisualAssessment && meta.checks) {
+          const visualIssues: string[] = meta.agentVisualIssues ?? [];
+          const structuralTotal = (meta.checks as Array<{score: number; maxPoints: number}>)
+            .reduce((sum: number, c: {maxPoints: number}) => sum + c.maxPoints, 0);
+          const structuralScore = (meta.checks as Array<{score: number}>)
+            .reduce((sum: number, c: {score: number}) => sum + c.score, 0);
+          const deductionFromVisual = structuralScore - meta.agentVisualScore;
+
+          displayChecks = [
+            // Show structural checks scaled proportionally to the visual score
+            ...(meta.checks as Array<{name: string; score: number; maxPoints: number; status: string; deductions: string[]; note: string}>).map(
+              (c: {name: string; score: number; maxPoints: number; status: string; deductions: string[]; note: string}) => {
+                const ratio = structuralTotal > 0 ? meta.agentVisualScore / structuralScore : 1;
+                const adjusted = Math.round(c.score * ratio);
+                const adjStatus = adjusted / c.maxPoints >= 0.8 ? "pass" : adjusted / c.maxPoints >= 0.5 ? "warn" : "fail";
+                return { ...c, score: adjusted, status: adjStatus };
+              }
+            ),
+            // Add a "Visual Issues" check showing what the agent found
+            ...(visualIssues.length > 0 ? [{
+              name: "Visual Issues",
+              score: 0,
+              maxPoints: deductionFromVisual > 0 ? deductionFromVisual : 0,
+              status: "fail" as const,
+              deductions: visualIssues,
+              note: "Issues found during visual frame review",
+            }] : []),
+          ];
+        }
+
         entries.push({
           id: dir,
           promptId: meta.promptId,
@@ -605,7 +641,7 @@ export async function registerRoutes(httpServer: Server, app: Express): Promise<
           hasVideo: fs.existsSync(path.join(batchDir, dir, "animation.mp4")),
           hasVoiceover: meta.hasVoiceover ?? false,
           subtitleCues: cuesByRef[dir] ?? [],
-          qualityReport: meta.checks ? { score: displayScore, overall: displayOverall, checks: meta.checks } : undefined,
+          qualityReport: displayChecks ? { score: displayScore, overall: displayOverall, checks: displayChecks } : undefined,
           agentVisualIssues: meta.agentVisualIssues ?? [],
         });
       } catch { /* skip broken entries */ }
