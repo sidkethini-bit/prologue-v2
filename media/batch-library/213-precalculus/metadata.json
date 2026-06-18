@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T05:00:10.053795+00:00",
-  "agentVisualScore": 87,
+  "agentVisualScore": 91,
   "agentVisualPass": true,
-  "agentVisualIssues": [
-    "Tick labels and headers quite small"
-  ]
+  "agentVisualIssues": []
 }

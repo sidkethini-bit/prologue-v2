@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T04:59:45.890086+00:00",
-  "agentVisualScore": 88,
+  "agentVisualScore": 91,
   "agentVisualPass": true,
-  "agentVisualIssues": [
-    "Small axis tick labels"
-  ]
+  "agentVisualIssues": []
 }

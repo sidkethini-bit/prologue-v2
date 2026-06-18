@@ -51,12 +51,12 @@ class DistributiveAreaScene(Scene):
         self.wait(d[7] - 1.25)
 
         self.play(FadeOut(note), run_time=0.5)
-        vis = Text("Area split ⇔ distribute", font_size=34)
+        vis = Text("Area split \u21d4 distribute", font_size=34).to_edge(DOWN, buff=0.5)
         self.play(FadeIn(vis), run_time=0.75)
         self.wait(d[8] - 1.25)
 
         self.play(FadeOut(vis), run_time=0.5)
-        tip = Text("Outer factor hits each inner term", font_size=32, color=YELLOW)
+        tip = Text("Outer factor hits each inner term", font_size=32, color=YELLOW).to_edge(DOWN, buff=0.5)
         self.play(FadeIn(tip), run_time=0.75)
         self.wait(d[9] - 1.25)
 

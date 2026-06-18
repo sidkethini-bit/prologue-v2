@@ -16,6 +16,10 @@ venv/
 media/tts_cache/
 media/custom_*/
 media/history/
+media/_gen_temp*/
+
+# Frames (generated from animations, can be regenerated)
+**/frames/
 
 # Keep library JSON entries (pre-generated, small)
 !media/library/

@@ -51,17 +51,17 @@ class RatioTableScene(Scene):
         self.wait(d[6] - 0.65 - 0.45)
 
         self.play(FadeOut(use), run_time=0.45)
-        pat = Text("Double both → same ratio", font_size=28, color=GREEN)
+        pat = Text("Double both \u2192 same ratio", font_size=28, color=GREEN).to_edge(DOWN, buff=0.5)
         self.play(Write(pat), run_time=0.6)
         self.wait(d[7] - 0.6 - 0.45)
 
         self.play(FadeOut(pat), run_time=0.45)
-        key = Text("Pick a scale factor for empty cells", font_size=28, color=GOLD)
+        key = Text("Pick a scale factor for empty cells", font_size=28, color=GOLD).to_edge(DOWN, buff=0.5)
         self.play(Write(key), run_time=0.65)
         self.wait(d[8] - 0.65 - 0.45)
 
         self.play(FadeOut(key), run_time=0.5)
-        fin = Text("Table + arrows = proportion story", font_size=28)
+        fin = Text("Table + arrows = proportion story", font_size=28).to_edge(DOWN, buff=0.5)
         self.play(Write(fin), run_time=0.65)
         self.wait(d[9] - 0.65 - 0.5 - 0.55 - 0.5)
 

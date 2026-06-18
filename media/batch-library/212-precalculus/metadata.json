@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T04:59:36.103289+00:00",
-  "agentVisualScore": 85,
+  "agentVisualScore": 91,
   "agentVisualPass": true,
-  "agentVisualIssues": [
-    "Parametric labels overlap"
-  ]
+  "agentVisualIssues": []
 }

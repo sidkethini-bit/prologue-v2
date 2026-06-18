@@ -1,70 +1,122 @@
 from manim import *
 
-
 class BiconditionalScene(Scene):
-    D = [4.62, 5.75, 4.62, 5.38, 4.85, 3.95, 5.15, 6.5, 5.75, 5.53]
+    D = [9.02, 9.91, 9.07, 9.38, 7.29, 9.43, 8.54, 8.47, 8.66, 9.16]
 
     def construct(self):
         d = self.D
-        title = Text("Biconditional (if and only if)", font_size=44, color=BLUE)
-        self.play(Write(title), run_time=2.0)
-        self.wait(d[0] - 2.0)
 
-        self.play(FadeOut(title), run_time=0.35)
-        p_lab = Text("P", font_size=40, color=YELLOW)
-        q_lab = Text("Q", font_size=40, color=GREEN)
-        pair = VGroup(p_lab, q_lab).arrange(RIGHT, buff=2.0)
-        self.play(FadeIn(pair), run_time=0.55)
-        self.wait(d[1] - 0.55 - 0.35)
+        # --- Segment 0: Title ---
+        title = Text("Biconditional Statements", font_size=42, color=BLUE)
+        subtitle = Text("If and Only If", font_size=30, color=WHITE)
+        subtitle.next_to(title, DOWN, buff=0.5)
+        self.play(Write(title), FadeIn(subtitle))
+        self.wait(d[0] - 2)
+        self.play(FadeOut(title), FadeOut(subtitle))
 
-        brace = Brace(pair, DOWN, color=GRAY)
-        btxt = Text("same truth pattern", font_size=28).next_to(brace, DOWN)
-        self.play(Create(brace), FadeIn(btxt), run_time=0.7)
-        self.wait(d[2] - 0.7)
+        # --- Segment 1: If-then recap ---
+        header = Text("Recall: Conditional", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        cond = MathTex(r"P \rightarrow Q", font_size=48, color=YELLOW)
+        desc = Text("If P, then Q (one direction)", font_size=30, color=WHITE)
+        desc.next_to(cond, DOWN, buff=0.5)
+        self.play(Write(header), Write(cond))
+        self.play(FadeIn(desc))
+        self.wait(d[1] - 2.5)
+        self.play(FadeOut(header), FadeOut(cond), FadeOut(desc))
 
-        self.play(FadeOut(brace), FadeOut(btxt), FadeOut(pair), run_time=0.35)
-        arrow_tex = MathTex(r"P \leftrightarrow Q", font_size=48)
-        iff_txt = Text("if and only if", font_size=28).next_to(arrow_tex, DOWN)
-        grp = VGroup(arrow_tex, iff_txt)
-        self.play(Write(arrow_tex), run_time=1.0)
-        self.play(FadeIn(iff_txt), run_time=0.45)
-        self.wait(d[3] - 1.8)
+        # --- Segment 2: Biconditional P ↔ Q ---
+        header = Text("Biconditional", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        bicond = MathTex(r"P \leftrightarrow Q", font_size=52, color=YELLOW)
+        desc = Text("P if and only if Q", font_size=32, color=WHITE)
+        desc.next_to(bicond, DOWN, buff=0.5)
+        self.play(Write(header), Write(bicond))
+        self.play(FadeIn(desc))
+        self.wait(d[2] - 2.5)
+        self.play(FadeOut(header), FadeOut(bicond), FadeOut(desc))
 
-        self.play(FadeOut(grp), run_time=0.35)
-        row1 = VGroup(Text("P true", font_size=32, color=YELLOW), Text("Q true", font_size=32, color=GREEN)).arrange(RIGHT, buff=1.2)
-        self.play(FadeIn(row1), run_time=0.55)
-        self.wait(d[4] - 0.55 - 0.35)
+        # --- Segment 3: Means P→Q AND Q→P ---
+        header = Text("What It Means", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        eq = MathTex(r"P \leftrightarrow Q \;\equiv\; (P \rightarrow Q) \;\wedge\; (Q \rightarrow P)", font_size=34, color=YELLOW)
+        desc = Text("BOTH directions must hold", font_size=30, color=WHITE)
+        desc.next_to(eq, DOWN, buff=0.5)
+        self.play(Write(header), Write(eq))
+        self.play(FadeIn(desc))
+        self.wait(d[3] - 2.5)
+        self.play(FadeOut(header), FadeOut(eq), FadeOut(desc))
 
-        row2 = VGroup(Text("P false", font_size=32, color=YELLOW), Text("Q false", font_size=32, color=GREEN)).arrange(RIGHT, buff=1.0)
-        row2.next_to(row1, DOWN, buff=0.5)
-        self.play(FadeIn(row2), run_time=0.55)
-        self.wait(d[5] - 0.55)
+        # --- Segment 4: Example ---
+        header = Text("Example", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        p_text = Text("A triangle is equilateral", font_size=30, color=YELLOW)
+        iff = MathTex(r"\Longleftrightarrow", font_size=44, color=WHITE)
+        q_text = Text("All angles are 60 degrees", font_size=30, color=GREEN)
+        row = VGroup(p_text, iff, q_text).arrange(RIGHT, buff=0.3)
+        self.play(Write(header))
+        self.play(FadeIn(row))
+        self.wait(d[4] - 2)
+        self.play(FadeOut(header), FadeOut(row))
 
-        self.play(FadeOut(row1), FadeOut(row2), run_time=0.35)
-        hdr = Text("P    Q    P↔Q", font_size=30, font="monospace")
-        hdr.to_edge(UP)
-        self.play(Write(hdr), run_time=0.55)
-        self.wait(d[6] - 0.55 - 0.35)
+        # --- Segment 5: Forward direction ---
+        header = Text("Forward Direction", font_size=38, color=GREEN).to_edge(UP, buff=0.5)
+        fwd = Text("If equilateral, then all angles 60", font_size=32, color=GREEN)
+        check = Text("TRUE", font_size=36, color=GREEN).next_to(fwd, DOWN, buff=0.5)
+        self.play(Write(header), FadeIn(fwd))
+        self.play(Write(check))
+        self.wait(d[5] - 2.5)
+        self.play(FadeOut(header), FadeOut(fwd), FadeOut(check))
 
-        r0 = Text("T    T     T", font_size=28, font="monospace")
-        r1 = Text("T    F     F", font_size=28, font="monospace")
-        r2 = Text("F    T     F", font_size=28, font="monospace")
-        r3 = Text("F    F     T", font_size=28, font="monospace")
-        tbl = VGroup(r0, r1, r2, r3).arrange(DOWN, aligned_edge=LEFT, buff=0.35)
-        tbl.next_to(hdr, DOWN, buff=0.4)
-        box = SurroundingRectangle(VGroup(hdr, tbl), color=BLUE, buff=0.2)
-        self.play(Create(box), FadeIn(tbl), run_time=0.85)
-        self.wait(d[7] - 0.85)
+        # --- Segment 6: Backward direction ---
+        header = Text("Backward Direction", font_size=38, color=GREEN).to_edge(UP, buff=0.5)
+        bwd = Text("If all angles 60, then equilateral", font_size=32, color=GREEN)
+        check2 = Text("ALSO TRUE", font_size=36, color=GREEN).next_to(bwd, DOWN, buff=0.5)
+        self.play(Write(header), FadeIn(bwd))
+        self.play(Write(check2))
+        self.wait(d[6] - 2.5)
+        self.play(FadeOut(header), FadeOut(bwd), FadeOut(check2))
 
-        hi = SurroundingRectangle(r1, color=RED, buff=0.08)
-        hi2 = SurroundingRectangle(r2, color=RED, buff=0.08)
-        self.play(Create(hi), Create(hi2), run_time=0.55)
-        self.wait(d[8] - 0.55)
+        # --- Segment 7: Both must hold ---
+        header = Text("Both Directions Required", font_size=38, color=YELLOW).to_edge(UP, buff=0.5)
+        line1 = MathTex(r"P \rightarrow Q \quad \checkmark", font_size=38, color=GREEN)
+        line2 = MathTex(r"Q \rightarrow P \quad \checkmark", font_size=38, color=GREEN)
+        line2.next_to(line1, DOWN, buff=0.4)
+        result = MathTex(r"\therefore\; P \leftrightarrow Q", font_size=42, color=YELLOW)
+        result.next_to(line2, DOWN, buff=0.5)
+        self.play(Write(header))
+        self.play(Write(line1))
+        self.play(Write(line2))
+        self.play(Write(result))
+        self.wait(d[7] - 3.5)
+        self.play(FadeOut(header), FadeOut(line1), FadeOut(line2), FadeOut(result))
 
-        self.play(FadeOut(hi), FadeOut(hi2), FadeOut(box), FadeOut(tbl), FadeOut(hdr), run_time=0.45)
-        take = Text("P and Q always agree in truth value", font_size=34, color=BLUE)
-        self.play(Write(take), run_time=1.1)
-        self.wait(d[9] - 1.1 - 0.45)
+        # --- Segment 8: Truth table ---
+        header = Text("Truth Table", font_size=38, color=BLUE).to_edge(UP, buff=0.5)
+        cols = VGroup(
+            Text("P", font_size=28, color=YELLOW),
+            Text("Q", font_size=28, color=GREEN),
+            MathTex(r"P \leftrightarrow Q", font_size=28, color=WHITE),
+        ).arrange(RIGHT, buff=1.5).next_to(header, DOWN, buff=0.5)
+        data = [("T", "T", "T", GREEN), ("T", "F", "F", RED), ("F", "T", "F", RED), ("F", "F", "T", GREEN)]
+        rows = VGroup()
+        for i, (p, q, r, c) in enumerate(data):
+            row = VGroup(
+                Text(p, font_size=26, color=YELLOW if p == "T" else RED),
+                Text(q, font_size=26, color=GREEN if q == "T" else RED),
+                Text(r, font_size=26, color=c),
+            ).arrange(RIGHT, buff=1.5)
+            row.next_to(cols, DOWN, buff=0.35 + i * 0.45)
+            rows.add(row)
+        desc = Text("True when P and Q have the SAME truth value", font_size=24, color=YELLOW).to_edge(DOWN, buff=0.3)
+        self.play(Write(header), FadeIn(cols))
+        self.play(LaggedStart(*[FadeIn(r) for r in rows], lag_ratio=0.2))
+        self.play(FadeIn(desc))
+        self.wait(d[8] - 3)
+        self.play(FadeOut(header), FadeOut(cols), FadeOut(rows), FadeOut(desc))
 
-        self.play(FadeOut(take), FadeOut(pair), run_time=0.45)
-        self.wait(0.5)
+        # --- Segment 9: Takeaway ---
+        star = Text("★", font_size=48, color=GOLD).to_edge(UP, buff=0.8)
+        msg = Text("A biconditional is true when both\nconditions agree (both true or both false)", font_size=34, color=GOLD)
+        sub = MathTex(r"P \leftrightarrow Q \equiv (P \rightarrow Q) \wedge (Q \rightarrow P)", font_size=28, color=WHITE)
+        sub.next_to(msg, DOWN, buff=0.5)
+        self.play(FadeIn(star), Write(msg))
+        self.play(FadeIn(sub))
+        self.wait(d[9] - 2.5)
+        self.play(FadeOut(star), FadeOut(msg), FadeOut(sub))

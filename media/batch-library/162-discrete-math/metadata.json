@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T05:57:00.936525+00:00",
-  "agentVisualScore": 88,
+  "agentVisualScore": 92,
   "agentVisualPass": true,
-  "agentVisualIssues": [
-    "White labels on yellow nodes low-contrast"
-  ]
+  "agentVisualIssues": []
 }

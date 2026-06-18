@@ -38,22 +38,22 @@ class WeightedAverageScene(Scene):
         self.wait(d[5] - 0.85 - 0.5)
 
         self.play(FadeOut(form), run_time=0.5)
-        fair = Text("Balance finds the fair blend point", font_size=28, color=GREEN)
+        fair = Text("Balance finds the fair blend point", font_size=28, color=GREEN).to_edge(DOWN, buff=0.5)
         self.play(Write(fair), run_time=0.65)
         self.wait(d[6] - 0.65 - 0.5)
 
         self.play(FadeOut(fair), run_time=0.5)
-        grades = Text("Exams, surveys, weighted rubrics", font_size=28)
+        grades = Text("Exams, surveys, weighted rubrics", font_size=28).to_edge(DOWN, buff=0.5)
         self.play(Write(grades), run_time=0.65)
         self.wait(d[7] - 0.65 - 0.5)
 
         self.play(FadeOut(grades), run_time=0.5)
-        units = Text("Weights: counts, percents, or points", font_size=26)
+        units = Text("Weights: counts, percents, or points", font_size=26).to_edge(DOWN, buff=0.5)
         self.play(Write(units), run_time=0.75)
         self.wait(d[8] - 0.75 - 0.5)
 
         self.play(FadeOut(units), run_time=0.5)
-        one = Text("One number summarizes mixed importance", font_size=28, color=GOLD)
+        one = Text("One number summarizes mixed importance", font_size=28, color=GOLD).to_edge(DOWN, buff=0.5)
         self.play(Write(one), run_time=0.7)
         self.wait(d[9] - 0.7 - 0.5 - 0.55 - 0.5)
 

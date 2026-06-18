@@ -1,107 +1,98 @@
 from manim import *
 
-
 class SigmaNotationScene(Scene):
-    D = [5.0, 5.0, 5.15, 4.78, 4.03, 6.05, 4.1, 4.62, 4.25, 4.85]
+    D = [7.2, 8.32, 9.52, 9.69, 6.4, 5.73, 9.81, 10.41, 9.24, 9.88]
 
     def construct(self):
         d = self.D
 
-        # seg 0
-        title = Text("Sigma notation", font_size=46, color=BLUE)
-        title.to_edge(UP, buff=0.45)
-        sub = Text("Compact symbol for a sum", font_size=30, color=WHITE)
-        sub.next_to(title, DOWN, buff=0.3)
-        self.play(Write(title), run_time=1.3)
-        self.play(FadeIn(sub), run_time=1.1)
-        self.wait(d[0] - 2.4)
-        self.play(FadeOut(sub), run_time=0.4)
+        # --- Segment 0: Title ---
+        title = Text("Sigma Notation", font_size=44, color=BLUE)
+        subtitle = Text("Compact Summation", font_size=30, color=WHITE)
+        subtitle.next_to(title, DOWN, buff=0.5)
+        self.play(Write(title), FadeIn(subtitle))
+        self.wait(d[0] - 2)
+        self.play(FadeOut(title), FadeOut(subtitle))
 
-        # seg 1 — sigma + limits only
-        sig = MathTex(r"\sum", font_size=72, color=YELLOW)
-        sig.move_to(LEFT * 0.3 + UP * 0.1)
-        low = MathTex(r"k=1", font_size=34, color=WHITE)
-        low.next_to(sig, DOWN, buff=0.38)
-        hi = MathTex(r"4", font_size=34, color=WHITE)
-        hi.next_to(sig, UP, buff=0.38)
-        self.play(Write(sig), run_time=1.2)
-        self.play(Write(low), Write(hi), run_time=1.4)
-        self.wait(d[1] - 2.6)
+        # --- Segment 1: Big sigma ---
+        header = Text("The Sigma Symbol", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        sigma = MathTex(r"\sum", font_size=96, color=YELLOW)
+        desc = Text("Greek capital letter Sigma\nmeans 'add them up'", font_size=30, color=WHITE)
+        desc.next_to(sigma, DOWN, buff=0.5)
+        self.play(Write(header), Write(sigma))
+        self.play(FadeIn(desc))
+        self.wait(d[1] - 2.5)
+        self.play(FadeOut(header), FadeOut(sigma), FadeOut(desc))
 
-        # seg 2 — summand k
-        expr = MathTex(r"k", font_size=48, color=GREEN).next_to(sig, RIGHT, buff=0.4)
-        self.play(Write(expr), run_time=1.1)
-        self.wait(d[2] - 1.1)
+        # --- Segment 2: Anatomy ---
+        header = Text("Anatomy of Sigma Notation", font_size=38, color=BLUE).to_edge(UP, buff=0.5)
+        full = MathTex(r"\sum_{i=1}^{n} f(i)", font_size=56, color=WHITE)
+        lbl_bot = Text("Start value", font_size=24, color=GREEN).next_to(full, DOWN, buff=0.3).shift(LEFT * 1.2)
+        lbl_top = Text("End value", font_size=24, color=RED).next_to(full, UP, buff=0.1).shift(RIGHT * 0.5)
+        lbl_body = Text("Formula", font_size=24, color=YELLOW).next_to(full, RIGHT, buff=0.5)
+        self.play(Write(header), Write(full))
+        self.play(FadeIn(lbl_bot), FadeIn(lbl_top), FadeIn(lbl_body))
+        self.wait(d[2] - 3)
+        self.play(FadeOut(header), FadeOut(full), FadeOut(lbl_bot), FadeOut(lbl_top), FadeOut(lbl_body))
 
-        # seg 3
-        expand = MathTex(r"1 + 2 + 3 + 4", font_size=40, color=WHITE)
-        expand.move_to(DOWN * 1.35)
-        self.play(Write(expand), run_time=1.5)
-        self.wait(d[3] - 1.5)
+        # --- Segment 3: Example ---
+        header = Text("Example", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        ex = MathTex(r"\sum_{i=1}^{4} i^2", font_size=52, color=YELLOW)
+        desc = Text("Sum of i squared, from i=1 to 4", font_size=28, color=WHITE)
+        desc.next_to(ex, DOWN, buff=0.5)
+        self.play(Write(header), Write(ex))
+        self.play(FadeIn(desc))
+        self.wait(d[3] - 2.5)
+        self.play(FadeOut(header), FadeOut(ex), FadeOut(desc))
 
-        # seg 4
-        eq = MathTex(r"= 10", font_size=44, color=GOLD).next_to(expand, RIGHT, buff=0.35)
-        self.play(Write(eq), run_time=0.95)
-        self.wait(d[4] - 0.95)
-        whole = VGroup(sig, low, hi, expr)
-        self.play(
-            FadeOut(title),
-            FadeOut(whole),
-            FadeOut(expand),
-            FadeOut(eq),
-            run_time=0.5,
-        )
+        # --- Segment 4: Expand ---
+        header = Text("Expanding the Sum", font_size=38, color=BLUE).to_edge(UP, buff=0.5)
+        expanded = MathTex(r"1^2 + 2^2 + 3^2 + 4^2", font_size=44, color=WHITE)
+        self.play(Write(header), Write(expanded))
+        self.wait(d[4] - 2)
 
-        # seg 5
-        ax = NumberLine(
-            x_range=[0, 5, 1],
-            length=6,
-            include_numbers=True,
-            font_size=22,
-        ).shift(DOWN * 0.5)
-        seg_line = Line(ax.number_to_point(1), ax.number_to_point(4), color=BLUE)
-        b1 = Brace(seg_line, direction=UP, color=BLUE)
-        b_low = Text("start at one, stop at four", font_size=26, color=BLUE)
-        b_low.next_to(b1, UP, buff=0.12)
-        self.play(Create(ax), run_time=1.1)
-        self.play(Create(seg_line), Create(b1), Write(b_low), run_time=1.55)
-        self.wait(d[5] - 2.65)
-        self.play(FadeOut(ax), FadeOut(seg_line), FadeOut(b1), FadeOut(b_low), run_time=0.45)
+        # --- Segment 5: Compute each ---
+        computed = MathTex(r"= 1 + 4 + 9 + 16", font_size=44, color=YELLOW)
+        computed.next_to(expanded, DOWN, buff=0.5)
+        self.play(Write(computed))
+        self.wait(d[5] - 1.5)
 
-        # seg 6
-        inner = MathTex(r"\sum_{k=1}^{4} k^2", font_size=44, color=PURPLE)
-        inner.move_to(UP * 0.2)
-        note = Text("The expression inside can change", font_size=28, color=GREY_A)
-        note.to_edge(DOWN, buff=0.55)
-        self.play(Write(inner), run_time=1.45)
-        self.play(FadeIn(note), run_time=1.0)
-        self.wait(d[6] - 2.45)
-        self.play(FadeOut(inner), FadeOut(note), run_time=0.4)
+        # --- Segment 6: Total ---
+        total = MathTex(r"= 30", font_size=52, color=GREEN)
+        total.next_to(computed, DOWN, buff=0.5)
+        self.play(Write(total))
+        self.wait(d[6] - 1.5)
+        self.play(FadeOut(header), FadeOut(expanded), FadeOut(computed), FadeOut(total))
 
-        # seg 7
-        left = MathTex(r"\sum_{k=1}^{n} a_k", font_size=36, color=YELLOW)
-        mid = Text("means", font_size=28, color=WHITE)
-        right = MathTex(r"a_1 + a_2 + \cdots + a_n", font_size=32, color=GREEN)
-        row = VGroup(left, mid, right).arrange(RIGHT, buff=0.25)
-        row.move_to(ORIGIN)
-        self.play(Write(left), run_time=1.0)
-        self.play(Write(mid), run_time=0.7)
-        self.play(Write(right), run_time=1.4)
-        self.wait(d[7] - 3.1)
-        self.play(FadeOut(row), run_time=0.45)
+        # --- Segment 7: Second example ---
+        header = Text("Another Example", font_size=38, color=BLUE).to_edge(UP, buff=0.5)
+        ex2 = MathTex(r"\sum_{k=0}^{3} (2k+1)", font_size=46, color=YELLOW)
+        exp2 = MathTex(r"= 1 + 3 + 5 + 7 = 16", font_size=40, color=GREEN)
+        exp2.next_to(ex2, DOWN, buff=0.5)
+        self.play(Write(header), Write(ex2))
+        self.play(Write(exp2))
+        self.wait(d[7] - 2.5)
+        self.play(FadeOut(header), FadeOut(ex2), FadeOut(exp2))
 
-        # seg 8
-        chk = Text("Read bottom and top indices before expanding", font_size=28, color=ORANGE)
-        chk.move_to(ORIGIN)
-        self.play(Write(chk), run_time=1.45)
-        self.wait(d[8] - 1.45)
-        self.play(FadeOut(chk), run_time=0.45)
+        # --- Segment 8: Why sigma ---
+        header = Text("Why Use Sigma?", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        line1 = Text("Compact way to write long sums", font_size=32, color=WHITE)
+        line2 = Text("Works for any number of terms", font_size=32, color=YELLOW)
+        line2.next_to(line1, DOWN, buff=0.5)
+        ex = MathTex(r"\sum_{i=1}^{100} i \quad \text{instead of } 1+2+3+\cdots+100", font_size=30, color=GREEN)
+        ex.next_to(line2, DOWN, buff=0.5)
+        self.play(Write(header))
+        self.play(FadeIn(line1), FadeIn(line2))
+        self.play(FadeIn(ex))
+        self.wait(d[8] - 3)
+        self.play(FadeOut(header), FadeOut(line1), FadeOut(line2), FadeOut(ex))
 
-        # seg 9
-        pr = Text("Start with short sums to build confidence", font_size=32, color=TEAL)
-        pr.move_to(ORIGIN)
-        self.play(Write(pr), run_time=1.55)
-        self.wait(d[9] - 1.55)
-        self.play(FadeOut(pr), run_time=0.45)
-
-        self.wait(0.5)
+        # --- Segment 9: Takeaway ---
+        star = Text("★", font_size=48, color=GOLD).to_edge(UP, buff=0.8)
+        msg = Text("Sigma notation compactly represents\nthe sum of a sequence of terms", font_size=36, color=GOLD)
+        sub = MathTex(r"\sum_{i=a}^{b} f(i) = f(a) + f(a{+}1) + \cdots + f(b)", font_size=30, color=WHITE)
+        sub.next_to(msg, DOWN, buff=0.5)
+        self.play(FadeIn(star), Write(msg))
+        self.play(FadeIn(sub))
+        self.wait(d[9] - 2.5)
+        self.play(FadeOut(star), FadeOut(msg), FadeOut(sub))

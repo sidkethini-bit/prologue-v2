@@ -1,83 +1,148 @@
 from manim import *
 
 class RelationsVsFunctionsScene(Scene):
-    D = [6.14, 8.16, 9.19, 8.02, 12.02, 7.61, 5.47, 5.18]
+    D = [7.41, 8.95, 9.19, 7.53, 9.6, 8.88, 9.69, 9.21, 8.66, 10.08]
 
     def construct(self):
         d = self.D
 
+        # --- Segment 0: Title ---
         title = Text("Relations vs Functions", font_size=44, color=BLUE)
-        self.play(Write(title), run_time=2.5)
-        self.wait(d[0] - 2.5)
-        self.play(FadeOut(title), run_time=0.6)
+        subtitle = Text("What Makes a Function Special?", font_size=28, color=WHITE)
+        subtitle.next_to(title, DOWN, buff=0.5)
+        self.play(Write(title), FadeIn(subtitle))
+        self.wait(d[0] - 2)
+        self.play(FadeOut(title), FadeOut(subtitle))
 
-        rel_title = Text("Relation", font_size=36, color=ORANGE).to_edge(UP, buff=0.4)
-        rel_def = Text("Any set of ordered pairs", font_size=24, color=GREY_B).next_to(rel_title, DOWN, buff=0.2)
-        left_rect = RoundedRectangle(width=2, height=3.5, corner_radius=0.2, color=BLUE, stroke_width=2).shift(LEFT * 3)
-        right_rect = RoundedRectangle(width=2, height=3.5, corner_radius=0.2, color=RED, stroke_width=2).shift(RIGHT * 3)
-        inp_label = Text("Inputs", font_size=22, color=BLUE).next_to(left_rect, UP, buff=0.15)
-        out_label = Text("Outputs", font_size=22, color=RED).next_to(right_rect, UP, buff=0.15)
-        self.play(FadeIn(rel_title), FadeIn(rel_def), run_time=2.0)
-        self.play(Create(left_rect), Create(right_rect), FadeIn(inp_label), FadeIn(out_label), run_time=2.5)
-        self.wait(d[1] - 4.5)
-        self.wait(0.6)
+        # --- Segment 1: Relation = any pairing ---
+        header = Text("What Is a Relation?", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        desc = Text("A relation is ANY pairing between\nelements of two sets", font_size=32, color=WHITE)
+        desc2 = Text("No rules on how many arrows!", font_size=28, color=YELLOW)
+        desc2.next_to(desc, DOWN, buff=0.5)
+        self.play(Write(header), FadeIn(desc))
+        self.play(FadeIn(desc2))
+        self.wait(d[1] - 2.5)
+        self.play(FadeOut(header), FadeOut(desc), FadeOut(desc2))
 
-        l_dots = VGroup(*[Dot(color=BLUE).move_to(left_rect.get_center() + UP * (0.8 - i * 0.8)) for i in range(3)])
-        l_nums = VGroup(*[MathTex(str(i + 1), font_size=28).next_to(l_dots[i], LEFT, buff=0.1) for i in range(3)])
-        r_dots = VGroup(*[Dot(color=RED).move_to(right_rect.get_center() + UP * (0.8 - i * 0.8)) for i in range(3)])
-        r_nums = VGroup(*[MathTex(str(i + 2), font_size=28).next_to(r_dots[i], RIGHT, buff=0.1) for i in range(3)])
-        self.play(FadeIn(l_dots), FadeIn(l_nums), FadeIn(r_dots), FadeIn(r_nums), run_time=2.0)
-        rel_arrows = VGroup(
-            Arrow(l_dots[0].get_right(), r_dots[0].get_left(), buff=0.12, color=ORANGE, stroke_width=2),
-            Arrow(l_dots[0].get_right(), r_dots[1].get_left(), buff=0.12, color=ORANGE, stroke_width=2),
-            Arrow(l_dots[1].get_right(), r_dots[2].get_left(), buff=0.12, color=ORANGE, stroke_width=2),
+        # --- Segment 2: Relation diagram with multiple arrows ---
+        header = Text("A Relation (Multiple Arrows OK)", font_size=36, color=BLUE).to_edge(UP, buff=0.5)
+        lbox = Ellipse(width=2, height=3, color=YELLOW, stroke_width=3).move_to(LEFT * 3)
+        rbox = Ellipse(width=2, height=3, color=GREEN, stroke_width=3).move_to(RIGHT * 3)
+        inputs = VGroup(*[
+            MathTex(str(i), font_size=30, color=WHITE).move_to(lbox.get_center() + UP * (0.8 - (i - 1) * 0.8))
+            for i in range(1, 4)
+        ])
+        outputs = VGroup(*[
+            Text(c, font_size=30, color=WHITE).move_to(rbox.get_center() + UP * (0.8 - i * 0.8))
+            for i, c in enumerate(["a", "b", "c"])
+        ])
+        arrows = VGroup(
+            Arrow(inputs[0].get_right(), outputs[0].get_left(), color=WHITE, buff=0.2, stroke_width=2),
+            Arrow(inputs[0].get_right(), outputs[1].get_left(), color=YELLOW, buff=0.2, stroke_width=2),
+            Arrow(inputs[1].get_right(), outputs[2].get_left(), color=WHITE, buff=0.2, stroke_width=2),
         )
-        self.play(Create(rel_arrows), run_time=3.0)
-        multi_note = Text("1 → 2 AND 1 → 3", font_size=22, color=ORANGE).to_edge(DOWN, buff=0.5)
-        self.play(FadeIn(multi_note), run_time=1.5)
-        self.wait(d[2] - 6.5)
-        self.wait(0.8)
+        note = Text("Input 1 maps to TWO outputs", font_size=26, color=YELLOW).to_edge(DOWN, buff=0.5)
+        self.play(Write(header), Create(lbox), Create(rbox))
+        self.play(FadeIn(inputs), FadeIn(outputs))
+        self.play(LaggedStart(*[GrowArrow(a) for a in arrows], lag_ratio=0.2))
+        self.play(Write(note))
+        self.wait(d[2] - 3.5)
+        self.play(FadeOut(header), FadeOut(lbox), FadeOut(rbox), FadeOut(inputs), FadeOut(outputs), FadeOut(arrows), FadeOut(note))
 
-        self.play(FadeOut(rel_arrows), FadeOut(multi_note), FadeOut(rel_title), FadeOut(rel_def), run_time=0.6)
-        fn_title = Text("Function", font_size=36, color=GREEN).to_edge(UP, buff=0.4)
-        fn_def = Text("Each input → exactly one output", font_size=24, color=GREY_B).next_to(fn_title, DOWN, buff=0.2)
-        self.play(FadeIn(fn_title), FadeIn(fn_def), run_time=2.0)
-        self.wait(d[3] - 2.6)
-        self.wait(0.6)
+        # --- Segment 3: Function = each input exactly one output ---
+        header = Text("What Is a Function?", font_size=40, color=GREEN).to_edge(UP, buff=0.5)
+        desc = Text("A function is a SPECIAL relation where", font_size=30, color=WHITE)
+        desc2 = Text("each input has EXACTLY one output", font_size=32, color=GREEN)
+        desc2.next_to(desc, DOWN, buff=0.4)
+        self.play(Write(header), FadeIn(desc))
+        self.play(FadeIn(desc2))
+        self.wait(d[3] - 2.5)
+        self.play(FadeOut(header), FadeOut(desc), FadeOut(desc2))
 
-        r_dots_fn = VGroup(*[Dot(color=RED).move_to(right_rect.get_center() + UP * (0.8 - i * 0.8)) for i in range(3)])
-        r_nums_fn = VGroup(*[MathTex(str((i + 1) * 2), font_size=28).next_to(r_dots_fn[i], RIGHT, buff=0.1) for i in range(3)])
-        self.play(FadeOut(r_dots), FadeOut(r_nums), run_time=0.3)
-        self.play(FadeIn(r_dots_fn), FadeIn(r_nums_fn), run_time=0.5)
-        fn_arrows = VGroup()
-        per_arrow = (d[4] - 1.5) / 3
-        for i in range(3):
-            arr = Arrow(l_dots[i].get_right(), r_dots_fn[i].get_left(), buff=0.12, color=GREEN, stroke_width=2)
-            fn_arrows.add(arr)
-            note = MathTex(f"{i + 1} \\to {(i + 1) * 2}", font_size=26, color=GREEN).to_edge(DOWN, buff=0.5)
-            self.play(Create(arr), Write(note), run_time=per_arrow * 0.6)
-            self.wait(per_arrow * 0.3)
-            self.play(FadeOut(note), run_time=per_arrow * 0.1)
+        # --- Segment 4: Valid function diagram ---
+        header = Text("Valid Function", font_size=40, color=GREEN).to_edge(UP, buff=0.5)
+        lbox = Ellipse(width=2, height=3, color=GREEN, stroke_width=3).move_to(LEFT * 3)
+        rbox = Ellipse(width=2, height=3, color=GREEN, stroke_width=3).move_to(RIGHT * 3)
+        inputs = VGroup(*[
+            MathTex(str(i), font_size=30, color=WHITE).move_to(lbox.get_center() + UP * (0.8 - (i - 1) * 0.8))
+            for i in range(1, 4)
+        ])
+        outputs = VGroup(*[
+            Text(c, font_size=30, color=WHITE).move_to(rbox.get_center() + UP * (0.8 - i * 0.8))
+            for i, c in enumerate(["a", "b", "c"])
+        ])
+        good_arrows = VGroup(*[
+            Arrow(inputs[i].get_right(), outputs[i].get_left(), color=GREEN, buff=0.2, stroke_width=2)
+            for i in range(3)
+        ])
+        check = Text("One arrow per input", font_size=28, color=GREEN).to_edge(DOWN, buff=0.5)
+        self.play(Write(header), Create(lbox), Create(rbox))
+        self.play(FadeIn(inputs), FadeIn(outputs))
+        self.play(LaggedStart(*[GrowArrow(a) for a in good_arrows], lag_ratio=0.2))
+        self.play(Write(check))
+        self.wait(d[4] - 3.5)
+        self.play(FadeOut(header), FadeOut(lbox), FadeOut(rbox), FadeOut(inputs), FadeOut(outputs), FadeOut(good_arrows), FadeOut(check))
 
-        key_note = Text("Multiple arrows from one input?", font_size=26, color=RED_A).to_edge(DOWN, buff=0.5)
-        cross = Cross(stroke_color=RED, stroke_width=4).scale(0.4).next_to(key_note, RIGHT, buff=0.3)
-        not_fn = Text("NOT a function!", font_size=26, color=RED_A).next_to(cross, RIGHT, buff=0.2)
-        self.play(FadeIn(key_note), run_time=2.0)
-        self.play(Create(cross), FadeIn(not_fn), run_time=2.0)
-        self.wait(d[5] - 4.0)
-        self.wait(0.8)
+        # --- Segment 5: Invalid function ---
+        header = Text("NOT a Function", font_size=40, color=RED).to_edge(UP, buff=0.5)
+        lbox = Ellipse(width=2, height=2, color=RED, stroke_width=3).move_to(LEFT * 3)
+        rbox = Ellipse(width=2, height=2, color=GREY, stroke_width=3).move_to(RIGHT * 3)
+        inp = MathTex("1", font_size=32, color=WHITE).move_to(lbox)
+        out1 = Text("a", font_size=32, color=WHITE).move_to(rbox.get_center() + UP * 0.4)
+        out2 = Text("b", font_size=32, color=WHITE).move_to(rbox.get_center() + DOWN * 0.4)
+        bad1 = Arrow(inp.get_right(), out1.get_left(), color=RED, buff=0.2, stroke_width=2)
+        bad2 = Arrow(inp.get_right(), out2.get_left(), color=RED, buff=0.2, stroke_width=2)
+        warning = Text("One input, two outputs = FAIL", font_size=30, color=RED).to_edge(DOWN, buff=0.5)
+        self.play(Write(header), Create(lbox), Create(rbox))
+        self.play(FadeIn(inp), FadeIn(out1), FadeIn(out2))
+        self.play(GrowArrow(bad1), GrowArrow(bad2))
+        self.play(Write(warning))
+        self.wait(d[5] - 3.5)
+        self.play(FadeOut(header), FadeOut(lbox), FadeOut(rbox), FadeOut(inp), FadeOut(out1), FadeOut(out2), FadeOut(bad1), FadeOut(bad2), FadeOut(warning))
 
-        self.play(*[FadeOut(m) for m in self.mobjects], run_time=0.6)
-        venn_outer = Circle(radius=2.2, color=ORANGE, stroke_width=2).shift(LEFT * 0.3)
-        venn_inner = Circle(radius=1.2, color=GREEN, stroke_width=2, fill_color=GREEN, fill_opacity=0.15).shift(LEFT * 0.3)
-        venn_ol = Text("Relations", font_size=26, color=ORANGE).next_to(venn_outer, UP, buff=0.15)
-        venn_il = Text("Functions", font_size=22, color=GREEN).move_to(venn_inner)
-        self.play(Create(venn_outer), FadeIn(venn_ol), run_time=1.5)
-        self.play(Create(venn_inner), FadeIn(venn_il), run_time=1.5)
-        self.wait(d[6] - 3.0)
+        # --- Segment 6: Vertical line test ---
+        header = Text("Vertical Line Test", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        desc = Text("On a graph, if any vertical line\nhits the curve more than once...", font_size=30, color=WHITE)
+        desc2 = Text("it is NOT a function!", font_size=32, color=RED)
+        desc2.next_to(desc, DOWN, buff=0.5)
+        self.play(Write(header), FadeIn(desc))
+        self.play(FadeIn(desc2))
+        self.wait(d[6] - 2.5)
+        self.play(FadeOut(header), FadeOut(desc), FadeOut(desc2))
 
-        takeaway = Text("Functions: the well-behaved relations", font_size=28, color=GREY_A).to_edge(DOWN, buff=0.6)
-        self.play(FadeIn(takeaway, shift=UP * 0.3), run_time=2.0)
-        self.wait(d[7] - 2.0)
-        self.play(*[FadeOut(m) for m in self.mobjects], run_time=0.8)
-        self.wait(0.3)
+        # --- Segment 7: All functions are relations ---
+        header = Text("The Relationship", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        line1 = Text("Every function IS a relation", font_size=32, color=GREEN)
+        line2 = Text("But NOT every relation is a function", font_size=32, color=RED)
+        line2.next_to(line1, DOWN, buff=0.5)
+        big_c = Circle(radius=2.0, color=YELLOW, stroke_width=2).move_to(DOWN * 0.5)
+        big_l = Text("Relations", font_size=24, color=YELLOW).next_to(big_c, UP, buff=-0.3)
+        sm_c = Circle(radius=1.0, color=GREEN, stroke_width=2).move_to(DOWN * 0.5)
+        sm_l = Text("Functions", font_size=24, color=GREEN).move_to(sm_c)
+        self.play(Write(header))
+        self.play(FadeIn(line1), FadeIn(line2))
+        self.wait(d[7] - 2.5)
+        self.play(FadeOut(header), FadeOut(line1), FadeOut(line2))
+
+        # --- Segment 8: Domain, range, notation ---
+        header = Text("Function Notation", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        items = VGroup(
+            Text("Domain: set of all inputs", font_size=28, color=YELLOW),
+            Text("Range: set of all outputs", font_size=28, color=GREEN),
+            MathTex(r"f: A \to B", font_size=36, color=WHITE),
+            MathTex(r"f(x) = y", font_size=36, color=WHITE),
+        ).arrange(DOWN, buff=0.35)
+        self.play(Write(header))
+        self.play(LaggedStart(*[FadeIn(it) for it in items], lag_ratio=0.3))
+        self.wait(d[8] - 2.5)
+        self.play(FadeOut(header), FadeOut(items))
+
+        # --- Segment 9: Takeaway ---
+        star = Text("★", font_size=48, color=GOLD).to_edge(UP, buff=0.8)
+        msg = Text("A function is a relation where\neach input has exactly one output", font_size=36, color=GOLD)
+        sub = Text("All functions are relations, not all relations are functions", font_size=26, color=WHITE)
+        sub.next_to(msg, DOWN, buff=0.5)
+        self.play(FadeIn(star), Write(msg))
+        self.play(FadeIn(sub))
+        self.wait(d[9] - 2.5)
+        self.play(FadeOut(star), FadeOut(msg), FadeOut(sub))

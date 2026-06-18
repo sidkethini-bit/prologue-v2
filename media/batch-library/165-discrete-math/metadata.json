@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T05:57:54.926815+00:00",
-  "agentVisualScore": 87,
+  "agentVisualScore": 91,
   "agentVisualPass": true,
-  "agentVisualIssues": [
-    "Nodes unlabeled"
-  ]
+  "agentVisualIssues": []
 }

@@ -1,111 +1,113 @@
 from manim import *
 
-
 class CardinalityPairingScene(Scene):
-    D = [4.62, 4.92, 5.15, 5.75, 4.33, 5.98, 4.62, 6.42, 5.9, 5.67]
+    D = [8.54, 9.4, 9.04, 8.92, 9.31, 7.03, 8.04, 9.28, 8.04, 9.52]
 
     def construct(self):
         d = self.D
 
-        # seg 0
-        title = Text("Finite versus infinite", font_size=44, color=BLUE)
-        title.to_edge(UP, buff=0.4)
-        self.play(Write(title), run_time=1.3)
-        self.wait(d[0] - 1.3)
+        # --- Segment 0: Title ---
+        title = Text("Cardinality of Sets", font_size=44, color=BLUE)
+        subtitle = Text("Counting Finite and Infinite", font_size=28, color=WHITE)
+        subtitle.next_to(title, DOWN, buff=0.5)
+        self.play(Write(title), FadeIn(subtitle))
+        self.wait(d[0] - 2)
+        self.play(FadeOut(title), FadeOut(subtitle))
 
-        # seg 1
-        fin = Text("Finite: the list eventually ends", font_size=32, color=WHITE)
-        fin.next_to(title, DOWN, buff=0.5)
-        self.play(Write(fin), run_time=1.4)
-        self.wait(d[1] - 1.4)
-        self.play(FadeOut(fin), run_time=0.4)
+        # --- Segment 1: Finite set ---
+        header = Text("A Finite Set", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        s = MathTex(r"A = \{a, b, c\}", font_size=48, color=WHITE)
+        count = Text("Count: 3 elements", font_size=32, color=GREEN)
+        count.next_to(s, DOWN, buff=0.5)
+        self.play(Write(header), Write(s))
+        self.play(FadeIn(count))
+        self.wait(d[1] - 2.5)
+        self.play(FadeOut(header), FadeOut(s), FadeOut(count))
 
-        # seg 2 — three labeled dots, count stops at three
-        dots = VGroup(*[Dot(radius=0.14, color=YELLOW) for _ in range(3)])
-        dots.arrange(RIGHT, buff=0.85).move_to(DOWN * 0.25)
-        labs = VGroup(
-            MathTex(r"P_1", font_size=30),
-            MathTex(r"P_2", font_size=30),
-            MathTex(r"P_3", font_size=30),
-        )
+        # --- Segment 2: Infinite set ---
+        header = Text("An Infinite Set", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        s = MathTex(r"\mathbb{N} = \{1, 2, 3, 4, \ldots\}", font_size=44, color=WHITE)
+        desc = Text("Goes on forever!", font_size=32, color=YELLOW)
+        desc.next_to(s, DOWN, buff=0.5)
+        self.play(Write(header), Write(s))
+        self.play(FadeIn(desc))
+        self.wait(d[2] - 2.5)
+        self.play(FadeOut(header), FadeOut(s), FadeOut(desc))
+
+        # --- Segment 3: Cardinality notation ---
+        header = Text("Cardinality", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        card = MathTex(r"|A|", font_size=52, color=YELLOW)
+        desc = Text("The number of elements in a set", font_size=32, color=WHITE)
+        desc.next_to(card, DOWN, buff=0.5)
+        ex = MathTex(r"|A| = |\{a, b, c\}| = 3", font_size=38, color=GREEN)
+        ex.next_to(desc, DOWN, buff=0.5)
+        self.play(Write(header), Write(card))
+        self.play(FadeIn(desc))
+        self.play(Write(ex))
+        self.wait(d[3] - 3.5)
+        self.play(FadeOut(header), FadeOut(card), FadeOut(desc), FadeOut(ex))
+
+        # --- Segment 4: Pairing elements ---
+        header = Text("One-to-One Pairing", font_size=38, color=BLUE).to_edge(UP, buff=0.5)
+        set_a = VGroup(*[
+            Text(x, font_size=32, color=YELLOW) for x in ["a", "b", "c"]
+        ]).arrange(DOWN, buff=0.5).move_to(LEFT * 3)
+        set_b = VGroup(*[
+            Text(x, font_size=32, color=GREEN) for x in ["1", "2", "3"]
+        ]).arrange(DOWN, buff=0.5).move_to(RIGHT * 3)
+        la = Text("Set A", font_size=28, color=YELLOW).next_to(set_a, UP, buff=0.3)
+        lb = Text("Set B", font_size=28, color=GREEN).next_to(set_b, UP, buff=0.3)
+        self.play(Write(header), FadeIn(set_a), FadeIn(set_b), FadeIn(la), FadeIn(lb))
+        self.wait(d[4] - 2)
+
+        # --- Segment 5: Draw arrows ---
+        arrows = VGroup()
         for i in range(3):
-            labs[i].next_to(dots[i], DOWN, buff=0.22)
-        self.play(LaggedStart(*[FadeIn(dt, scale=0.5) for dt in dots], lag_ratio=0.4), run_time=1.15)
-        self.play(Write(labs), run_time=1.05)
-        self.wait(d[2] - 2.2)
+            arr = Arrow(set_a[i].get_right(), set_b[i].get_left(), color=WHITE, buff=0.2, stroke_width=2)
+            arrows.add(arr)
+        match = Text("Each element has exactly one partner", font_size=28, color=WHITE).to_edge(DOWN, buff=0.5)
+        self.play(LaggedStart(*[GrowArrow(a) for a in arrows], lag_ratio=0.3))
+        self.play(Write(match))
+        self.wait(d[5] - 2.5)
+        self.play(FadeOut(header), FadeOut(set_a), FadeOut(set_b), FadeOut(la), FadeOut(lb), FadeOut(arrows), FadeOut(match))
 
-        # seg 3 — infinite ellipsis row
-        inf_row = VGroup()
-        for i in range(5):
-            inf_row.add(Dot(radius=0.11, color=TEAL).shift(RIGHT * i * 0.55))
-        inf_row.add(MathTex(r"\cdots", font_size=36, color=WHITE).shift(RIGHT * 5 * 0.55 + RIGHT * 0.35))
-        inf_row.move_to(DOWN * 0.35)
-        self.play(
-            FadeOut(dots),
-            FadeOut(labs),
-            FadeIn(inf_row, shift=UP * 0.15),
-            run_time=1.0,
-        )
-        self.wait(d[3] - 1.0)
+        # --- Segment 6: Same cardinality ---
+        header = Text("Same Cardinality!", font_size=40, color=GREEN).to_edge(UP, buff=0.5)
+        eq = MathTex(r"|A| = |B| = 3", font_size=48, color=GREEN)
+        desc = Text("A perfect pairing means same size", font_size=30, color=WHITE)
+        desc.next_to(eq, DOWN, buff=0.5)
+        self.play(Write(header), Write(eq))
+        self.play(FadeIn(desc))
+        self.wait(d[6] - 2.5)
+        self.play(FadeOut(header), FadeOut(eq), FadeOut(desc))
 
-        # seg 4
-        self.play(FadeOut(inf_row), run_time=0.45)
-        card = MathTex(r"|A|", r"\text{ = size of }", r"A", font_size=38)
-        card[0].set_color(GOLD)
-        card[2].set_color(YELLOW)
-        card.move_to(ORIGIN)
-        self.play(Write(card), run_time=1.8)
-        self.wait(d[4] - 1.8)
-        self.play(FadeOut(card), run_time=0.4)
+        # --- Segment 7: Different sizes ---
+        header = Text("Different Cardinality", font_size=38, color=RED).to_edge(UP, buff=0.5)
+        sa = MathTex(r"A = \{1, 2, 3\}", font_size=38, color=YELLOW).move_to(UP * 0.5)
+        sb = MathTex(r"B = \{x, y\}", font_size=38, color=RED).next_to(sa, DOWN, buff=0.5)
+        neq = MathTex(r"|A| = 3 \neq 2 = |B|", font_size=38, color=RED).next_to(sb, DOWN, buff=0.5)
+        self.play(Write(header), Write(sa))
+        self.play(Write(sb))
+        self.play(Write(neq))
+        self.wait(d[7] - 3)
+        self.play(FadeOut(header), FadeOut(sa), FadeOut(sb), FadeOut(neq))
 
-        # seg 5 — pairing two sets of three
-        left_dots = VGroup(*[Dot(LEFT * 2.2 + DOWN * 0.4 + UP * i * 0.75, color=BLUE) for i in range(-1, 2)])
-        right_dots = VGroup(*[Dot(RIGHT * 2.2 + DOWN * 0.4 + UP * i * 0.75, color=GREEN) for i in range(-1, 2)])
-        pairs = VGroup()
-        for i in range(3):
-            pairs.add(Line(left_dots[i].get_center(), right_dots[i].get_center(), color=GREY_A, stroke_width=2))
-        self.play(LaggedStart(*[FadeIn(x) for x in left_dots], lag_ratio=0.3), run_time=1.0)
-        self.play(LaggedStart(*[FadeIn(x) for x in right_dots], lag_ratio=0.3), run_time=1.0)
-        self.play(LaggedStart(*[Create(p) for p in pairs], lag_ratio=0.25), run_time=1.2)
-        self.wait(d[5] - 3.2)
-        self.play(FadeOut(left_dots), FadeOut(right_dots), FadeOut(pairs), run_time=0.45)
+        # --- Segment 8: Aleph naught ---
+        header = Text("Infinite Cardinality", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        aleph = MathTex(r"|\mathbb{N}| = \aleph_0", font_size=52, color=YELLOW)
+        desc = Text("Aleph-naught: the cardinality\nof the natural numbers", font_size=30, color=WHITE)
+        desc.next_to(aleph, DOWN, buff=0.5)
+        self.play(Write(header), Write(aleph))
+        self.play(FadeIn(desc))
+        self.wait(d[8] - 3)
+        self.play(FadeOut(header), FadeOut(aleph), FadeOut(desc))
 
-        # seg 6
-        pair_txt = Text("Pairing: one partner each, none left over", font_size=28, color=WHITE)
-        pair_txt.move_to(ORIGIN)
-        self.play(Write(pair_txt), run_time=1.6)
-        self.wait(d[6] - 1.6)
-        self.play(FadeOut(pair_txt), run_time=0.4)
-
-        # seg 7 — naturals sketch
-        nums = VGroup(*[MathTex(str(n), font_size=28, color=ORANGE) for n in range(1, 5)])
-        nums.arrange(RIGHT, buff=0.55).move_to(UP * 0.35)
-        ell = MathTex(r"\ldots", font_size=36).next_to(nums, RIGHT, buff=0.25)
-        cap = Text("countably infinite template", font_size=26, color=GREY_A)
-        cap.to_edge(DOWN, buff=0.55)
-        self.play(Write(nums), run_time=1.2)
-        self.play(Write(ell), run_time=0.8)
-        self.play(FadeIn(cap), run_time=0.95)
-        self.wait(d[7] - 2.95)
-        self.play(FadeOut(nums), FadeOut(ell), FadeOut(cap), run_time=0.45)
-
-        # seg 8
-        fin_inf = Text("Finite size is a number; infinite is not a single counting number", font_size=26, color=GOLD)
-        fin_inf.move_to(ORIGIN)
-        self.play(Write(fin_inf), run_time=2.2)
-        self.wait(d[8] - 2.2)
-        self.play(FadeOut(fin_inf), run_time=0.45)
-
-        # seg 9
-        mini_l = Dot(LEFT * 1.5 + DOWN * 0.2, color=BLUE)
-        mini_r = Dot(RIGHT * 1.5 + DOWN * 0.2, color=GREEN)
-        mini_ln = Line(mini_l, mini_r, color=YELLOW, stroke_width=3)
-        diag_txt = Text("Match elements to compare sizes", font_size=30, color=TEAL)
-        diag_txt.to_edge(UP, buff=0.85)
-        self.play(FadeOut(title), run_time=0.35)
-        self.play(Write(diag_txt), run_time=1.1)
-        self.play(FadeIn(mini_l), FadeIn(mini_r), Create(mini_ln), run_time=1.0)
-        self.wait(d[9] - 2.1)
-        self.play(FadeOut(diag_txt), FadeOut(mini_l), FadeOut(mini_r), FadeOut(mini_ln), run_time=0.45)
-
-        self.wait(0.5)
+        # --- Segment 9: Takeaway ---
+        star = Text("★", font_size=48, color=GOLD).to_edge(UP, buff=0.8)
+        msg = Text("Cardinality measures set size\nusing one-to-one pairings", font_size=36, color=GOLD)
+        sub = Text("Even infinite sets have a well-defined size", font_size=28, color=WHITE)
+        sub.next_to(msg, DOWN, buff=0.5)
+        self.play(FadeIn(star), Write(msg))
+        self.play(FadeIn(sub))
+        self.wait(d[9] - 2.5)
+        self.play(FadeOut(star), FadeOut(msg), FadeOut(sub))

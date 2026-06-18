@@ -1,79 +1,123 @@
 from manim import *
 
-
 class AxiomTheoremTreeScene(Scene):
-    D = [5.45, 4.7, 4.78, 5.0, 4.4, 4.92, 4.78, 5.23, 4.7, 4.92]
+    D = [8.13, 8.08, 10.22, 9.02, 9.62, 11.37, 6.74, 8.42, 7.05, 9.86]
 
     def construct(self):
         d = self.D
-        ax = Text("Axioms", font_size=34, color=YELLOW)
-        ax.to_edge(DOWN).shift(LEFT * 3)
-        self.play(Write(ax), run_time=0.85)
-        self.wait(d[0] - 0.85)
 
-        self.play(ax.animate.shift(RIGHT * 0.2), run_time=0.25)
-        lem = Text("Lemmas", font_size=32, color=GRAY_B).move_to(LEFT * 2 + DOWN * 0.8)
-        self.play(FadeIn(lem), run_time=0.55)
-        self.wait(d[1] - 0.55 - 0.25)
+        # --- Segment 0: Title ---
+        title = Text("Axioms to Theorems", font_size=44, color=BLUE)
+        subtitle = Text("How Mathematics Builds Knowledge", font_size=28, color=WHITE)
+        subtitle.next_to(title, DOWN, buff=0.5)
+        self.play(Write(title), FadeIn(subtitle))
+        self.wait(d[0] - 2)
+        self.play(FadeOut(title), FadeOut(subtitle))
 
-        self.play(FadeOut(lem), run_time=0.2)
-        sup = Text("Lemmas + axioms support theorems", font_size=28).move_to(UP * 0.2)
-        self.play(Write(sup), run_time=0.75)
-        self.wait(d[2] - 0.75 - 0.2)
+        # --- Segment 1: Axioms are starting truths ---
+        header = Text("What Are Axioms?", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        line1 = Text("Axioms are statements accepted", font_size=32, color=WHITE)
+        line2 = Text("as true WITHOUT proof", font_size=32, color=YELLOW)
+        line2.next_to(line1, DOWN, buff=0.4)
+        self.play(Write(header))
+        self.play(FadeIn(line1), FadeIn(line2))
+        self.wait(d[1] - 2.5)
+        self.play(FadeOut(header), FadeOut(line1), FadeOut(line2))
 
-        self.play(FadeOut(sup), run_time=0.2)
-        th = Text("Theorem: proved statement", font_size=32, color=GREEN).shift(UP * 1.2)
-        self.play(Write(th), run_time=0.75)
-        self.wait(d[3] - 0.75 - 0.2)
+        # --- Segment 2: Three axiom boxes ---
+        header = Text("Starting Points", font_size=38, color=BLUE).to_edge(UP, buff=0.5)
+        axioms = VGroup()
+        for i, txt in enumerate(["Axiom 1", "Axiom 2", "Axiom 3"]):
+            box = RoundedRectangle(width=2.5, height=0.8, color=YELLOW, fill_opacity=0.3, corner_radius=0.15)
+            box.move_to(LEFT * 3.5 + RIGHT * i * 3.5 + UP * 1.5)
+            lbl = Text(txt, font_size=26, color=YELLOW).move_to(box)
+            axioms.add(VGroup(box, lbl))
+        self.play(Write(header))
+        self.play(LaggedStart(*[FadeIn(a) for a in axioms], lag_ratio=0.2))
+        self.wait(d[2] - 2.5)
 
-        self.play(FadeOut(th), run_time=0.2)
-        root = Rectangle(width=1.4, height=0.55, color=YELLOW, fill_opacity=0.25)
-        root.move_to(DOWN * 2 + LEFT * 3)
-        rtxt = Text("Ax", font_size=22).move_to(root.get_center())
-        self.play(Create(root), FadeIn(rtxt), run_time=0.55)
-        self.wait(d[4] - 0.55 - 0.2)
+        # --- Segment 3: Arrows to lemmas ---
+        lemmas = VGroup()
+        lemma_arrows = VGroup()
+        for i, txt in enumerate(["Lemma A", "Lemma B"]):
+            box = RoundedRectangle(width=2.2, height=0.8, color=GREEN, fill_opacity=0.3, corner_radius=0.15)
+            box.move_to(LEFT * 2 + RIGHT * i * 4)
+            lbl = Text(txt, font_size=26, color=GREEN).move_to(box)
+            lemmas.add(VGroup(box, lbl))
+        for i in range(2):
+            arr = Arrow(axioms[i][0].get_bottom(), lemmas[i][0].get_top(), color=WHITE, buff=0.1, stroke_width=2)
+            lemma_arrows.add(arr)
+        arr3 = Arrow(axioms[2][0].get_bottom(), lemmas[1][0].get_top(), color=WHITE, buff=0.1, stroke_width=2)
+        lemma_arrows.add(arr3)
+        self.play(LaggedStart(*[GrowArrow(a) for a in lemma_arrows], lag_ratio=0.2))
+        self.play(LaggedStart(*[FadeIn(l) for l in lemmas], lag_ratio=0.2))
+        self.wait(d[3] - 2.5)
 
-        l1 = Rectangle(width=1.2, height=0.5, color=GRAY_B, fill_opacity=0.2)
-        l2 = Rectangle(width=1.2, height=0.5, color=GRAY_B, fill_opacity=0.2)
-        l1.move_to(LEFT * 1.5 + DOWN * 0.8)
-        l2.move_to(LEFT * 0.2 + DOWN * 0.8)
-        a1 = Arrow(root.get_top(), l1.get_bottom(), buff=0.05, color=WHITE)
-        a2 = Arrow(root.get_top(), l2.get_bottom(), buff=0.05, color=WHITE)
-        t1 = Text("L1", font_size=20).move_to(l1.get_center())
-        t2 = Text("L2", font_size=20).move_to(l2.get_center())
-        self.play(Create(l1), Create(l2), Create(a1), Create(a2), FadeIn(t1), FadeIn(t2), run_time=0.75)
-        self.wait(d[5] - 0.75 - 0.2)
+        # --- Segment 4: Arrows to theorems ---
+        thm_box = RoundedRectangle(width=2.8, height=0.8, color=BLUE, fill_opacity=0.3, corner_radius=0.15)
+        thm_box.move_to(DOWN * 2)
+        thm_lbl = Text("Theorem", font_size=28, color=BLUE).move_to(thm_box)
+        thm = VGroup(thm_box, thm_lbl)
+        thm_arrows = VGroup()
+        for l in lemmas:
+            arr = Arrow(l[0].get_bottom(), thm_box.get_top(), color=WHITE, buff=0.1, stroke_width=2)
+            thm_arrows.add(arr)
+        self.play(LaggedStart(*[GrowArrow(a) for a in thm_arrows], lag_ratio=0.2))
+        self.play(FadeIn(thm))
+        self.wait(d[4] - 2)
+        self.play(FadeOut(header), FadeOut(axioms), FadeOut(lemma_arrows), FadeOut(lemmas), FadeOut(thm_arrows), FadeOut(thm))
 
-        tbox = Rectangle(width=1.5, height=0.55, color=GREEN, fill_opacity=0.2)
-        tbox.move_to(UP * 0.5 + RIGHT * 0.3)
-        ttx = Text("Thm", font_size=22).move_to(tbox.get_center())
-        aa1 = Arrow(l1.get_top(), tbox.get_bottom(), buff=0.05)
-        aa2 = Arrow(l2.get_top(), tbox.get_bottom(), buff=0.05)
-        self.play(Create(tbox), Create(aa1), Create(aa2), FadeIn(ttx), run_time=0.75)
-        self.wait(d[6] - 0.75 - 0.2)
+        # --- Segment 5: Full tree overview ---
+        header = Text("The Tree of Knowledge", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        tree_desc = Text("Axioms at the top\nLemmas in the middle\nTheorems at the bottom", font_size=30, color=WHITE)
+        self.play(Write(header), FadeIn(tree_desc))
+        self.wait(d[5] - 2)
+        self.play(FadeOut(header), FadeOut(tree_desc))
 
-        tbox2 = Rectangle(width=1.5, height=0.55, color=BLUE, fill_opacity=0.2)
-        tbox2.move_to(UP * 1.8 + RIGHT * 1.2)
-        ttx2 = Text("Thm'", font_size=22).move_to(tbox2.get_center())
-        a3 = Arrow(tbox.get_top(), tbox2.get_bottom(), buff=0.05)
-        self.play(Create(tbox2), Create(a3), FadeIn(ttx2), run_time=0.65)
-        self.wait(d[7] - 0.65 - 0.2)
+        # --- Segment 6: Highlight one path ---
+        header = Text("Following One Path", font_size=38, color=BLUE).to_edge(UP, buff=0.5)
+        a_box = RoundedRectangle(width=2.2, height=0.7, color=YELLOW, fill_opacity=0.4, corner_radius=0.15).move_to(UP * 2)
+        a_lbl = Text("Axiom", font_size=26, color=YELLOW).move_to(a_box)
+        l_box = RoundedRectangle(width=2.2, height=0.7, color=GREEN, fill_opacity=0.4, corner_radius=0.15)
+        l_lbl = Text("Lemma", font_size=26, color=GREEN).move_to(l_box)
+        t_box = RoundedRectangle(width=2.2, height=0.7, color=BLUE, fill_opacity=0.4, corner_radius=0.15).move_to(DOWN * 2)
+        t_lbl = Text("Theorem", font_size=26, color=BLUE).move_to(t_box)
+        a1 = Arrow(a_box.get_bottom(), l_box.get_top(), color=YELLOW, buff=0.1)
+        a2 = Arrow(l_box.get_bottom(), t_box.get_top(), color=GREEN, buff=0.1)
+        self.play(Write(header))
+        self.play(FadeIn(a_box), FadeIn(a_lbl))
+        self.play(GrowArrow(a1), FadeIn(l_box), FadeIn(l_lbl))
+        self.play(GrowArrow(a2), FadeIn(t_box), FadeIn(t_lbl))
+        self.wait(d[6] - 3.5)
+        self.play(FadeOut(header), FadeOut(a_box), FadeOut(a_lbl), FadeOut(l_box), FadeOut(l_lbl), FadeOut(t_box), FadeOut(t_lbl), FadeOut(a1), FadeOut(a2))
 
-        self.play(FadeOut(ax), run_time=0.2)
-        org = Text("Knowledge organized by dependency", font_size=28).to_edge(DOWN)
-        self.play(Write(org), run_time=0.65)
-        self.wait(d[8] - 0.65 - 0.2)
+        # --- Segment 7: Each level proven from above ---
+        header = Text("Building on What We Know", font_size=38, color=BLUE).to_edge(UP, buff=0.5)
+        line1 = Text("Each new result is PROVEN", font_size=32, color=WHITE)
+        line2 = Text("from results that came before", font_size=32, color=YELLOW)
+        line2.next_to(line1, DOWN, buff=0.4)
+        self.play(Write(header))
+        self.play(FadeIn(line1), FadeIn(line2))
+        self.wait(d[7] - 2.5)
+        self.play(FadeOut(header), FadeOut(line1), FadeOut(line2))
 
-        self.play(FadeOut(org), run_time=0.2)
-        trace = Text("Every theorem traces back to axioms", font_size=30, color=BLUE)
-        trace.to_edge(DOWN)
-        self.play(Write(trace), run_time=0.75)
-        self.wait(d[9] - 0.75 - 0.2)
+        # --- Segment 8: Growing knowledge ---
+        header = Text("Expanding Knowledge", font_size=38, color=BLUE).to_edge(UP, buff=0.5)
+        desc = Text("From a few axioms, we derive\nhundreds of theorems", font_size=32, color=WHITE)
+        desc2 = Text("Each one rests on solid foundations", font_size=28, color=GREEN)
+        desc2.next_to(desc, DOWN, buff=0.5)
+        self.play(Write(header))
+        self.play(FadeIn(desc))
+        self.play(FadeIn(desc2))
+        self.wait(d[8] - 3)
+        self.play(FadeOut(header), FadeOut(desc), FadeOut(desc2))
 
-        self.play(
-            FadeOut(trace), FadeOut(tbox2), FadeOut(ttx2), FadeOut(a3),
-            FadeOut(tbox), FadeOut(ttx), FadeOut(aa1), FadeOut(aa2),
-            FadeOut(l1), FadeOut(l2), FadeOut(t1), FadeOut(t2), FadeOut(a1), FadeOut(a2),
-            FadeOut(root), FadeOut(rtxt), run_time=0.45,
-        )
-        self.wait(0.5)
+        # --- Segment 9: Takeaway ---
+        star = Text("★", font_size=48, color=GOLD).to_edge(UP, buff=0.8)
+        msg = Text("Math builds from axioms\nthrough lemmas to theorems", font_size=36, color=GOLD)
+        sub = Text("Every result is proven from what came before", font_size=28, color=WHITE)
+        sub.next_to(msg, DOWN, buff=0.5)
+        self.play(FadeIn(star), Write(msg))
+        self.play(FadeIn(sub))
+        self.wait(d[9] - 2.5)
+        self.play(FadeOut(star), FadeOut(msg), FadeOut(sub))

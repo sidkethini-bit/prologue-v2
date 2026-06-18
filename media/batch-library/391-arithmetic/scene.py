@@ -2,7 +2,7 @@ from manim import *
 
 
 class InterestCompareScene(Scene):
-    D = [5.74, 7.76, 7.3, 6.48, 7.12, 8.22, 5.1, 6.84, 6.57, 7.4]
+    D = [7.08, 9.02, 8.47, 6.84, 7.36, 8.56, 7.63, 8.04, 6.36, 9.52]
 
     def construct(self):
         d = self.D

@@ -31,10 +31,10 @@ class RatioProportionScene(Scene):
         self.play(GrowFromCenter(arr), FadeIn(sf), run_time=0.75)
         self.wait(d[4] - 1.25)
 
-        w1 = MathTex(r"2", font_size=36).next_to(r_small, DOWN)
-        h1 = MathTex(r"3", font_size=36).next_to(r_small, LEFT)
-        w2 = MathTex(r"4", font_size=36).next_to(r_big, DOWN)
-        h2 = MathTex(r"6", font_size=36).next_to(r_big, LEFT)
+        w1 = MathTex(r"2", font_size=36).next_to(r_small, DOWN, buff=0.2)
+        h1 = MathTex(r"3", font_size=36).next_to(r_small, LEFT, buff=0.2)
+        w2 = MathTex(r"4", font_size=36).next_to(r_big, DOWN, buff=0.2)
+        h2 = MathTex(r"6", font_size=36).next_to(r_big, RIGHT, buff=0.2)
         self.play(Write(w1), Write(h1), Write(w2), Write(h2), run_time=1.25)
         self.wait(d[5] - 1.75)
 
@@ -46,8 +46,7 @@ class RatioProportionScene(Scene):
         self.play(Write(ratio), run_time=1.25)
         self.wait(d[7] - 1.75)
 
-        note = Text("Equivalent ratios → predict missing sides", font_size=28, color=GRAY)
-        note.next_to(ratio, UP, buff=0.35)
+        note = Text("Equivalent ratios predict missing sides", font_size=28, color=GRAY).to_edge(DOWN, buff=0.15)
         self.play(FadeIn(note), run_time=0.75)
         self.wait(d[8] - 1.25)
 

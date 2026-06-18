@@ -2,7 +2,7 @@ from manim import *
 
 
 class LongDivisionScene(Scene):
-    D = [6.13, 6.43, 5.3, 5.08, 5.83, 4.55, 5.53, 5.53, 5.23, 5.53]
+    D = [10.58, 10.39, 12.33, 10.46, 10.58, 10.89, 8.11, 9.88, 9.12, 9.48]
 
     def construct(self):
         d = self.D

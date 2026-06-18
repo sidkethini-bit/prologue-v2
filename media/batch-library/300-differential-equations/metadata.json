@@ -55,9 +55,7 @@
     }
   ],
   "savedAt": "2026-04-13T06:00:48.541863+00:00",
-  "agentVisualScore": 88,
+  "agentVisualScore": 92,
   "agentVisualPass": true,
-  "agentVisualIssues": [
-    "Final frame text-only centered card"
-  ]
+  "agentVisualIssues": []
 }

@@ -1,77 +1,115 @@
 from manim import *
 
-
 class PermutationsCombinationsScene(Scene):
-    D = [4.88, 4.8, 4.42, 4.58, 4.72, 5.92, 5.25, 5.92, 5.62, 6.6]
+    D = [8.32, 8.83, 8.76, 6.69, 11.04, 8.66, 10.58, 8.32, 8.2, 10.27]
 
     def construct(self):
         d = self.D
-        t0 = Text("Permutations vs Combinations", font_size=38, color=BLUE)
-        self.play(Write(t0), run_time=1.6)
-        self.wait(d[0] - 1.6)
 
-        p_txt = Text("Permutation: order matters", font_size=30, color=YELLOW).shift(UP * 1.2)
-        c_txt = Text("Combination: order ignored", font_size=30, color=TEAL).shift(DOWN * 1.2)
-        self.play(ReplacementTransform(t0, p_txt), run_time=0.9)
-        self.play(FadeIn(c_txt, shift=RIGHT), run_time=0.9)
-        self.wait(d[1] - 0.9 - 0.9)
+        # --- Segment 0: Title ---
+        title = Text("Permutations & Combinations", font_size=42, color=BLUE)
+        subtitle = Text("Does Order Matter?", font_size=30, color=WHITE)
+        subtitle.next_to(title, DOWN, buff=0.5)
+        self.play(Write(title), FadeIn(subtitle))
+        self.wait(d[0] - 2)
+        self.play(FadeOut(title), FadeOut(subtitle))
 
-        self.play(FadeOut(p_txt), FadeOut(c_txt), run_time=0.4)
-        r = Dot(radius=0.22, color=RED).shift(LEFT * 1.6)
-        g = Dot(radius=0.22, color=GREEN).shift(ORIGIN)
-        b = Dot(radius=0.22, color=BLUE).shift(RIGHT * 1.6)
-        cap = Text("three distinct balls", font_size=28).to_edge(UP)
-        self.play(Write(cap), GrowFromCenter(r), GrowFromCenter(g), GrowFromCenter(b), run_time=1.5)
-        self.wait(d[2] - 1.5)
-
-        p0, p1, p2 = LEFT * 1.5 + DOWN * 0.2, DOWN * 0.2, RIGHT * 1.5 + DOWN * 0.2
-        self.play(
-            r.animate.move_to(p0),
-            g.animate.move_to(p1),
-            b.animate.move_to(p2),
-            run_time=1.2,
+        # --- Segment 1: Three colored balls ---
+        header = Text("Three Colored Balls", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        balls = VGroup(
+            Circle(radius=0.4, color=RED, fill_opacity=0.8, fill_color=RED).move_to(LEFT * 2),
+            Circle(radius=0.4, color=GREEN, fill_opacity=0.8, fill_color=GREEN),
+            Circle(radius=0.4, color=BLUE_D, fill_opacity=0.8, fill_color=BLUE_D).move_to(RIGHT * 2),
         )
-        perm_lbl = Text("one ordered lineup", font_size=26, color=YELLOW).next_to(g, DOWN, buff=0.55)
-        self.play(Write(perm_lbl), run_time=0.8)
-        self.wait(d[3] - 1.2 - 0.8)
-
-        self.play(
-            r.animate.move_to(p2),
-            b.animate.move_to(p0),
-            run_time=1.3,
+        labels = VGroup(
+            Text("R", font_size=28, color=WHITE).move_to(balls[0]),
+            Text("G", font_size=28, color=WHITE).move_to(balls[1]),
+            Text("B", font_size=28, color=WHITE).move_to(balls[2]),
         )
-        self.play(Indicate(perm_lbl, color=YELLOW), run_time=0.6)
-        self.wait(d[4] - 1.3 - 0.6)
+        self.play(Write(header))
+        self.play(LaggedStart(*[GrowFromCenter(b) for b in balls], lag_ratio=0.2))
+        self.play(FadeIn(labels))
+        self.wait(d[1] - 2.5)
+        self.play(FadeOut(header), FadeOut(balls), FadeOut(labels))
 
-        self.play(FadeOut(perm_lbl), FadeOut(cap), run_time=0.35)
-        pair1 = VGroup(Dot(radius=0.2, color=RED), Dot(radius=0.2, color=GREEN)).arrange(RIGHT, buff=0.4)
-        pair2 = VGroup(Dot(radius=0.2, color=GREEN), Dot(radius=0.2, color=RED)).arrange(RIGHT, buff=0.4)
-        pair2.next_to(pair1, DOWN, buff=0.45)
-        combo_note = Text("same pair of colors", font_size=26, color=TEAL).to_edge(UP)
-        self.play(FadeOut(r), FadeOut(g), FadeOut(b), run_time=0.35)
-        self.play(Write(combo_note), FadeIn(pair1, shift=UP), run_time=1.2)
-        self.play(FadeIn(pair2, shift=UP), run_time=1.0)
-        self.wait(d[5] - 0.35 - 0.35 - 1.2 - 1.0)
+        # --- Segment 2: Permutation: order matters ---
+        header = Text("Permutation: Order MATTERS", font_size=38, color=YELLOW).to_edge(UP, buff=0.5)
+        desc = Text("How many ways to arrange all 3?", font_size=30, color=WHITE)
+        desc.next_to(header, DOWN, buff=0.5)
+        self.play(Write(header), FadeIn(desc))
+        self.wait(d[2] - 2)
 
-        eq = Text("counts once as a combination", font_size=26).next_to(pair2, DOWN, buff=0.4)
-        self.play(Write(eq), run_time=1.2)
-        self.wait(d[6] - 1.2)
+        # --- Segment 3: Show arrangements ---
+        arrangements = VGroup(
+            Text("R G B", font_size=28, color=WHITE),
+            Text("R B G", font_size=28, color=WHITE),
+            Text("G R B", font_size=28, color=WHITE),
+            Text("G B R", font_size=28, color=WHITE),
+            Text("B R G", font_size=28, color=WHITE),
+            Text("B G R", font_size=28, color=WHITE),
+        ).arrange_in_grid(rows=3, cols=2, buff=0.4)
+        self.play(LaggedStart(*[FadeIn(a) for a in arrangements], lag_ratio=0.15))
+        self.wait(d[3] - 1.5)
 
-        self.play(FadeOut(eq), FadeOut(pair1), FadeOut(pair2), FadeOut(combo_note), run_time=0.45)
-        summary = VGroup(
-            Text("Permutations: factorial growth", font_size=26, color=YELLOW),
-            Text("Combinations: choose without order", font_size=26, color=TEAL),
-        ).arrange(DOWN, aligned_edge=LEFT, buff=0.35).move_to(ORIGIN)
-        self.play(Write(summary[0]), run_time=1.2)
-        self.play(Write(summary[1]), run_time=1.2)
-        self.wait(d[7] - 1.2 - 1.2)
+        # --- Segment 4: 3! = 6 ---
+        result = MathTex(r"3! = 3 \times 2 \times 1 = 6", font_size=40, color=YELLOW).to_edge(DOWN, buff=0.5)
+        self.play(Write(result))
+        self.wait(d[4] - 1.5)
+        self.play(FadeOut(header), FadeOut(desc), FadeOut(arrangements), FadeOut(result))
 
-        fac = Text("n!   vs   n choose k", font_size=36, color=WHITE)
-        self.play(ReplacementTransform(summary, fac), run_time=1.5)
-        self.wait(d[8] - 1.5)
+        # --- Segment 5: Combination: order doesn't matter ---
+        header = Text("Combination: Order Does NOT Matter", font_size=36, color=GREEN).to_edge(UP, buff=0.5)
+        desc = Text("How many ways to choose 2 from 3?", font_size=30, color=WHITE)
+        desc.next_to(header, DOWN, buff=0.5)
+        self.play(Write(header), FadeIn(desc))
+        self.wait(d[5] - 2)
 
-        end_txt = Text("Arrange all vs choose a subset", font_size=30, color=WHITE).to_edge(DOWN)
-        self.play(Write(end_txt), Indicate(fac, color=BLUE), run_time=1.5)
-        self.wait(max(0.1, d[9] - 1.5 - 0.5 - 0.5))
-        self.play(FadeOut(VGroup(fac, end_txt)), run_time=0.5)
-        self.wait(0.5)
+        # --- Segment 6: Choose 2 from 3 ---
+        choices = VGroup(
+            Text("{R, G}", font_size=32, color=WHITE),
+            Text("{R, B}", font_size=32, color=WHITE),
+            Text("{G, B}", font_size=32, color=WHITE),
+        ).arrange(DOWN, buff=0.4)
+        result = MathTex(r"\binom{3}{2} = 3", font_size=40, color=GREEN).next_to(choices, DOWN, buff=0.5)
+        self.play(LaggedStart(*[FadeIn(c) for c in choices], lag_ratio=0.3))
+        self.play(Write(result))
+        self.wait(d[6] - 2.5)
+        self.play(FadeOut(header), FadeOut(desc), FadeOut(choices), FadeOut(result))
+
+        # --- Segment 7: Formulas side by side ---
+        header = Text("The Formulas", font_size=40, color=BLUE).to_edge(UP, buff=0.5)
+        perm = VGroup(
+            Text("Permutation", font_size=30, color=YELLOW),
+            MathTex(r"P(n, r) = \frac{n!}{(n-r)!}", font_size=36, color=YELLOW),
+        ).arrange(DOWN, buff=0.3).move_to(LEFT * 3)
+        comb = VGroup(
+            Text("Combination", font_size=30, color=GREEN),
+            MathTex(r"C(n, r) = \frac{n!}{r!(n-r)!}", font_size=36, color=GREEN),
+        ).arrange(DOWN, buff=0.3).move_to(RIGHT * 3)
+        self.play(Write(header))
+        self.play(FadeIn(perm), FadeIn(comb))
+        self.wait(d[7] - 2.5)
+        self.play(FadeOut(header), FadeOut(perm), FadeOut(comb))
+
+        # --- Segment 8: Key difference ---
+        header = Text("The Key Difference", font_size=38, color=BLUE).to_edge(UP, buff=0.5)
+        line1 = Text("Permutation: arrangement matters", font_size=30, color=YELLOW)
+        ex1 = Text("AB is different from BA", font_size=26, color=GREY)
+        line2 = Text("Combination: only selection matters", font_size=30, color=GREEN)
+        ex2 = Text("{A,B} is the same as {B,A}", font_size=26, color=GREY)
+        VGroup(line1, ex1, line2, ex2).arrange(DOWN, buff=0.35)
+        self.play(Write(header))
+        self.play(FadeIn(line1), FadeIn(ex1))
+        self.play(FadeIn(line2), FadeIn(ex2))
+        self.wait(d[8] - 3)
+        self.play(FadeOut(header), FadeOut(line1), FadeOut(ex1), FadeOut(line2), FadeOut(ex2))
+
+        # --- Segment 9: Takeaway ---
+        star = Text("★", font_size=48, color=GOLD).to_edge(UP, buff=0.8)
+        msg = Text("Permutations count ordered arrangements\nCombinations count unordered selections", font_size=34, color=GOLD)
+        sub = Text("Ask: does order matter?", font_size=30, color=WHITE)
+        sub.next_to(msg, DOWN, buff=0.5)
+        self.play(FadeIn(star), Write(msg))
+        self.play(FadeIn(sub))
+        self.wait(d[9] - 2.5)
+        self.play(FadeOut(star), FadeOut(msg), FadeOut(sub))
