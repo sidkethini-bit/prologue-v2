@@ -1,0 +1,122 @@
+{
+  "promptId": 514,
+  "topic": "Calculus",
+  "prompt": "Approximate the area under a curve with Riemann rectangles approaching the integral.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Approximate the area under a curve with Riemann rectangles approaching the integral.",
+  "className": "RiemannScene",
+  "historyId": "authored_RiemannScene",
+  "score": 94,
+  "overall": "pass",
+  "durationSecs": 34,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Area Under a Curve and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.08,
+      "text": "Integration measures the area trapped under a curve."
+    },
+    {
+      "start": 3.08,
+      "end": 6.43,
+      "text": "Here is a smooth curve over an interval on the x-axis."
+    },
+    {
+      "start": 6.43,
+      "end": 8.52,
+      "text": "We want the shaded area beneath it."
+    },
+    {
+      "start": 8.52,
+      "end": 11.63,
+      "text": "Start by approximating with a few rectangles."
+    },
+    {
+      "start": 11.63,
+      "end": 14.95,
+      "text": "Coarse rectangles clearly miss slivers of the true area."
+    },
+    {
+      "start": 14.95,
+      "end": 18.51,
+      "text": "Use many thin rectangles and the fit gets dramatically better."
+    },
+    {
+      "start": 18.51,
+      "end": 22.36,
+      "text": "As the number grows without bound, they fill the region exactly."
+    },
+    {
+      "start": 22.36,
+      "end": 26.27,
+      "text": "So the integral is the exact area those rectangles approach."
+    },
+    {
+      "start": 26.27,
+      "end": 28.15,
+      "text": "Area \u2248 sum of rectangles."
+    },
+    {
+      "start": 28.15,
+      "end": 30.32,
+      "text": "More rectangles, less error."
+    },
+    {
+      "start": 30.32,
+      "end": 32.26,
+      "text": "The limit is the exact area."
+    },
+    {
+      "start": 32.26,
+      "end": 34.49,
+      "text": "That exact value is the integral."
+    }
+  ],
+  "savedAt": "2026-06-17T05:11:07.000Z"
+}

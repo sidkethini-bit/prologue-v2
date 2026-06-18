@@ -55,10 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T06:38:50.443709+00:00",
-  "agentVisualScore": 30,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Wrong lesson: asks Stokes'; shows triple integrals",
-    "Corrupted text"
-  ]
+  "agentVisualPass": false
 }

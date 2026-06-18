@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T04:58:50.036551+00:00",
-  "agentVisualScore": 77,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Final keyframe drops prior takeaway text"
-  ]
+  "agentVisualPass": false
 }

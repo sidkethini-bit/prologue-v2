@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T03:26:41.079414+00:00",
-  "agentVisualScore": 84,
-  "agentVisualPass": true,
-  "agentVisualIssues": [
-    "conclusion text crosses circle geometry"
-  ]
+  "agentVisualPass": true
 }

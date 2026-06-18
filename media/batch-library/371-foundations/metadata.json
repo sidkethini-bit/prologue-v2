@@ -55,10 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T03:30:26.091445+00:00",
-  "agentVisualScore": 52,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Corrupted/partial title",
-    "Overlapping labels"
-  ]
+  "agentVisualPass": false
 }

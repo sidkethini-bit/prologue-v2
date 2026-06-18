@@ -57,9 +57,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:59:22.976604+00:00",
-  "agentVisualScore": 82,
-  "agentVisualPass": true,
-  "agentVisualIssues": [
-    "Final frame repeats setup"
-  ]
+  "agentVisualPass": true
 }

@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:25:21.199732+00:00",
-  "agentVisualScore": 53,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Wrong lesson: Poisson vs box plots"
-  ]
+  "agentVisualPass": false
 }

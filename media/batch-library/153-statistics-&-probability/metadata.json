@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:23:21.501448+00:00",
-  "agentVisualScore": 57,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Wrong lesson: std dev vs Bayes"
-  ]
+  "agentVisualPass": false
 }

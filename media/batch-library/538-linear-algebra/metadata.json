@@ -1,0 +1,122 @@
+{
+  "promptId": 538,
+  "topic": "Linear Algebra",
+  "prompt": "Show a matrix transforming the unit square by mapping the basis vectors.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Show a matrix transforming the unit square by mapping the basis vectors.",
+  "className": "MatrixTransformScene",
+  "historyId": "authored_MatrixTransformScene",
+  "score": 94,
+  "overall": "pass",
+  "durationSecs": 37,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Matrices as Transformations and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.88,
+      "text": "A matrix is a recipe for transforming all of space at once."
+    },
+    {
+      "start": 3.88,
+      "end": 7.79,
+      "text": "Begin with the unit square and the basis vectors i-hat and j-hat."
+    },
+    {
+      "start": 7.79,
+      "end": 11.7,
+      "text": "The matrix's two columns say where i-hat and j-hat must land."
+    },
+    {
+      "start": 11.7,
+      "end": 15.08,
+      "text": "Apply it, and the square shears into a parallelogram."
+    },
+    {
+      "start": 15.08,
+      "end": 18.7,
+      "text": "Every grid line stays perfectly straight and evenly spaced."
+    },
+    {
+      "start": 18.7,
+      "end": 20.55,
+      "text": "And the origin never moves."
+    },
+    {
+      "start": 20.55,
+      "end": 24.51,
+      "text": "Those properties are exactly what makes it a linear transformation."
+    },
+    {
+      "start": 24.51,
+      "end": 27.5,
+      "text": "Matrices reshape space in a controlled way."
+    },
+    {
+      "start": 27.5,
+      "end": 29.66,
+      "text": "Matrix transforms space."
+    },
+    {
+      "start": 29.66,
+      "end": 34.18,
+      "text": "Columns = images of \u00ee, \u0135."
+    },
+    {
+      "start": 34.18,
+      "end": 35.67,
+      "text": "Lines stay straight."
+    },
+    {
+      "start": 35.67,
+      "end": 37.41,
+      "text": "Origin stays fixed."
+    }
+  ],
+  "savedAt": "2026-06-17T05:19:59.000Z"
+}

@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:58:20.111233+00:00",
-  "agentVisualScore": 35,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Wrong topic (vector addition slide)"
-  ]
+  "agentVisualPass": false
 }

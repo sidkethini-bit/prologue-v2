@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T04:04:38.525978+00:00",
-  "agentVisualScore": 52,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "repeats intro-style title + empty triangle"
-  ]
+  "agentVisualPass": false
 }

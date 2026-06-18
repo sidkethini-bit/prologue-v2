@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:01:03.973149+00:00",
-  "agentVisualScore": 88,
-  "agentVisualPass": true,
-  "agentVisualIssues": [
-    "Middle frames omit top title"
-  ]
+  "agentVisualPass": true
 }

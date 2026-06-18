@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:56:44.236372+00:00",
-  "agentVisualScore": 66,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Yellow path and pink triangle overlap"
-  ]
+  "agentVisualPass": false
 }

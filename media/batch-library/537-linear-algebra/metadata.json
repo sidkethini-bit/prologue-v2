@@ -1,0 +1,122 @@
+{
+  "promptId": 537,
+  "topic": "Linear Algebra",
+  "prompt": "Build new vectors as linear combinations and explain the span of two vectors.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Build new vectors as linear combinations and explain the span of two vectors.",
+  "className": "SpanScene",
+  "historyId": "authored_SpanScene",
+  "score": 93,
+  "overall": "pass",
+  "durationSecs": 34,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Linear Combinations & Span and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.01,
+      "text": "Two vectors can build a whole world of new vectors."
+    },
+    {
+      "start": 3.01,
+      "end": 5.86,
+      "text": "Here are two vectors, v-one and v-two."
+    },
+    {
+      "start": 5.86,
+      "end": 8.84,
+      "text": "Scale each by any amount, then add them together."
+    },
+    {
+      "start": 8.84,
+      "end": 12.71,
+      "text": "For example, two of v-one plus one of v-two lands here."
+    },
+    {
+      "start": 12.71,
+      "end": 15.65,
+      "text": "Different amounts reach completely different points."
+    },
+    {
+      "start": 15.65,
+      "end": 19.41,
+      "text": "In fact, every point in the plane is some such combination."
+    },
+    {
+      "start": 19.41,
+      "end": 21.71,
+      "text": "The set of all of them is called the span."
+    },
+    {
+      "start": 21.71,
+      "end": 24.7,
+      "text": "Two independent vectors span the entire plane."
+    },
+    {
+      "start": 24.7,
+      "end": 26.87,
+      "text": "Scale, then add the vectors."
+    },
+    {
+      "start": 26.87,
+      "end": 29.6,
+      "text": "a\u00b7v\u2081 + b\u00b7v\u2082."
+    },
+    {
+      "start": 29.6,
+      "end": 31.8,
+      "text": "Span = all you can reach."
+    },
+    {
+      "start": 31.8,
+      "end": 33.7,
+      "text": "Two independent \u2192 whole plane."
+    }
+  ],
+  "savedAt": "2026-06-17T05:19:37.000Z"
+}

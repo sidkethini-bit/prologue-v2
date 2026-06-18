@@ -1,0 +1,122 @@
+{
+  "promptId": 519,
+  "topic": "Trigonometry",
+  "prompt": "Use the unit circle to define sine and cosine as the coordinates of a point.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Use the unit circle to define sine and cosine as the coordinates of a point.",
+  "className": "UnitCircleScene",
+  "historyId": "authored_UnitCircleScene",
+  "score": 95,
+  "overall": "pass",
+  "durationSecs": 39,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 38,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents The Unit Circle and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 4.38,
+      "text": "The unit circle turns angles into coordinates using sine and cosine."
+    },
+    {
+      "start": 4.38,
+      "end": 7.97,
+      "text": "Draw a circle of radius one, centered at the origin."
+    },
+    {
+      "start": 7.97,
+      "end": 11.2,
+      "text": "Pick a point on it and draw the radius out to that point."
+    },
+    {
+      "start": 11.2,
+      "end": 14.57,
+      "text": "The angle that radius makes with the x-axis is theta."
+    },
+    {
+      "start": 14.57,
+      "end": 18.02,
+      "text": "The point's horizontal coordinate is the cosine of theta."
+    },
+    {
+      "start": 18.02,
+      "end": 20.75,
+      "text": "Its vertical coordinate is the sine of theta."
+    },
+    {
+      "start": 20.75,
+      "end": 24.66,
+      "text": "So every point on the circle is cosine theta, sine theta."
+    },
+    {
+      "start": 24.66,
+      "end": 27.49,
+      "text": "That is the bridge between angles and coordinates."
+    },
+    {
+      "start": 27.49,
+      "end": 31.6,
+      "text": "Point = (cos \u03b8, sin \u03b8)."
+    },
+    {
+      "start": 31.6,
+      "end": 34.23,
+      "text": "x-coordinate is cos \u03b8."
+    },
+    {
+      "start": 34.23,
+      "end": 36.68,
+      "text": "y-coordinate is sin \u03b8."
+    },
+    {
+      "start": 36.68,
+      "end": 38.53,
+      "text": "The radius is always 1."
+    }
+  ],
+  "savedAt": "2026-06-17T05:12:59.000Z"
+}

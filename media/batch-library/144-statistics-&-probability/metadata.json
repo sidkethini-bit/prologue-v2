@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:19:43.714368+00:00",
-  "agentVisualScore": 47,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Wrong lesson: z-scores vs standard deviation"
-  ]
+  "agentVisualPass": false
 }

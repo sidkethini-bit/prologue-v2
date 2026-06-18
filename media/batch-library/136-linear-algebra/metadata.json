@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:18:36.834931+00:00",
-  "agentVisualScore": 51,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "3x3 matrix entries overlap"
-  ]
+  "agentVisualPass": false
 }

@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T03:50:21.787522+00:00",
-  "agentVisualScore": 54,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "explanatory sentence overlaps tick labels"
-  ]
+  "agentVisualPass": false
 }

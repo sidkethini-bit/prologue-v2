@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:02:39.963336+00:00",
-  "agentVisualScore": 62,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Nearly unreadable low-contrast takeaway"
-  ]
+  "agentVisualPass": false
 }

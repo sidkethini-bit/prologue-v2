@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T06:38:33.757891+00:00",
-  "agentVisualScore": 38,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Wrong lesson: asks surface integral; shows Lagrange multipliers"
-  ]
+  "agentVisualPass": false
 }

@@ -1,0 +1,122 @@
+{
+  "promptId": 534,
+  "topic": "Linear Algebra",
+  "prompt": "Add two vectors with the tip-to-tail rule and by adding components.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Add two vectors with the tip-to-tail rule and by adding components.",
+  "className": "VectorAddScene",
+  "historyId": "authored_VectorAddScene",
+  "score": 94,
+  "overall": "pass",
+  "durationSecs": 33,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Vector Addition and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.17,
+      "text": "Adding two vectors has a beautiful geometric meaning."
+    },
+    {
+      "start": 3.17,
+      "end": 6.29,
+      "text": "Start with vector u pointing to three, one."
+    },
+    {
+      "start": 6.29,
+      "end": 8.92,
+      "text": "And vector v pointing to one, two."
+    },
+    {
+      "start": 8.92,
+      "end": 12.38,
+      "text": "To add them, slide v so its tail sits on u's tip."
+    },
+    {
+      "start": 12.38,
+      "end": 15.6,
+      "text": "The sum is the arrow from the origin to where v now ends."
+    },
+    {
+      "start": 15.6,
+      "end": 18.95,
+      "text": "Reading it off, the result points to four, three."
+    },
+    {
+      "start": 18.95,
+      "end": 21.33,
+      "text": "So the components simply add together."
+    },
+    {
+      "start": 21.33,
+      "end": 23.03,
+      "text": "It's the tip-to-tail rule."
+    },
+    {
+      "start": 23.03,
+      "end": 24.49,
+      "text": "Place tip to tail."
+    },
+    {
+      "start": 24.49,
+      "end": 26.9,
+      "text": "Sum = origin to final tip."
+    },
+    {
+      "start": 26.9,
+      "end": 28.19,
+      "text": "Components add."
+    },
+    {
+      "start": 28.19,
+      "end": 33.43,
+      "text": "(3,1)+(1,2) = (4,3)."
+    }
+  ],
+  "savedAt": "2026-06-17T05:18:36.000Z"
+}

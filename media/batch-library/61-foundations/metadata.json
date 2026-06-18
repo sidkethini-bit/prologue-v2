@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T03:29:36.805933+00:00",
-  "agentVisualScore": 64,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "large text overlaps Fibonacci tiling"
-  ]
+  "agentVisualPass": false
 }

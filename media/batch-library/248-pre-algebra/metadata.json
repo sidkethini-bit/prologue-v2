@@ -57,9 +57,5 @@
     }
   ],
   "savedAt": "2026-04-13T04:38:15.246789+00:00",
-  "agentVisualScore": 70,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Layout scattered; title as tiny corner label"
-  ]
+  "agentVisualPass": false
 }

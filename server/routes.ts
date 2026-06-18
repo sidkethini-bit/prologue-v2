@@ -1,12 +1,26 @@
 import type { Express } from "express";
 import { createServer, type Server } from "http";
-import { storage } from "./storage";
 import { exec, spawn } from "child_process";
 import { promisify } from "util";
 import path from "path";
 import fs from "fs";
 
 const execAsync = promisify(exec);
+
+/**
+ * Resolve the Python interpreter to use for Manim / TTS rendering.
+ * Prefers the project virtualenv (created with a Manim-capable Python),
+ * then an explicit override, then the system python3.
+ */
+function resolvePythonBin(): string {
+  const override = process.env.PROLOGUE_PYTHON?.trim();
+  if (override && fs.existsSync(override)) return override;
+  const venvPython = path.resolve(process.cwd(), ".venv/bin/python");
+  if (fs.existsSync(venvPython)) return venvPython;
+  return "python3";
+}
+
+const PYTHON_BIN = resolvePythonBin();
 
 /** Large stderr from ffmpeg can exceed Node's default exec maxBuffer (~1 MiB) and fail the mux. */
 const FFMPEG_EXEC_MAX_BUFFER = 50 * 1024 * 1024;
@@ -24,6 +38,45 @@ const MEDIA_DIR = path.resolve(process.cwd(), "media");
 
 // Ensure media dir exists
 if (!fs.existsSync(MEDIA_DIR)) fs.mkdirSync(MEDIA_DIR, { recursive: true });
+
+/**
+ * Make LaTeX rendering work for Manim's MathTex/Tex.
+ *
+ * On this machine `latex` comes from MacTeX/TeX Live but `dvisvgm` is the
+ * Homebrew build, which resolves TeX paths relative to its own Cellar dir and
+ * therefore can't find texmf.cnf or the dvips PostScript headers (tex.pro …).
+ * That surfaces as "Your installation does not support converting .dvi files
+ * to SVG". Pointing the kpathsea root env vars at the TeX Live tree fixes it.
+ * Set once at startup so every spawned Manim render inherits the vars.
+ */
+function configureTexEnv(): void {
+  if (process.env.TEXMFROOT && fs.existsSync(process.env.TEXMFROOT)) return;
+  const candidates: string[] = [];
+  const tlBase = "/usr/local/texlive";
+  try {
+    if (fs.existsSync(tlBase)) {
+      for (const d of fs.readdirSync(tlBase)) {
+        const root = path.join(tlBase, d);
+        if (fs.existsSync(path.join(root, "texmf-dist"))) candidates.push(root);
+      }
+    }
+  } catch { /* ignore */ }
+  // Prefer a year-named full/basic tree (e.g. 2025basic); fall back to any.
+  candidates.sort().reverse();
+  const root = candidates.find(c => fs.existsSync(path.join(c, "texmf-dist", "web2c")));
+  if (!root) {
+    console.warn("TeX: no TeX Live tree found under", tlBase, "— MathTex renders may fail");
+    return;
+  }
+  const dist = path.join(root, "texmf-dist");
+  process.env.TEXMFROOT = root;
+  process.env.TEXMFDIST = dist;
+  process.env.TEXMFMAIN = dist;
+  process.env.TEXMFCNF = path.join(dist, "web2c");
+  if (!process.env.TEXMFVAR) process.env.TEXMFVAR = path.join(root, "texmf-var");
+  console.log("TeX: configured kpathsea root ->", root);
+}
+configureTexEnv();
 
 // ─────────────────────────────────────────────────
 // Scene registry (mirrors Python registry)
@@ -51,7 +104,7 @@ function runPythonRender(
 ): Promise<{ path?: string; error?: string }> {
   return new Promise((resolve) => {
     let settled = false;
-    const proc = spawn("python3", [script, ...args], {
+    const proc = spawn(PYTHON_BIN, [script, ...args], {
       env: { ...process.env, DISPLAY: ":0", PYTHONUNBUFFERED: "1", ...extraEnv },
     });
     let stdout = "";
@@ -203,15 +256,15 @@ interface QualityReport {
 }
 
 /**
- * Extract evenly-spaced keyframes from a video as base64-encoded PNGs.
- * Returns up to `maxFrames` frames (first, last, and evenly spaced in between).
+ * Extract `maxFrames` keyframes from a video as base64-encoded PNGs, spread
+ * evenly across the whole clip (first, last, and equally spaced in between).
  */
-async function extractKeyframes(videoPath: string, maxFrames = 5): Promise<string[]> {
+async function extractKeyframes(videoPath: string, maxFrames = 16): Promise<string[]> {
   fs.mkdirSync(MEDIA_DIR, { recursive: true });
   const tmpDir = fs.mkdtempSync(path.join(MEDIA_DIR, "qc_frames_XXXXXX"));
   console.log("QC: extracting keyframes from", videoPath, "→", tmpDir);
   try {
-    const pattern = path.join(tmpDir, "frame_%02d.png");
+    const pattern = path.join(tmpDir, "frame_%04d.png");
     const { stdout: durOut } = await execAsync(
       `ffprobe -v error -show_entries format=duration -of csv=p=0 "${videoPath}"`,
       { maxBuffer: 2 * 1024 * 1024 },
@@ -220,10 +273,12 @@ async function extractKeyframes(videoPath: string, maxFrames = 5): Promise<strin
     console.log("QC: video duration =", duration);
     if (!Number.isFinite(duration) || duration <= 0) return [];
 
-    const interval = Math.max(1, Math.floor(duration / maxFrames));
+    // Spread maxFrames evenly across the whole clip.
+    const interval = Math.max(0.5, duration / maxFrames);
+    console.log(`QC: sampling ${maxFrames} frame(s), one every ${interval.toFixed(2)}s`);
     await execAsync(
       `ffmpeg -v error -i "${videoPath}" -vf "fps=1/${interval},scale=640:-2" -frames:v ${maxFrames} "${pattern}"`,
-      { maxBuffer: 5 * 1024 * 1024 },
+      { maxBuffer: 16 * 1024 * 1024 },
     );
 
     const frameFiles = fs.readdirSync(tmpDir).filter(f => f.endsWith(".png")).sort();
@@ -251,7 +306,8 @@ async function validateAnimation(
 ): Promise<QualityReport | null> {
   console.log("QC: starting quality validation for prompt:", prompt.slice(0, 80));
   try {
-    const frames = await extractKeyframes(videoPath, 8);
+    // Check 16 evenly-spaced frames across the clip (was 8).
+    const frames = await extractKeyframes(videoPath, 16);
     if (frames.length === 0) {
       console.warn("QC: no keyframes extracted, skipping validation");
       return null;
@@ -624,6 +680,40 @@ export async function registerRoutes(httpServer: Server, app: Express): Promise<
     fs.createReadStream(mp4Path).pipe(res);
   });
 
+  // ── POST /api/batch-library/:id/revalidate ── re-run the visual quality
+  // review (16 evenly-spaced keyframes) on an existing library video and
+  // persist a fresh agentVisualScore into its metadata.json.
+  app.post("/api/batch-library/:id/revalidate", async (req, res) => {
+    const { id } = req.params;
+    const dir = path.join(MEDIA_DIR, "batch-library", id);
+    const mp4Path = path.join(dir, "animation.mp4");
+    const metaPath = path.join(dir, "metadata.json");
+    if (!fs.existsSync(mp4Path) || !fs.existsSync(metaPath)) {
+      res.status(404).json({ error: "Library entry not found" });
+      return;
+    }
+    try {
+      const meta = JSON.parse(fs.readFileSync(metaPath, "utf-8"));
+      const prompt = (meta.prompt as string) || (meta.topic as string) || id;
+      const report = await validateAnimation(mp4Path, prompt, "");
+      if (!report) {
+        res.status(502).json({ error: "Visual review returned no result" });
+        return;
+      }
+      const issues = report.checks.flatMap(c => c.deductions ?? []);
+      meta.agentVisualScore = report.score;
+      meta.agentVisualOverall = report.overall;
+      meta.agentVisualChecks = report.checks;
+      meta.agentVisualIssues = issues;
+      meta.agentVisualReviewedAt = new Date().toISOString();
+      fs.writeFileSync(metaPath, JSON.stringify(meta, null, 2));
+      console.log(`Revalidate ${id}: agentVisualScore -> ${report.score} (${report.overall})`);
+      res.json({ id, agentVisualScore: report.score, overall: report.overall, issues });
+    } catch (e) {
+      res.status(500).json({ error: `Revalidation failed: ${String(e).slice(0, 300)}` });
+    }
+  });
+
   // ── GET /api/library/:id ── serve pre-generated AI library entry
   app.get("/api/library/:id", (req, res) => {
     const { id } = req.params;
@@ -769,7 +859,7 @@ ACT 3 — CORE ANIMATION (~35% of total)
   • For complex topics, use multiple sub-steps — this is where most of the teaching happens
 
 ACT 4 — FORMULA / SUMMARY (~15% of total)
-  • Show the general formula using MathTex
+  • Show the general formula using Text() with Unicode math (², √, π, ×, θ)
   • Connect it back to the concrete example
   • Highlight key parts of the formula in different colors
   • self.wait(3) so the viewer can study the formula
@@ -805,7 +895,7 @@ ACT 3 — CORE ANIMATION (~35% of total)
   • Show intermediate steps, not just final answer
 
 ACT 4 — FORMULA / SUMMARY (~15% of total)
-  • Show the general formula using MathTex
+  • Show the general formula using Text() with Unicode math (², √, π, ×, θ)
   • Connect it back to the concrete example
   • Highlight key parts of the formula in different colors
 
@@ -861,16 +951,16 @@ These rules ensure everything is clearly visible in the rendered video:
 FONT SIZES:
   • Title: font_size=44 (Zone A)
   • On-screen labels near shapes/graphs: font_size=28–32
-  • MathTex formulas: font_size=36–44
+  • Math labels / formulas (Text with Unicode): font_size=32–40
   • Labels on graph points or small elements: font_size=24 minimum
   • NEVER use font_size below 22 for anything
 
-MATHTEX RULES:
-  • Keep each MathTex expression SHORT — max 6 terms or ~30 characters of LaTeX
-  • For long equations, split into multiple MathTex objects arranged with .next_to()
-  • NEVER cram a full derivation into one MathTex — split into steps
-  • Fractions (\\frac), roots (\\sqrt), subscripts render LARGER than they appear in text — always use font_size=32 max for complex MathTex
-  • Test every MathTex string: count characters in the raw LaTeX. If > 30 chars, you MUST split it
+MATH LABEL RULES (NO LaTeX — renders reliably):
+  • NEVER use MathTex(), Tex(), or any LaTeX — it will fail at render time
+  • Use Text() with Unicode: x², √2, π, θ, ×, ÷, ≤, ≥, ±, ∞, ∑, ∫, ½, ¾
+  • Keep each formula label SHORT — max ~25 characters; split long steps into multiple Text() rows
+  • For fractions write "a/b" or "½" in Text; for powers use Unicode superscripts (x², n³)
+  • English words stay in separate Text() objects — never mix prose into formula labels
 
 TEXT WRAPPING RULES (applies to ALL Text() objects):
   • Before creating ANY Text(), count the characters. If > 40, you MUST insert \\n to wrap.
@@ -938,8 +1028,8 @@ MANIM v0.20 TECHNICAL RULES — required
 ═══════════════════════════════════════════
 1. "from manim import *" and "import numpy as np" are already prepended — do NOT include them
 2. class ClassName(Scene): and def construct(self): are required
-3. Text() for plain English. MathTex(r"...") for math ONLY — no \\text{} inside MathTex
-4. NEVER mix English words into MathTex — use separate Text() objects
+3. Text() for ALL on-screen text AND math labels (Unicode symbols). NEVER MathTex/Tex/LaTeX
+4. NEVER use LaTeX commands (\\frac, \\sqrt, \\text, etc.) anywhere in the code
 5. Colors: BLUE, RED, GREEN, GOLD, YELLOW, WHITE, ORANGE, PURPLE, TEAL
 6. Axes: axes = Axes(x_range=[-4,4,1], y_range=[-2,3,1], x_length=7, y_length=4) then axes.plot()
 7. DO NOT use: ThreeDScene, Surface, always_redraw, complex ValueTracker updaters

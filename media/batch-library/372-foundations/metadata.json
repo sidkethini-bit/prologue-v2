@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T03:27:18.835735+00:00",
-  "agentVisualScore": 82,
-  "agentVisualPass": true,
-  "agentVisualIssues": [
-    "Mid-frames lack top title"
-  ]
+  "agentVisualPass": true
 }

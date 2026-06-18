@@ -1,0 +1,122 @@
+{
+  "promptId": 502,
+  "topic": "Geometry",
+  "prompt": "Derive the (n-2) times 180 formula for the interior angles of a polygon.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Derive the (n-2) times 180 formula for the interior angles of a polygon.",
+  "className": "PolygonAnglesScene",
+  "historyId": "authored_PolygonAnglesScene",
+  "score": 93,
+  "overall": "pass",
+  "durationSecs": 44,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Polygon Interior Angles and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.74,
+      "text": "There's a simple formula for the angles inside any polygon."
+    },
+    {
+      "start": 3.74,
+      "end": 6.62,
+      "text": "Take a pentagon \u2014 a five-sided shape."
+    },
+    {
+      "start": 6.62,
+      "end": 10.92,
+      "text": "Pick one corner and draw diagonals, splitting it into triangles."
+    },
+    {
+      "start": 10.92,
+      "end": 14.97,
+      "text": "A shape with n sides always breaks into n minus two triangles."
+    },
+    {
+      "start": 14.97,
+      "end": 21.05,
+      "text": "Each triangle holds 180 degrees, so the total is n minus two times 180."
+    },
+    {
+      "start": 21.05,
+      "end": 23.98,
+      "text": "For the pentagon, that's three triangles."
+    },
+    {
+      "start": 23.98,
+      "end": 28.08,
+      "text": "Three times 180 gives 540 degrees in total."
+    },
+    {
+      "start": 28.08,
+      "end": 32.55,
+      "text": "So a pentagon's interior angles add up to 540 degrees."
+    },
+    {
+      "start": 32.55,
+      "end": 36.2,
+      "text": "Sum = (n \u2212 2) \u00b7 180\u00b0."
+    },
+    {
+      "start": 36.2,
+      "end": 38.4,
+      "text": "Split the shape into triangles."
+    },
+    {
+      "start": 38.4,
+      "end": 40.74,
+      "text": "You always get n \u2212 2 triangles."
+    },
+    {
+      "start": 40.74,
+      "end": 43.9,
+      "text": "A pentagon totals 540\u00b0."
+    }
+  ],
+  "savedAt": "2026-06-17T05:06:37.000Z"
+}

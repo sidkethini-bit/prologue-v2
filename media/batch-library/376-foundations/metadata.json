@@ -55,10 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T03:28:32.055429+00:00",
-  "agentVisualScore": 65,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Diagram tiny in corner",
-    "Corrupted bottom text"
-  ]
+  "agentVisualPass": false
 }

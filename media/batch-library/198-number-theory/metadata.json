@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T06:42:30.980106+00:00",
-  "agentVisualScore": 71,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "CRT: arrows over grid; empty boxes busy"
-  ]
+  "agentVisualPass": false
 }

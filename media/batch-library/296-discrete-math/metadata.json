@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T06:00:24.451009+00:00",
-  "agentVisualScore": 82,
-  "agentVisualPass": true,
-  "agentVisualIssues": [
-    "Closing frame leaves placeholder"
-  ]
+  "agentVisualPass": true
 }

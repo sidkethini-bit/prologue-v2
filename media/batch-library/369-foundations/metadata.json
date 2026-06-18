@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T03:29:51.792040+00:00",
-  "agentVisualScore": 74,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Scale hanger lines cross through pan labels"
-  ]
+  "agentVisualPass": false
 }

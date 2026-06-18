@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T06:44:37.059264+00:00",
-  "agentVisualScore": 42,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Wrong lesson: asks pi(x) vs x/log x; shows RSA"
-  ]
+  "agentVisualPass": false
 }

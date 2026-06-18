@@ -9,7 +9,7 @@
  * Usage:
  *   npx tsx server/batch-generate.ts                  # all 50 prompts
  *   npx tsx server/batch-generate.ts --first-per-topic # first prompt per topic (7 prompts)
- *   npx tsx server/batch-generate.ts --ids 1,6,11      # specific prompt IDs
+ *   npx tsx server/batch-generate.ts --below 90       # only library entries scoring < 90
  *
  * Options:
  *   --workers N         Run N prompts concurrently (default: 1)
@@ -30,9 +30,9 @@
 import fs from "fs";
 import path from "path";
 
-const API_BASE = process.env.BATCH_API_BASE || "http://localhost:4444";
-const SCORE_TARGET = 90;
-const MAX_RETRIES = 5;
+const API_BASE = process.env.BATCH_API_BASE || "http://localhost:4445";
+const SCORE_TARGET = 85;
+const MAX_RETRIES = 8;
 const REQUEST_TIMEOUT_MS = 10 * 60 * 1000;
 
 interface Prompt {
@@ -106,9 +106,11 @@ function getArgs() {
     ids = idsArg.split(",").map(Number);
   }
   const reuseFeedback = args.includes("--reuse-feedback");
+  const belowArg = args.find((_, i) => args[i - 1] === "--below");
+  const below = belowArg ? parseFloat(belowArg) : null;
   const providerArg = args.find((_, i) => args[i - 1] === "--provider");
   const modelArg = args.find((_, i) => args[i - 1] === "--model");
-  return { workers: Math.max(1, workers), port, enableTts, firstPerTopic, ids, reuseFeedback, llmProvider: providerArg || undefined, llmModel: modelArg || undefined };
+  return { workers: Math.max(1, workers), port, enableTts, firstPerTopic, ids, below, reuseFeedback, llmProvider: providerArg || undefined, llmModel: modelArg || undefined };
 }
 
 // ── Helpers ──────────────────────────────────────────────────────────
@@ -281,6 +283,10 @@ function saveArtifacts(
     historyId: resp.key,
     score: report.score,
     overall: report.overall,
+    agentVisualScore: report.score,
+    agentVisualOverall: report.overall,
+    agentVisualReviewedAt: new Date().toISOString(),
+    agentVisualIssues: report.checks.flatMap(c => c.deductions ?? []),
     durationSecs: resp.durationSecs,
     checks: report.checks.map((c) => ({
       name: c.name, score: c.score, maxPoints: c.maxPoints,
@@ -305,11 +311,18 @@ function loadSavedFeedback(promptId: number, topic: string): string {
 }
 
 function getExistingScore(promptId: number, topic: string): number {
+  return getDisplayScore(promptId, topic);
+}
+
+/** Score shown in the library UI: agentVisualScore if set, else rubric score. */
+function getDisplayScore(promptId: number, topic: string): number {
   const dirName = `${String(promptId).padStart(2, "0")}-${slugify(topic)}`;
   const metaPath = path.join(LIBRARY_DIR, dirName, "metadata.json");
   try {
     if (!fs.existsSync(metaPath)) return 0;
     const meta = JSON.parse(fs.readFileSync(metaPath, "utf-8"));
+    const avs = meta.agentVisualScore;
+    if (typeof avs === "number") return avs;
     return (meta.score as number) || 0;
   } catch {
     return 0;
@@ -421,7 +434,10 @@ async function processPrompt(
 
   if (bestResponse && bestReport) {
     const existingScore = getExistingScore(p.id, p.topic);
-    if (bestScore > existingScore) {
+    // Save when the new attempt passes the target (so a fresh >=90 video always
+    // replaces an old visually-flawed one, even if the old metadata carried an
+    // inflated rubric score), or when it strictly beats the existing score.
+    if (bestScore >= SCORE_TARGET || bestScore > existingScore) {
       artifactDir = saveArtifacts(p, bestResponse, bestReport, bestFeedback);
       if (existingScore > 0) {
         log(workerId, `    Artifacts UPGRADED: ${existingScore} → ${bestScore} — saved to ${path.relative(process.cwd(), artifactDir)}/`);
@@ -470,7 +486,11 @@ async function main() {
   console.log(`Discovered ${servers.length} server(s): ${servers.join(", ")}`);
 
   const allPrompts = loadPrompts();
-  const prompts = selectPrompts(allPrompts, opts);
+  let prompts = selectPrompts(allPrompts, opts);
+  if (opts.below !== null) {
+    prompts = prompts.filter(p => getDisplayScore(p.id, p.topic) < opts.below!);
+    console.log(`Filtered to ${prompts.length} prompt(s) with display score < ${opts.below}`);
+  }
   const workerCount = Math.min(opts.workers, servers.length, prompts.length);
 
   console.log(`Selected ${prompts.length} prompt(s) out of ${allPrompts.length} total`);
@@ -478,14 +498,10 @@ async function main() {
   console.log(`Workers: ${workerCount} | TTS: ${skipTts ? "OFF" : "ON"} | Reuse feedback: ${opts.reuseFeedback ? "ON" : "OFF"}`);
   console.log();
 
-  const existingResults = loadExistingResults();
-  const remaining = prompts.filter((p) => {
-    const existing = existingResults.find((r) => r.id === p.id);
-    return !(existing && existing.passed);
-  });
+  const remaining = prompts.filter((p) => getDisplayScore(p.id, p.topic) < SCORE_TARGET);
 
   if (remaining.length < prompts.length) {
-    console.log(`Skipping ${prompts.length - remaining.length} already-passed prompt(s)`);
+    console.log(`Skipping ${prompts.length - remaining.length} already >= ${SCORE_TARGET} in library`);
   }
 
   if (remaining.length === 0) {

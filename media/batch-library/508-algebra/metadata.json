@@ -1,0 +1,117 @@
+{
+  "promptId": 508,
+  "topic": "Algebra",
+  "prompt": "Explain y = mx + b, the slope as rise over run, and the y-intercept.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Explain y = mx + b, the slope as rise over run, and the y-intercept.",
+  "className": "SlopeInterceptScene",
+  "historyId": "authored_SlopeInterceptScene",
+  "score": 94,
+  "overall": "pass",
+  "durationSecs": 35,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 11,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Slope-Intercept Form and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.66,
+      "text": "Every straight line can be written as y equals m x plus b."
+    },
+    {
+      "start": 3.66,
+      "end": 6.88,
+      "text": "Here is the line y equals one half x plus one."
+    },
+    {
+      "start": 6.88,
+      "end": 10.21,
+      "text": "The constant b is where the line crosses the y-axis."
+    },
+    {
+      "start": 10.21,
+      "end": 14.07,
+      "text": "Here b is one, so the line passes through zero, one."
+    },
+    {
+      "start": 14.07,
+      "end": 17.86,
+      "text": "The slope m tells you how steep the line is: rise over run."
+    },
+    {
+      "start": 17.86,
+      "end": 22.56,
+      "text": "Moving two to the right, the line rises one, so the slope is one half."
+    },
+    {
+      "start": 22.56,
+      "end": 26.38,
+      "text": "Put together, that gives y equals one half x plus one."
+    },
+    {
+      "start": 26.38,
+      "end": 28.43,
+      "text": "y = m x + b."
+    },
+    {
+      "start": 28.43,
+      "end": 30.82,
+      "text": "m is the slope, rise over run."
+    },
+    {
+      "start": 30.82,
+      "end": 32.5,
+      "text": "b is the y-intercept."
+    },
+    {
+      "start": 32.5,
+      "end": 34.64,
+      "text": "A steeper line means a bigger m."
+    }
+  ],
+  "savedAt": "2026-06-17T05:08:50.000Z"
+}

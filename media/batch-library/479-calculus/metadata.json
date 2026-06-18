@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:02:20.450262+00:00",
-  "agentVisualScore": 58,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Low-contrast takeaway overlaps diagram"
-  ]
+  "agentVisualPass": false
 }

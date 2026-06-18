@@ -1,0 +1,122 @@
+{
+  "promptId": 536,
+  "topic": "Linear Algebra",
+  "prompt": "Show how multiplying a vector by a scalar stretches, shrinks, or flips it.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Show how multiplying a vector by a scalar stretches, shrinks, or flips it.",
+  "className": "ScalarMultScene",
+  "historyId": "authored_ScalarMultScene",
+  "score": 93,
+  "overall": "pass",
+  "durationSecs": 33,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Scalar Multiplication and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 4.14,
+      "text": "Multiplying a vector by a number is called scalar multiplication."
+    },
+    {
+      "start": 4.14,
+      "end": 5.82,
+      "text": "Start with a vector v."
+    },
+    {
+      "start": 5.82,
+      "end": 9.07,
+      "text": "Multiplying by two stretches it to twice the length."
+    },
+    {
+      "start": 9.07,
+      "end": 12.33,
+      "text": "Multiplying by one half shrinks it to half the length."
+    },
+    {
+      "start": 12.33,
+      "end": 16.14,
+      "text": "Multiplying by negative one flips it to point the opposite way."
+    },
+    {
+      "start": 16.14,
+      "end": 19.29,
+      "text": "Through it all, the vector stays on the same line."
+    },
+    {
+      "start": 19.29,
+      "end": 23.71,
+      "text": "Only its length and sign change, never its underlying direction line."
+    },
+    {
+      "start": 23.71,
+      "end": 25.86,
+      "text": "That is scalar multiplication."
+    },
+    {
+      "start": 25.86,
+      "end": 27.49,
+      "text": "Scalars scale length."
+    },
+    {
+      "start": 27.49,
+      "end": 29.63,
+      "text": "2v: twice as long."
+    },
+    {
+      "start": 29.63,
+      "end": 31.07,
+      "text": "\u00bdv: half as long."
+    },
+    {
+      "start": 31.07,
+      "end": 32.81,
+      "text": "\u2212v: flipped around."
+    }
+  ],
+  "savedAt": "2026-06-17T05:19:16.000Z"
+}

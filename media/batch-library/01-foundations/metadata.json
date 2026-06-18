@@ -64,10 +64,5 @@
     }
   ],
   "savedAt": "2026-04-12T00:00:00.000Z",
-  "agentVisualScore": 78,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Union header very low contrast",
-    "Subtitle typo"
-  ]
+  "agentVisualPass": false
 }

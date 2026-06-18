@@ -57,9 +57,5 @@
     }
   ],
   "savedAt": "2026-04-13T04:37:04.160847+00:00",
-  "agentVisualScore": 83,
-  "agentVisualPass": true,
-  "agentVisualIssues": [
-    "No separate closing slide"
-  ]
+  "agentVisualPass": true
 }

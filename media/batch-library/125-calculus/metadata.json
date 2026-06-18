@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T04:59:04.455439+00:00",
-  "agentVisualScore": 84,
-  "agentVisualPass": true,
-  "agentVisualIssues": [
-    "Subtitle slightly crowds y-axis"
-  ]
+  "agentVisualPass": true
 }

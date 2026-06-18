@@ -1,0 +1,122 @@
+{
+  "promptId": 528,
+  "topic": "Statistics",
+  "prompt": "Explain the bell curve and the 68-95-99.7 rule for the normal distribution.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Explain the bell curve and the 68-95-99.7 rule for the normal distribution.",
+  "className": "NormalScene",
+  "historyId": "authored_NormalScene",
+  "score": 95,
+  "overall": "pass",
+  "durationSecs": 38,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 38,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents The Normal Distribution and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 2.87,
+      "text": "The normal distribution is the famous bell curve."
+    },
+    {
+      "start": 2.87,
+      "end": 6.28,
+      "text": "Here is its smooth, symmetric, bell-shaped graph."
+    },
+    {
+      "start": 6.28,
+      "end": 9.54,
+      "text": "It peaks right at the mean and tapers off on both sides."
+    },
+    {
+      "start": 9.54,
+      "end": 13.92,
+      "text": "About sixty-eight percent of all data lies within one standard deviation."
+    },
+    {
+      "start": 13.92,
+      "end": 17.89,
+      "text": "About ninety-five percent lies within two standard deviations."
+    },
+    {
+      "start": 17.89,
+      "end": 22.57,
+      "text": "This is called the sixty-eight, ninety-five, ninety-nine-point-seven rule."
+    },
+    {
+      "start": 22.57,
+      "end": 26.49,
+      "text": "Heights, test scores, and errors all follow this shape."
+    },
+    {
+      "start": 26.49,
+      "end": 28.7,
+      "text": "It is the backbone of statistics."
+    },
+    {
+      "start": 28.7,
+      "end": 30.37,
+      "text": "Bell-shaped and symmetric."
+    },
+    {
+      "start": 30.37,
+      "end": 31.84,
+      "text": "Peak sits at the mean."
+    },
+    {
+      "start": 31.84,
+      "end": 34.78,
+      "text": "68% within one \u03c3."
+    },
+    {
+      "start": 34.78,
+      "end": 37.81,
+      "text": "95% within two \u03c3."
+    }
+  ],
+  "savedAt": "2026-06-17T05:16:33.000Z"
+}

@@ -1,0 +1,122 @@
+{
+  "promptId": 542,
+  "topic": "Number Theory",
+  "prompt": "Explain modular arithmetic as clock arithmetic that wraps around.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Explain modular arithmetic as clock arithmetic that wraps around.",
+  "className": "ModularScene",
+  "historyId": "authored_ModularScene",
+  "score": 94,
+  "overall": "pass",
+  "durationSecs": 31,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Modular Arithmetic and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.02,
+      "text": "Modular arithmetic is the math of wrapping around."
+    },
+    {
+      "start": 3.02,
+      "end": 5.97,
+      "text": "Picture a clock face numbered zero through eleven."
+    },
+    {
+      "start": 5.97,
+      "end": 8.33,
+      "text": "Adding hours moves you around the circle."
+    },
+    {
+      "start": 8.33,
+      "end": 11.52,
+      "text": "Suppose we count fifteen hours forward from zero."
+    },
+    {
+      "start": 11.52,
+      "end": 14.65,
+      "text": "We pass twelve and keep going, landing on three."
+    },
+    {
+      "start": 14.65,
+      "end": 17.09,
+      "text": "So fifteen mod twelve equals three."
+    },
+    {
+      "start": 17.09,
+      "end": 20.45,
+      "text": "We simply keep the remainder after dividing by twelve."
+    },
+    {
+      "start": 20.45,
+      "end": 23.54,
+      "text": "This wraparound powers cryptography and computing."
+    },
+    {
+      "start": 23.54,
+      "end": 25.5,
+      "text": "Arithmetic that wraps around."
+    },
+    {
+      "start": 25.5,
+      "end": 27.54,
+      "text": "Just like a 12-hour clock."
+    },
+    {
+      "start": 27.54,
+      "end": 28.87,
+      "text": "Keep the remainder."
+    },
+    {
+      "start": 28.87,
+      "end": 31.06,
+      "text": "15 mod 12 = 3."
+    }
+  ],
+  "savedAt": "2026-06-17T05:21:26.000Z"
+}

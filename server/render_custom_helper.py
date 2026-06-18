@@ -162,6 +162,10 @@ def sanitize_manim_code(code: str) -> str:
         code
     )
 
+    # 17. LaTeX is unavailable — rewrite MathTex/Tex calls to Text so renders succeed.
+    code = re.sub(r'\bMathTex\b', 'Text', code)
+    code = re.sub(r'(?<![a-zA-Z])Tex\(', 'Text(', code)
+
     return code
 
 

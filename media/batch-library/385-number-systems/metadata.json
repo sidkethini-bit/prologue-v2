@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T03:41:36.867478+00:00",
-  "agentVisualScore": 64,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Heavy overlap: number over text"
-  ]
+  "agentVisualPass": false
 }

@@ -55,10 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:22:16.391937+00:00",
-  "agentVisualScore": 37,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Wrong lesson: box plot vs p-value",
-    "Misplaced Q3 label"
-  ]
+  "agentVisualPass": false
 }

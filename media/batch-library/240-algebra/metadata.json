@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T04:26:34.736879+00:00",
-  "agentVisualScore": 46,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "dual plots with severe axis/graph/text overlap"
-  ]
+  "agentVisualPass": false
 }

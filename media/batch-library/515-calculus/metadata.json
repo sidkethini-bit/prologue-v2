@@ -1,0 +1,122 @@
+{
+  "promptId": 515,
+  "topic": "Calculus",
+  "prompt": "Give the intuition that A'(x)=f(x), linking derivatives and integrals.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Give the intuition that A'(x)=f(x), linking derivatives and integrals.",
+  "className": "FTCScene",
+  "historyId": "authored_FTCScene",
+  "score": 94,
+  "overall": "pass",
+  "durationSecs": 40,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Fundamental Theorem and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.97,
+      "text": "The Fundamental Theorem of Calculus ties together its two halves."
+    },
+    {
+      "start": 3.97,
+      "end": 6.53,
+      "text": "Take a function f and the area underneath it."
+    },
+    {
+      "start": 6.53,
+      "end": 10.61,
+      "text": "Define A of x as the area accumulated from the start up to x."
+    },
+    {
+      "start": 10.61,
+      "end": 14.06,
+      "text": "Now nudge x forward by a tiny step, d x."
+    },
+    {
+      "start": 14.06,
+      "end": 17.81,
+      "text": "The thin new sliver of area is about f of x times d x."
+    },
+    {
+      "start": 17.81,
+      "end": 21.21,
+      "text": "So the rate at which area grows is exactly f of x."
+    },
+    {
+      "start": 21.21,
+      "end": 26.04,
+      "text": "That means the derivative of the area function equals f: A prime equals f."
+    },
+    {
+      "start": 26.04,
+      "end": 30.22,
+      "text": "So accumulating area and taking slopes are opposite operations."
+    },
+    {
+      "start": 30.22,
+      "end": 33.13,
+      "text": "Differentiation and integration are inverses."
+    },
+    {
+      "start": 33.13,
+      "end": 35.63,
+      "text": "A(x) is the running area."
+    },
+    {
+      "start": 35.63,
+      "end": 38.49,
+      "text": "A'(x) = f(x)."
+    },
+    {
+      "start": 38.49,
+      "end": 40.31,
+      "text": "It links slopes and areas."
+    }
+  ],
+  "savedAt": "2026-06-17T05:11:31.000Z"
+}

@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T03:52:44.453834+00:00",
-  "agentVisualScore": 38,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "compound curve plotted below simple line while text claims opposite"
-  ]
+  "agentVisualPass": false
 }

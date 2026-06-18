@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:57:18.128148+00:00",
-  "agentVisualScore": 54,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Frame claims box holds >=2 while only one dot per box"
-  ]
+  "agentVisualPass": false
 }

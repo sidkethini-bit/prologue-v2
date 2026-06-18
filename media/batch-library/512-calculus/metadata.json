@@ -1,0 +1,122 @@
+{
+  "promptId": 512,
+  "topic": "Calculus",
+  "prompt": "Show the derivative as the limit of secant slopes becoming a tangent line.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Show the derivative as the limit of secant slopes becoming a tangent line.",
+  "className": "DerivativeScene",
+  "historyId": "authored_DerivativeScene",
+  "score": 95,
+  "overall": "pass",
+  "durationSecs": 38,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 38,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Derivative as a Slope and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.47,
+      "text": "The derivative measures how steep a curve is at a single point."
+    },
+    {
+      "start": 3.47,
+      "end": 6.24,
+      "text": "Here is the parabola y equals x squared."
+    },
+    {
+      "start": 6.24,
+      "end": 9.75,
+      "text": "Pick the point P where x equals one, at height one."
+    },
+    {
+      "start": 9.75,
+      "end": 13.36,
+      "text": "Draw a secant line through P and a second point further along."
+    },
+    {
+      "start": 13.36,
+      "end": 17.05,
+      "text": "Now slide that second point toward P, shrinking the gap."
+    },
+    {
+      "start": 17.05,
+      "end": 20.59,
+      "text": "In the limit, the secant becomes the tangent line at P."
+    },
+    {
+      "start": 20.59,
+      "end": 24.73,
+      "text": "Its slope here is two, so the derivative at x equals one is two."
+    },
+    {
+      "start": 24.73,
+      "end": 28.32,
+      "text": "In short, the derivative is the slope of the tangent line."
+    },
+    {
+      "start": 28.32,
+      "end": 30.59,
+      "text": "Derivative = slope at a point."
+    },
+    {
+      "start": 30.59,
+      "end": 33.23,
+      "text": "Tangent = limit of secant lines."
+    },
+    {
+      "start": 33.23,
+      "end": 36.59,
+      "text": "For x\u00b2, the slope at 1 is 2."
+    },
+    {
+      "start": 36.59,
+      "end": 38.41,
+      "text": "It's the steepness of the curve."
+    }
+  ],
+  "savedAt": "2026-06-17T05:10:22.000Z"
+}

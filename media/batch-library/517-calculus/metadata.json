@@ -1,0 +1,122 @@
+{
+  "promptId": 517,
+  "topic": "Calculus",
+  "prompt": "Explain the chain rule as multiplying rates of change along a chain.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Explain the chain rule as multiplying rates of change along a chain.",
+  "className": "ChainRuleScene",
+  "historyId": "authored_ChainRuleScene",
+  "score": 93,
+  "overall": "pass",
+  "durationSecs": 37,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents The Chain Rule and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.68,
+      "text": "The chain rule handles a function nested inside another function."
+    },
+    {
+      "start": 3.68,
+      "end": 6.82,
+      "text": "Think of rates of change multiplying along a chain."
+    },
+    {
+      "start": 6.82,
+      "end": 10.09,
+      "text": "Suppose g changes three times as fast as x."
+    },
+    {
+      "start": 10.09,
+      "end": 12.88,
+      "text": "And f changes two times as fast as g."
+    },
+    {
+      "start": 12.88,
+      "end": 17.17,
+      "text": "Then f changes two times three, or six times as fast as x."
+    },
+    {
+      "start": 17.17,
+      "end": 19.4,
+      "text": "The rates simply multiply together."
+    },
+    {
+      "start": 19.4,
+      "end": 24.41,
+      "text": "So the derivative of f of g of x is f prime of g, times g prime of x."
+    },
+    {
+      "start": 24.41,
+      "end": 28.06,
+      "text": "So you work outside-in, multiplying the rates together."
+    },
+    {
+      "start": 28.06,
+      "end": 30.13,
+      "text": "Differentiate the outer function."
+    },
+    {
+      "start": 30.13,
+      "end": 32.28,
+      "text": "Multiply by the inner derivative."
+    },
+    {
+      "start": 32.28,
+      "end": 34.4,
+      "text": "Rates multiply along the chain."
+    },
+    {
+      "start": 34.4,
+      "end": 37.41,
+      "text": "f'(g(x)) \u00b7 g'(x)."
+    }
+  ],
+  "savedAt": "2026-06-17T05:12:14.000Z"
+}

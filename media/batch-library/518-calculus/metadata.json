@@ -1,0 +1,122 @@
+{
+  "promptId": 518,
+  "topic": "Calculus",
+  "prompt": "Show that e^x is its own derivative because slope equals height.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Show that e^x is its own derivative because slope equals height.",
+  "className": "ExpGrowthScene",
+  "historyId": "authored_ExpGrowthScene",
+  "score": 94,
+  "overall": "pass",
+  "durationSecs": 36,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents The Derivative of e\u02e3 and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.84,
+      "text": "The exponential function e to the x has a magical property."
+    },
+    {
+      "start": 3.84,
+      "end": 7.18,
+      "text": "Here is its graph, curving upward ever more steeply."
+    },
+    {
+      "start": 7.18,
+      "end": 10.79,
+      "text": "At every point, the height of the curve is some positive value."
+    },
+    {
+      "start": 10.79,
+      "end": 14.39,
+      "text": "Remarkably, the slope of the curve equals that very height."
+    },
+    {
+      "start": 14.39,
+      "end": 17.93,
+      "text": "Where the curve is at height one, its slope is also one."
+    },
+    {
+      "start": 17.93,
+      "end": 21.09,
+      "text": "Where it is taller, it is correspondingly steeper."
+    },
+    {
+      "start": 21.09,
+      "end": 24.82,
+      "text": "That is why the derivative of e to the x is e to the x itself."
+    },
+    {
+      "start": 24.82,
+      "end": 28.53,
+      "text": "So e to the x is the rare function that equals its own slope."
+    },
+    {
+      "start": 28.53,
+      "end": 30.35,
+      "text": "d/dx e\u02e3 = e\u02e3."
+    },
+    {
+      "start": 30.35,
+      "end": 32.24,
+      "text": "Slope always equals height."
+    },
+    {
+      "start": 32.24,
+      "end": 34.2,
+      "text": "e \u2248 2.718."
+    },
+    {
+      "start": 34.2,
+      "end": 36.13,
+      "text": "It models natural growth."
+    }
+  ],
+  "savedAt": "2026-06-17T05:12:35.000Z"
+}

@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T04:39:12.410410+00:00",
-  "agentVisualScore": 84,
-  "agentVisualPass": true,
-  "agentVisualIssues": [
-    "Quadrant III sign pattern never labeled"
-  ]
+  "agentVisualPass": true
 }

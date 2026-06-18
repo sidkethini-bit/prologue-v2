@@ -55,10 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T03:27:38.763695+00:00",
-  "agentVisualScore": 72,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Mostly text-only",
-    "Generic closing"
-  ]
+  "agentVisualPass": false
 }

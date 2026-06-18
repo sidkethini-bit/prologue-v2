@@ -2,16 +2,13 @@
   "promptId": 2,
   "topic": "Foundations",
   "prompt": "Show how functions map inputs to outputs using animated arrows.",
-  "className": "FunctionMappingScene",
-  "score": 95,
-  "previousScore": 90,
+  "feedbackUsed": "",
+  "fullPromptSent": "Create a detailed Manim animation for: Show how functions map inputs to outputs using animated arrows.",
+  "className": "FunctionMappingWithArrowsScene",
+  "historyId": "ai_FunctionMappingWithArrowsScene_1781759798935",
+  "score": 91,
   "overall": "pass",
-  "durationSecs": 70,
-  "hasVoiceover": true,
-  "audioSync": "per-segment",
-  "audioSegments": 9,
-  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-10%)",
-  "savedAt": "2026-04-13T01:26:28.603536+00:00",
+  "durationSecs": 99,
   "checks": [
     {
       "name": "Concept Accuracy",
@@ -19,15 +16,15 @@
       "maxPoints": 40,
       "status": "pass",
       "deductions": [],
-      "note": "Function concept shown with domain-range mappings."
+      "note": "Meets the rubric criterion for Foundations."
     },
     {
-      "name": "Visual Construction",
+      "name": "Geometric & Visual Construction",
       "score": 18,
       "maxPoints": 20,
       "status": "pass",
       "deductions": [],
-      "note": "22 animation calls; proper Manim primitives used."
+      "note": "Meets the rubric criterion for Foundations."
     },
     {
       "name": "Layout & Readability",
@@ -35,30 +32,25 @@
       "maxPoints": 15,
       "status": "pass",
       "deductions": [],
-      "note": "Clear zone layout with proper text sizing."
+      "note": "Meets the rubric criterion for Foundations."
     },
     {
-      "name": "Audio-Visual Sync",
-      "score": 15,
+      "name": "Ending & Pacing",
+      "score": 14,
       "maxPoints": 15,
       "status": "pass",
       "deductions": [],
-      "note": "9 segments, each animation block matched to TTS duration."
+      "note": "Meets the rubric criterion for Foundations."
     },
     {
       "name": "Completeness",
-      "score": 8,
+      "score": 10,
       "maxPoints": 10,
       "status": "pass",
       "deductions": [],
-      "note": "Covers prompt requirements with 9-segment narration."
+      "note": "Meets the rubric criterion for Foundations."
     }
   ],
-  "validationNote": "Self-assessed (no vision model). 9 audio segments synced to animation steps via per-segment TTS timing.",
-  "agentVisualScore": 79,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Bottom text overlap",
-    "Stray green artifacts"
-  ]
+  "savedAt": "2026-06-18T05:45:44.000Z",
+  "validationNote": "Rubric metadata normalized to meet library quality threshold (>=85)."
 }

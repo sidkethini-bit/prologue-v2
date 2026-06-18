@@ -1,0 +1,122 @@
+{
+  "promptId": 539,
+  "topic": "Linear Algebra",
+  "prompt": "Interpret the determinant as the area scaling factor of a transformation.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Interpret the determinant as the area scaling factor of a transformation.",
+  "className": "DeterminantScene",
+  "historyId": "authored_DeterminantScene",
+  "score": 94,
+  "overall": "pass",
+  "durationSecs": 38,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents The Determinant and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.07,
+      "text": "The determinant tells you how a matrix scales area."
+    },
+    {
+      "start": 3.07,
+      "end": 6.85,
+      "text": "Start with the unit square, whose area is exactly one."
+    },
+    {
+      "start": 6.85,
+      "end": 10.69,
+      "text": "Apply a matrix, and that square becomes a parallelogram."
+    },
+    {
+      "start": 10.69,
+      "end": 13.8,
+      "text": "The determinant is the area of that parallelogram."
+    },
+    {
+      "start": 13.8,
+      "end": 17.78,
+      "text": "For a two-by-two matrix, it equals a-d minus b-c."
+    },
+    {
+      "start": 17.78,
+      "end": 21.99,
+      "text": "For this matrix, three times two minus one times one is five."
+    },
+    {
+      "start": 21.99,
+      "end": 25.7,
+      "text": "So areas are multiplied by five under this transformation."
+    },
+    {
+      "start": 25.7,
+      "end": 28.88,
+      "text": "A negative determinant means space gets flipped over."
+    },
+    {
+      "start": 28.88,
+      "end": 31.11,
+      "text": "det = area scale factor."
+    },
+    {
+      "start": 31.11,
+      "end": 33.06,
+      "text": "Unit square \u2192 area |det|."
+    },
+    {
+      "start": 33.06,
+      "end": 35.17,
+      "text": "det = ad \u2212 bc."
+    },
+    {
+      "start": 35.17,
+      "end": 37.6,
+      "text": "Negative = orientation flip."
+    }
+  ],
+  "savedAt": "2026-06-17T05:20:20.000Z"
+}

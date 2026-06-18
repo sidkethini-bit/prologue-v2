@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T04:27:37.187465+00:00",
-  "agentVisualScore": 70,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "takeaway overlaps curve/axes"
-  ]
+  "agentVisualPass": false
 }

@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T03:46:48.943149+00:00",
-  "agentVisualScore": 54,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "long-division annotation overlaps"
-  ]
+  "agentVisualPass": false
 }

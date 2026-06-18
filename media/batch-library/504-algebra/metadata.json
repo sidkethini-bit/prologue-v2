@@ -1,0 +1,122 @@
+{
+  "promptId": 504,
+  "topic": "Algebra",
+  "prompt": "Use the quadratic formula to find the roots of a parabola and match them to the graph.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Use the quadratic formula to find the roots of a parabola and match them to the graph.",
+  "className": "QuadraticFormulaScene",
+  "historyId": "authored_QuadraticFormulaScene",
+  "score": 95,
+  "overall": "pass",
+  "durationSecs": 50,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 38,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents The Quadratic Formula and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.86,
+      "text": "The quadratic formula finds the roots of any quadratic equation."
+    },
+    {
+      "start": 3.86,
+      "end": 8.08,
+      "text": "Here is the parabola y equals x squared minus two x minus three."
+    },
+    {
+      "start": 8.08,
+      "end": 11.17,
+      "text": "Its roots are where the curve crosses the x-axis."
+    },
+    {
+      "start": 11.17,
+      "end": 17.62,
+      "text": "The formula gives x equals minus b plus or minus the root of b squared minus four a c, over two a."
+    },
+    {
+      "start": 17.62,
+      "end": 22.26,
+      "text": "For this curve, a is one, b is minus two, and c is minus three."
+    },
+    {
+      "start": 22.26,
+      "end": 27.38,
+      "text": "The part under the root, the discriminant, is four plus twelve, which is sixteen."
+    },
+    {
+      "start": 27.38,
+      "end": 32.57,
+      "text": "So x equals two plus or minus four, over two \u2014 giving three or minus one."
+    },
+    {
+      "start": 32.57,
+      "end": 35.99,
+      "text": "Those match exactly where the parabola meets the axis."
+    },
+    {
+      "start": 35.99,
+      "end": 41.85,
+      "text": "x = (\u2212b \u00b1 \u221a(b\u00b2\u22124ac)) / 2a."
+    },
+    {
+      "start": 41.85,
+      "end": 43.81,
+      "text": "Roots are the x-intercepts."
+    },
+    {
+      "start": 43.81,
+      "end": 47.34,
+      "text": "b\u00b2\u22124ac is the discriminant."
+    },
+    {
+      "start": 47.34,
+      "end": 50.1,
+      "text": "The \u00b1 sign produces two roots."
+    }
+  ],
+  "savedAt": "2026-06-17T05:07:23.000Z"
+}

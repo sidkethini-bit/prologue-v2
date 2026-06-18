@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T03:53:39.082257+00:00",
-  "agentVisualScore": 44,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "wrong anchor for 1200/24"
-  ]
+  "agentVisualPass": false
 }

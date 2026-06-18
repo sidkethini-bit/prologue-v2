@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T06:40:43.061416+00:00",
-  "agentVisualScore": 42,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Critical: frame_08 subtitle glitched/corrupted"
-  ]
+  "agentVisualPass": false
 }

@@ -1,0 +1,122 @@
+{
+  "promptId": 525,
+  "topic": "Trigonometry",
+  "prompt": "Graph tangent, explain its asymptotes where cosine is zero, and its period.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Graph tangent, explain its asymptotes where cosine is zero, and its period.",
+  "className": "TangentScene",
+  "historyId": "authored_TangentScene",
+  "score": 93,
+  "overall": "pass",
+  "durationSecs": 40,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents The Tangent Function and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 4.1,
+      "text": "The tangent function behaves very differently from sine and cosine."
+    },
+    {
+      "start": 4.1,
+      "end": 7.89,
+      "text": "By definition, tangent is sine divided by cosine."
+    },
+    {
+      "start": 7.89,
+      "end": 11.41,
+      "text": "Here is its graph between minus ninety and ninety degrees."
+    },
+    {
+      "start": 11.41,
+      "end": 16.23,
+      "text": "Wherever cosine equals zero, we divide by zero and tangent blows up."
+    },
+    {
+      "start": 16.23,
+      "end": 19.98,
+      "text": "Those spots become vertical asymptotes the curve never touches."
+    },
+    {
+      "start": 19.98,
+      "end": 24.29,
+      "text": "Between them, tangent climbs from minus infinity to plus infinity."
+    },
+    {
+      "start": 24.29,
+      "end": 28.71,
+      "text": "And it repeats every 180 degrees, not 360."
+    },
+    {
+      "start": 28.71,
+      "end": 32.15,
+      "text": "So tangent has a period of pi and an unlimited range."
+    },
+    {
+      "start": 32.15,
+      "end": 33.95,
+      "text": "tan = sin / cos."
+    },
+    {
+      "start": 33.95,
+      "end": 36.38,
+      "text": "Asymptotes where cos = 0."
+    },
+    {
+      "start": 36.38,
+      "end": 37.99,
+      "text": "Period = \u03c0."
+    },
+    {
+      "start": 37.99,
+      "end": 40.0,
+      "text": "Range: all real numbers."
+    }
+  ],
+  "savedAt": "2026-06-17T05:15:31.000Z"
+}

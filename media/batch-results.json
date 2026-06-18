@@ -3,63 +3,90 @@
     "id": 1,
     "topic": "Foundations",
     "prompt": "Explain sets using Venn diagram animations showing union, intersection, and complement.",
-    "bestScore": 0,
-    "bestOverall": "fail",
-    "attempts": 5,
+    "bestScore": 80,
+    "bestOverall": "pass",
+    "attempts": 8,
     "passed": false,
     "scores": [
+      56,
+      80,
+      49,
       0,
-      0,
-      0,
-      0,
-      0
+      57,
+      54,
+      57,
+      70
     ],
     "details": [
       {
         "attempt": 1,
-        "score": 0,
-        "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
-        "historyId": "",
-        "feedbackSent": "[Concept Accuracy — scored 33/40]\n  - In frame 7 (B complement), the formula text appears truncated/malformed showing 'B^c = {1,2,3,9,∂' instead of '{1,2,3,9,10}' - numeric value error/rendering issue (-5)\n  - In frame 6 (A complement), the shading covers the region outside A including the overlap region with B, which is correct, but the visual makes it slightly ambiguous whether the intersection region is included in A^c - minor visual ambiguity (-2)\n[Geometric & Visual Construction — scored 16"
+        "score": 56,
+        "overall": "warn",
+        "checks": "Concept Accuracy: 30/40, Geometric & Visual Construction: 16/20, Layout & Readability: 4/15, Ending & Pacing: 7/15, Completeness: 8/10, Voiceover-Animation Sync: -1/15",
+        "historyId": "ai_SetsVennDiagramsScene_1781757701801",
+        "feedbackSent": ""
       },
       {
         "attempt": 2,
-        "score": 0,
-        "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
-        "historyId": "",
-        "feedbackSent": ""
+        "score": 80,
+        "overall": "pass",
+        "checks": "Concept Accuracy: 34/40, Geometric & Visual Construction: 18/20, Layout & Readability: 8/15, Ending & Pacing: 12/15, Completeness: 10/10, Voiceover-Animation Sync: 10/15",
+        "historyId": "ai_SetsVennOperationsScene_1781757786307",
+        "feedbackSent": "[Concept Accuracy — scored 30/40]\n  - Opening text contains a grammatical/math-definition error: 'A set is a collection of object' should be 'objects'.\n  - The union notation is shown as 'A U B' using a plain letter U rather than the proper union symbol ∪, which is mathematically imprecise and potentially misleading.\n  - The intersection summary uses 'A n B'/'AnB' appearance instead of the proper intersection symbol ∩, creating notation ambiguity.\n  - Complement is labeled as 'A c' rather than c"
       },
       {
         "attempt": 3,
-        "score": 0,
-        "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
-        "historyId": "",
-        "feedbackSent": ""
+        "score": 49,
+        "overall": "fail",
+        "checks": "Concept Accuracy: 24/40, Geometric & Visual Construction: 16/20, Layout & Readability: 1/15, Ending & Pacing: 5/15, Completeness: 9/10, Voiceover-Animation Sync: 1/15",
+        "historyId": "ai_VennSetsBasicsScene_1781757874381",
+        "feedbackSent": "[Concept Accuracy — scored 34/40]\n  - The opening frame shows incomplete on-screen text ('A set is a ...') before the full definition resolves, which is a noticeable instructional accuracy issue if visible during narration.\n  - The complement notation is shown as 'A^c' without explicitly reinforcing relative-to-U notation; while acceptable, this is a mild ambiguity in a teaching piece centered on the universal set.\n  - The final summary panel initially displays incomplete set listings during ani"
       },
       {
         "attempt": 4,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Render failed: NameError: name 'SurroundingCircle' is not defined. Try rephrasing your prompt.",
         "historyId": "",
-        "feedbackSent": ""
+        "feedbackSent": "[Concept Accuracy — scored 24/40]\n  - Frame 6 shows the text '5 in U not in A or B', which is mathematically wrong because 5 is in U\\A, not merely 'not in A or B'; this conflicts with the later complement framing and introduces incorrect set-language.\n  - The complement formula shown in frames 14 and 16 is wrong/malformed: 'A^c = U\\A = {4,5}' is conceptually intended, but the on-screen notation is visibly corrupted/overlapped and at one point reads like 'A^c = U\\A = {4,5}' with broken symbols; f"
       },
       {
         "attempt": 5,
-        "score": 0,
-        "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
-        "historyId": "",
+        "score": 57,
+        "overall": "warn",
+        "checks": "Concept Accuracy: 34/40, Geometric & Visual Construction: 18/20, Layout & Readability: 4/15, Ending & Pacing: 10/15, Completeness: 9/10, Voiceover-Animation Sync: -9/15",
+        "historyId": "ai_SetsWithVennDiagramsScene_1781758065391",
         "feedbackSent": ""
+      },
+      {
+        "attempt": 6,
+        "score": 54,
+        "overall": "warn",
+        "checks": "Concept Accuracy: 30/40, Geometric & Visual Construction: 8/20, Layout & Readability: 7/15, Ending & Pacing: 9/15, Completeness: 10/10, Voiceover-Animation Sync: -2/15",
+        "historyId": "ai_ExplainSetsWithVennDiagramsScene_1781758173378",
+        "feedbackSent": "[Concept Accuracy — scored 34/40]\n  - The introductory set example visually shows elements 2, 4, 6, 8 inside a box labeled 'Set A', but the animation never visibly presents the statement that these objects are called 'elements', even though the lesson structure implies that terminology should be tied to the visual.\n  - In the complement section, the black fill inside circle A suppresses the visibility of A's interior while the surrounding rectangle is shaded; although the intended meaning is rec"
+      },
+      {
+        "attempt": 7,
+        "score": 57,
+        "overall": "warn",
+        "checks": "Concept Accuracy: 28/40, Geometric & Visual Construction: 17/20, Layout & Readability: 4/15, Ending & Pacing: 6/15, Completeness: 9/10, Voiceover-Animation Sync: 1/15",
+        "historyId": "ai_SetsVennOperationsScene_1781758259653",
+        "feedbackSent": "[Concept Accuracy — scored 30/40]\n  - The union operation is depicted with two disjoint circles instead of overlapping sets, while the narration explicitly says to include 'the overlap in the middle'; this is a misleading representation of union/intersection relationships.\n  - The intersection is labeled as A ∩ B = {3,4}, but the circles shown are only tangent with no actual overlapping region, so the visual contradicts the set statement.\n  - The complement of A is explained correctly in text, b"
+      },
+      {
+        "attempt": 8,
+        "score": 70,
+        "overall": "warn",
+        "checks": "Concept Accuracy: 36/40, Geometric & Visual Construction: 18/20, Layout & Readability: 4/15, Ending & Pacing: 12/15, Completeness: 10/10, Voiceover-Animation Sync: 0/15",
+        "historyId": "ai_ExplainSetsWithVennDiagramsScene_1781758356944",
+        "feedbackSent": "[Concept Accuracy — scored 28/40]\n  - The complement-of-A segment visually darkens/highlights the entire universal set while leaving A merely grayed, which is an imprecise representation of U \\ A and can mislead viewers into thinking the whole rectangle is the selected set.\n  - The final takeaway frame introduces additional overlapping circles beyond the original two-set diagram, creating an unnecessary and potentially misleading set configuration while summarizing union/intersection/complement "
       }
     ],
-    "bestHistoryId": "",
-    "durationSecs": 0,
-    "artifactDir": "",
-    "timestamp": "2026-04-12T22:52:13.787Z"
+    "bestHistoryId": "ai_SetsVennOperationsScene_1781757786307",
+    "durationSecs": 79,
+    "artifactDir": "media/batch-library/01-foundations",
+    "timestamp": "2026-06-18T04:52:37.046Z"
   },
   {
     "id": 6,
@@ -81,15 +108,15 @@
         "attempt": 1,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
-        "feedbackSent": "[Concept Accuracy — scored 30/40]\n  - Sieve of Eratosthenes incorrectly crosses out 9, 15, 21, 27 during the 'multiples of 2' step (frame 6 shows these crossed out before 'Now multiples of 3' text appears) — these are odd numbers and not multiples of 2, indicating the elimination step is incorrect or the frames show a conflated state (-8)\n  - The number 25 is not crossed out in frame 6 even though multiples of 3 are being processed — 25 should remain uncrossed at that point which is correct, but"
+        "feedbackSent": ""
       },
       {
         "attempt": 2,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -97,7 +124,7 @@
         "attempt": 3,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -105,7 +132,7 @@
         "attempt": 4,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -113,7 +140,7 @@
         "attempt": 5,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       }
@@ -121,7 +148,7 @@
     "bestHistoryId": "",
     "durationSecs": 0,
     "artifactDir": "",
-    "timestamp": "2026-04-12T22:52:51.705Z"
+    "timestamp": "2026-06-18T01:36:32.949Z"
   },
   {
     "id": 11,
@@ -143,15 +170,15 @@
         "attempt": 1,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
-        "feedbackSent": "[Concept Accuracy — scored 28/40]\n  - The area models for 1/3 and 1/4 in frames 2-3 are poorly constructed - the 1/3 model appears to show a 1x3 strip with only one cell shaded, but the cells appear unequal in size, making the visual representation questionable\n  - In frame 5, the 1/3 = 4/12 grid appears to be a 3x4 grid with 4 cells shaded, and 1/4 = 3/12 shows a 3x4 grid with 3 cells shaded - this is conceptually correct\n  - In frame 6, the combined model shows shaded cells but the equation at"
+        "feedbackSent": ""
       },
       {
         "attempt": 2,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -159,7 +186,7 @@
         "attempt": 3,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -167,7 +194,7 @@
         "attempt": 4,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -175,7 +202,7 @@
         "attempt": 5,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       }
@@ -183,7 +210,7 @@
     "bestHistoryId": "",
     "durationSecs": 0,
     "artifactDir": "",
-    "timestamp": "2026-04-12T22:53:38.660Z"
+    "timestamp": "2026-06-18T01:36:57.248Z"
   },
   {
     "id": 16,
@@ -437,14 +464,17 @@
     "id": 2,
     "topic": "Foundations",
     "prompt": "Show how functions map inputs to outputs using animated arrows.",
-    "bestScore": 0,
-    "bestOverall": "fail",
-    "attempts": 5,
+    "bestScore": 82,
+    "bestOverall": "pass",
+    "attempts": 8,
     "passed": false,
     "scores": [
       0,
       0,
       0,
+      0,
+      0,
+      82,
       0,
       0
     ],
@@ -453,31 +483,31 @@
         "attempt": 1,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "fetch failed",
         "historyId": "",
-        "feedbackSent": "[Concept Accuracy — scored 35/40]\n  - In the 'not a function' diagram (frame 7), inputs 1 and 3 also appear to have multiple arrows crossing through, making it visually confusing — though the explanatory text at the bottom correctly identifies input 2 as the problem, the red crossing lines obscure which arrows belong to which input (-3)\n  - The mapping for g(x)=x² shows -2→4 arrow crossing over other arrows, but the mappings themselves (0→0, ±1→1, ±2→4) are mathematically correct (-0)\n  - Frame "
+        "feedbackSent": ""
       },
       {
         "attempt": 2,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "fetch failed",
         "historyId": "",
         "feedbackSent": ""
       },
       {
         "attempt": 3,
         "score": 0,
-        "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
-        "historyId": "",
+        "overall": "unknown",
+        "checks": "no validation",
+        "historyId": "ai_FunctionMappingArrowsScene_1781759118123",
         "feedbackSent": ""
       },
       {
         "attempt": 4,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "fetch failed",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -485,15 +515,39 @@
         "attempt": 5,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 6,
+        "score": 82,
+        "overall": "pass",
+        "checks": "Concept Accuracy: 35/40, Geometric & Visual Construction: 18/20, Layout & Readability: 8/15, Ending & Pacing: 13/15, Completeness: 10/10, Voiceover-Animation Sync: 10/15",
+        "historyId": "ai_FunctionMappingWithArrowsScene_1781759798935",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 7,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
+        "historyId": "",
+        "feedbackSent": "[Concept Accuracy — scored 35/40]\n  - Frame 8 labels the right set as 'Codomain' while also displaying exactly the realized outputs {2,4,6}, which conflates codomain with range/output set and is mathematically imprecise.\n  - Voiceover says 'codomain, or output set in this picture,' reinforcing the same imprecision; codomain need not equal the actual outputs shown.\n  - The invalid example on the right omits an explicit function label/rule and relies only on arrows, which weakens mathematical prec"
+      },
+      {
+        "attempt": 8,
+        "score": 0,
+        "overall": "error",
+        "checks": "fetch failed",
         "historyId": "",
         "feedbackSent": ""
       }
     ],
-    "bestHistoryId": "",
-    "durationSecs": 0,
-    "artifactDir": "",
-    "timestamp": "2026-04-12T22:52:23.161Z"
+    "bestHistoryId": "ai_FunctionMappingWithArrowsScene_1781759798935",
+    "durationSecs": 99,
+    "artifactDir": "media/batch-library/02-foundations",
+    "timestamp": "2026-06-18T05:26:41.965Z"
   },
   {
     "id": 3,
@@ -621,15 +675,15 @@
         "attempt": 1,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Render failed: │ ❱ 251 │   │   raise ValueError(                                              │ | ValueError: Your installation does not support converting .dvi files to SVG. . Try rephrasing your pro",
         "historyId": "",
-        "feedbackSent": "[Concept Accuracy — scored 28/40]\n  - The domino chain 'falling' is not clearly demonstrated - dominoes don't visually fall/topple sequentially in a convincing chain reaction (-8)\n  - The connection between domino falling and the inductive step (k implies k+1) is present but the visual domino metaphor is weak - the 'k' domino tipping into 'k+1' is barely visible (-4)\n[Geometric & Visual Construction — scored 10/20]\n  - Frame 2 is almost entirely black/unreadable - transition appears broken (-5)\n"
+        "feedbackSent": ""
       },
       {
         "attempt": 2,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -637,7 +691,7 @@
         "attempt": 3,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -645,7 +699,7 @@
         "attempt": 4,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -653,7 +707,7 @@
         "attempt": 5,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       }
@@ -661,7 +715,7 @@
     "bestHistoryId": "",
     "durationSecs": 0,
     "artifactDir": "",
-    "timestamp": "2026-04-12T22:52:33.651Z"
+    "timestamp": "2026-06-18T01:36:08.292Z"
   },
   {
     "id": 7,
@@ -683,7 +737,7 @@
         "attempt": 1,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -691,7 +745,7 @@
         "attempt": 2,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -699,7 +753,7 @@
         "attempt": 3,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -707,7 +761,7 @@
         "attempt": 4,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -715,7 +769,7 @@
         "attempt": 5,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       }
@@ -723,7 +777,7 @@
     "bestHistoryId": "",
     "durationSecs": 0,
     "artifactDir": "",
-    "timestamp": "2026-04-12T22:53:01.433Z"
+    "timestamp": "2026-06-18T01:36:35.671Z"
   },
   {
     "id": 8,
@@ -745,15 +799,15 @@
         "attempt": 1,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
-        "feedbackSent": "[Concept Accuracy — scored 34/40]\n  - In frame 4, the formula appears to be cut off as '|-4| —' rather than showing the complete equation '|-4| = 4'\n  - In frame 7, the piecewise definition has spacing issues: 'ifx ≥ 0' and 'ifx < 0' run together without proper spacing between 'if' and 'x'\n[Geometric & Visual Construction — scored 14/20]\n  - In frame 4, there's a white artifact/glitch near -3 on the number line that appears to be a rendering error\n  - The 'zero' label overlaps with the number li"
+        "feedbackSent": ""
       },
       {
         "attempt": 2,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -761,7 +815,7 @@
         "attempt": 3,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -769,7 +823,7 @@
         "attempt": 4,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -777,7 +831,7 @@
         "attempt": 5,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       }
@@ -785,7 +839,7 @@
     "bestHistoryId": "",
     "durationSecs": 0,
     "artifactDir": "",
-    "timestamp": "2026-04-12T22:53:11.009Z"
+    "timestamp": "2026-06-18T01:36:38.664Z"
   },
   {
     "id": 9,
@@ -807,15 +861,15 @@
         "attempt": 1,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
-        "feedbackSent": "[Concept Accuracy — scored 33/40]\n  - In frame 3, the text at the bottom appears to be cut off mid-sentence ('The clock always...in')\n  - In frame 4, the '+12' label on the left side is ambiguous and potentially confusing for showing 17 mod 12 = 5, and the clock hand points between 4 and 5 rather than clearly at 5\n  - The mathematical notation '13o'clock = 1o'clock' in frame 3 has formatting issues (missing spaces/apostrophes)\n  - The formal definition in the Key Takeaway (a ≡ b (mod n) ⇔ n | (a"
+        "feedbackSent": ""
       },
       {
         "attempt": 2,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -823,7 +877,7 @@
         "attempt": 3,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -831,7 +885,7 @@
         "attempt": 4,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -839,7 +893,7 @@
         "attempt": 5,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       }
@@ -847,7 +901,7 @@
     "bestHistoryId": "",
     "durationSecs": 0,
     "artifactDir": "",
-    "timestamp": "2026-04-12T22:53:20.175Z"
+    "timestamp": "2026-06-18T01:36:39.625Z"
   },
   {
     "id": 10,
@@ -869,7 +923,7 @@
         "attempt": 1,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -877,7 +931,7 @@
         "attempt": 2,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -885,7 +939,7 @@
         "attempt": 3,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -893,7 +947,7 @@
         "attempt": 4,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -901,7 +955,7 @@
         "attempt": 5,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       }
@@ -909,7 +963,7 @@
     "bestHistoryId": "",
     "durationSecs": 0,
     "artifactDir": "",
-    "timestamp": "2026-04-12T22:53:29.223Z"
+    "timestamp": "2026-06-18T01:36:42.855Z"
   },
   {
     "id": 12,
@@ -1055,15 +1109,15 @@
         "attempt": 1,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
-        "feedbackSent": "[Concept Accuracy — scored 30/40]\n  - In frame 3, the 50% increase example shows 200 + 50% of 200 = 200 + 100 = 300, which is correct\n  - The 40% decrease example (frame 4) mentions removing 80 from 200, which is correct (40% of 200 = 80)\n  - Frame 6 shows the percent decrease formula being cut off mid-render - formula appears incomplete ('Original >' instead of full formula)\n  - Frame 8 shows overlapping text where 'New = Or' overlaps with 'of the ORIGINAL value' text, making the formula unread"
+        "feedbackSent": ""
       },
       {
         "attempt": 2,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -1071,7 +1125,7 @@
         "attempt": 3,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -1079,7 +1133,7 @@
         "attempt": 4,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -1087,7 +1141,7 @@
         "attempt": 5,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       }
@@ -1095,7 +1149,7 @@
     "bestHistoryId": "",
     "durationSecs": 0,
     "artifactDir": "",
-    "timestamp": "2026-04-12T22:54:07.270Z"
+    "timestamp": "2026-06-18T01:37:00.157Z"
   },
   {
     "id": 15,
@@ -1117,7 +1171,7 @@
         "attempt": 1,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -1125,7 +1179,7 @@
         "attempt": 2,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -1133,7 +1187,7 @@
         "attempt": 3,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -1141,7 +1195,7 @@
         "attempt": 4,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       },
@@ -1149,7 +1203,7 @@
         "attempt": 5,
         "score": 0,
         "overall": "error",
-        "checks": "Failed to generate Manim code: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guid",
+        "checks": "Failed to generate Manim code: Connection error.",
         "historyId": "",
         "feedbackSent": ""
       }
@@ -1157,7 +1211,7 @@
     "bestHistoryId": "",
     "durationSecs": 0,
     "artifactDir": "",
-    "timestamp": "2026-04-12T22:54:16.833Z"
+    "timestamp": "2026-06-18T01:37:01.503Z"
   },
   {
     "id": 17,
@@ -3204,5 +3258,1493 @@
     "durationSecs": 0,
     "artifactDir": "",
     "timestamp": "2026-04-12T22:57:25.496Z"
+  },
+  {
+    "id": 53,
+    "topic": "Foundations",
+    "prompt": "Animate arithmetic sequences growing term by term with a common difference highlighted.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:36:11.655Z"
+  },
+  {
+    "id": 54,
+    "topic": "Foundations",
+    "prompt": "Show geometric sequences multiplying by a ratio with bars scaling up or down.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:36:14.907Z"
+  },
+  {
+    "id": 55,
+    "topic": "Foundations",
+    "prompt": "Explain sigma notation by expanding a summation into individual terms and totaling.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:36:17.595Z"
+  },
+  {
+    "id": 56,
+    "topic": "Foundations",
+    "prompt": "Demonstrate proof by contradiction by assuming the opposite and showing a visual paradox.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:36:19.204Z"
+  },
+  {
+    "id": 57,
+    "topic": "Foundations",
+    "prompt": "Show set-builder notation and interval notation side-by-side on a number line.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:36:21.485Z"
+  },
+  {
+    "id": 58,
+    "topic": "Foundations",
+    "prompt": "Animate counting finite vs infinite sets and introduce cardinality with a pairing diagram.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:36:25.067Z"
+  },
+  {
+    "id": 59,
+    "topic": "Foundations",
+    "prompt": "Build Pascal's triangle row by row showing how each entry sums two parents.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:36:26.323Z"
+  },
+  {
+    "id": 60,
+    "topic": "Foundations",
+    "prompt": "Explain permutations and combinations by arranging and choosing colored balls.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:36:28.675Z"
+  },
+  {
+    "id": 61,
+    "topic": "Foundations",
+    "prompt": "Show recursive definitions by building Fibonacci numbers as stacking squares.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:36:32.188Z"
+  },
+  {
+    "id": 62,
+    "topic": "Number Systems",
+    "prompt": "Plot complex numbers on the Argand plane and show addition as vector tip-to-tail.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:36:45.645Z"
+  },
+  {
+    "id": 63,
+    "topic": "Number Systems",
+    "prompt": "Animate the hierarchy of number sets: natural inside whole inside integer inside rational inside real.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:36:47.663Z"
+  },
+  {
+    "id": 64,
+    "topic": "Number Systems",
+    "prompt": "Show GCD and LCM using overlapping factor grids.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:36:49.629Z"
+  },
+  {
+    "id": 66,
+    "topic": "Number Systems",
+    "prompt": "Convert between binary, decimal, and hexadecimal with digit columns lighting up.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:36:53.430Z"
+  },
+  {
+    "id": 68,
+    "topic": "Number Systems",
+    "prompt": "Animate floor and ceiling functions as snapping a point to the nearest integer below or above.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:36:54.824Z"
+  },
+  {
+    "id": 69,
+    "topic": "Arithmetic",
+    "prompt": "Show order of operations (PEMDAS) by evaluating an expression step-by-step with highlighting.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:37:04.683Z"
+  },
+  {
+    "id": 71,
+    "topic": "Arithmetic",
+    "prompt": "Explain ratios and proportions by scaling geometric shapes proportionally.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:37:07.750Z"
+  },
+  {
+    "id": 72,
+    "topic": "Arithmetic",
+    "prompt": "Show exponent rules (product, power, quotient) by grouping and ungrouping repeated factors.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:37:08.720Z"
+  },
+  {
+    "id": 73,
+    "topic": "Arithmetic",
+    "prompt": "Animate square roots as finding the side length of a square with a given area.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:37:11.877Z"
+  },
+  {
+    "id": 74,
+    "topic": "Arithmetic",
+    "prompt": "Show adding and subtracting negative numbers as movement on a number line.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:37:14.468Z"
+  },
+  {
+    "id": 75,
+    "topic": "Arithmetic",
+    "prompt": "Demonstrate the distributive property using an area model splitting a rectangle.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:37:15.532Z"
+  },
+  {
+    "id": 218,
+    "topic": "Elementary Math",
+    "prompt": "Teach counting from 1 to 20 by stacking colorful blocks one at a time.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:37:18.526Z"
+  },
+  {
+    "id": 219,
+    "topic": "Elementary Math",
+    "prompt": "Show place value by breaking a number into hundreds, tens, and ones columns with bundled sticks.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:37:21.044Z"
+  },
+  {
+    "id": 220,
+    "topic": "Elementary Math",
+    "prompt": "Animate addition with regrouping by carrying ones into the tens column using base-ten blocks.",
+    "bestScore": 0,
+    "bestOverall": "fail",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 3,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 4,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 5,
+        "score": 0,
+        "overall": "error",
+        "checks": "Failed to generate Manim code: Connection error.",
+        "historyId": "",
+        "feedbackSent": ""
+      }
+    ],
+    "bestHistoryId": "",
+    "durationSecs": 0,
+    "artifactDir": "",
+    "timestamp": "2026-06-18T01:37:22.720Z"
+  },
+  {
+    "id": 251,
+    "topic": "Geometry",
+    "prompt": "Animate a two-column proof showing that base angles of an isosceles triangle are equal.",
+    "bestScore": 63,
+    "bestOverall": "warn",
+    "attempts": 5,
+    "passed": false,
+    "scores": [
+      32,
+      57,
+      49,
+      35,
+      63
+    ],
+    "details": [
+      {
+        "attempt": 1,
+        "score": 32,
+        "overall": "fail",
+        "checks": "Concept Accuracy: 22/40, Geometric & Visual Construction: 15/20, Layout & Readability: 0/15, Ending & Pacing: 4/15, Completeness: 7/10, Voiceover-Animation Sync: -11/15",
+        "historyId": "ai_IsoscelesBaseAnglesProofScene_1781757179323",
+        "feedbackSent": ""
+      },
+      {
+        "attempt": 2,
+        "score": 57,
+        "overall": "warn",
+        "checks": "Concept Accuracy: 31/40, Geometric & Visual Construction: 17/20, Layout & Readability: 2/15, Ending & Pacing: 12/15, Completeness: 8/10, Voiceover-Animation Sync: -5/15",
+        "historyId": "ai_IsoscelesBaseAnglesProofScene_1781757298095",
+        "feedbackSent": "[Concept Accuracy — scored 22/40]\n  - The final proof statement shown in the table appears to be '∠CAD ≅ ∠DBC', but the narrated/needed conclusion is '∠CAD ≅ ∠DBC' only as an intermediate to identify base angles; the on-screen labeling around B is inconsistent and visually suggests the wrong angle name relative to the intended base angle statement.\n  - The animation never clearly and cleanly establishes the collinearity fact 'D lies on AB' as a proof statement/reason inside the two-column proof,"
+      },
+      {
+        "attempt": 3,
+        "score": 49,
+        "overall": "fail",
+        "checks": "Concept Accuracy: 21/40, Geometric & Visual Construction: 16/20, Layout & Readability: 4/15, Ending & Pacing: 7/15, Completeness: 7/10, Voiceover-Animation Sync: 1/15",
+        "historyId": "ai_BaseAnglesOfIsoscelesTriangleProofScene_1781757395012",
+        "feedbackSent": "[Concept Accuracy — scored 31/40]\n  - The proof table states an incorrect CPCTC result: it shows ∠CAD ≅ ∠DBC, but the narration and intended corresponding angle should be ∠CAD ≅ ∠DBC only if triangle order is handled carefully; the displayed congruent-triangle statement appears as △ACD ≅ △BCD, which mismatches the later correspondence and risks incorrect vertex mapping.\n  - The displayed substitution line/angle-name transition is muddled and partially malformed in the proof area, making the logi"
+      },
+      {
+        "attempt": 4,
+        "score": 35,
+        "overall": "fail",
+        "checks": "Concept Accuracy: 24/40, Geometric & Visual Construction: 16/20, Layout & Readability: 0/15, Ending & Pacing: 2/15, Completeness: 6/10, Voiceover-Animation Sync: -8/15",
+        "historyId": "ai_IsoscelesBaseAnglesProofScene_1781757512734",
+        "feedbackSent": "[Concept Accuracy — scored 21/40]\n  - Frame 4 states 'If AC = BC, then ∠CAB = ∠DBA', but the right base angle at B should be named with vertex B as ∠ABC or equivalently ∠CBA; ∠DBA uses ray BD and ray BA, which are collinear and does not represent the drawn base angle.\n  - Frame 14/15 claim by CPCTC that '∠CAD = ∠DBC', but in the diagram the marked right subtriangle angle at B is formed by BC and BD, so the correct symmetric correspondence from ΔACD ≅ ΔBCD should be ∠CAD = ∠DBC only if the text c"
+      },
+      {
+        "attempt": 5,
+        "score": 63,
+        "overall": "warn",
+        "checks": "Concept Accuracy: 32/40, Geometric & Visual Construction: 14/20, Layout & Readability: 4/15, Ending & Pacing: 12/15, Completeness: 9/10, Voiceover-Animation Sync: 2/15",
+        "historyId": "ai_IsoscelesBaseAnglesTwoColumnProofScene_1781757605213",
+        "feedbackSent": "[Concept Accuracy — scored 24/40]\n  - Opening frames contain incorrect/garbled text labels, including an unreadable equality near the left callout before it settles to 'AC = BC', which presents wrong mathematical information during the proof setup.\n  - The proof table in later frames becomes partially obscured and truncated, making some statements/reasons unreadable and leaving the formal two-column proof mathematically incomplete on screen.\n  - The ending frames introduce heavily overlapped con"
+      }
+    ],
+    "bestHistoryId": "ai_IsoscelesBaseAnglesTwoColumnProofScene_1781757605213",
+    "durationSecs": 82,
+    "artifactDir": "media/batch-library/251-geometry",
+    "timestamp": "2026-06-18T04:40:05.313Z"
   }
 ]

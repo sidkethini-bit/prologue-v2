@@ -1,0 +1,122 @@
+{
+  "promptId": 510,
+  "topic": "Algebra",
+  "prompt": "Contrast arithmetic and geometric sequences and their nth-term formulas.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Contrast arithmetic and geometric sequences and their nth-term formulas.",
+  "className": "SequencesScene",
+  "historyId": "authored_SequencesScene",
+  "score": 93,
+  "overall": "pass",
+  "durationSecs": 45,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Arithmetic vs Geometric and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.1,
+      "text": "Two kinds of sequences show up everywhere in math."
+    },
+    {
+      "start": 3.1,
+      "end": 6.3,
+      "text": "An arithmetic sequence adds the same number each step."
+    },
+    {
+      "start": 6.3,
+      "end": 11.66,
+      "text": "Two, five, eight, eleven adds three every time \u2014 that's the common difference d."
+    },
+    {
+      "start": 11.66,
+      "end": 15.87,
+      "text": "Its formula is a-n equals a-one plus n minus one times d."
+    },
+    {
+      "start": 15.87,
+      "end": 19.77,
+      "text": "A geometric sequence multiplies by the same number each step."
+    },
+    {
+      "start": 19.77,
+      "end": 25.53,
+      "text": "Two, six, eighteen, fifty-four multiplies by three \u2014 the common ratio r."
+    },
+    {
+      "start": 25.53,
+      "end": 29.76,
+      "text": "Its formula is a-n equals a-one times r to the n minus one."
+    },
+    {
+      "start": 29.76,
+      "end": 34.4,
+      "text": "Arithmetic grows in a straight line; geometric explodes exponentially."
+    },
+    {
+      "start": 34.4,
+      "end": 36.62,
+      "text": "Arithmetic: keep adding d."
+    },
+    {
+      "start": 36.62,
+      "end": 39.24,
+      "text": "Geometric: keep multiplying r."
+    },
+    {
+      "start": 39.24,
+      "end": 42.25,
+      "text": "a\u2099 = a\u2081 + (n\u22121)d."
+    },
+    {
+      "start": 42.25,
+      "end": 44.85,
+      "text": "a\u2099 = a\u2081 \u00b7 r\u207f\u207b\u00b9."
+    }
+  ],
+  "savedAt": "2026-06-17T05:09:34.000Z"
+}

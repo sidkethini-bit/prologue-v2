@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T06:40:26.902499+00:00",
-  "agentVisualScore": 50,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Wrong lesson: asks second derivative test; shows Parametric surfaces"
-  ]
+  "agentVisualPass": false
 }

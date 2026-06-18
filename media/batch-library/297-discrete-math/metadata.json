@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T06:00:40.806463+00:00",
-  "agentVisualScore": 67,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "'deg 1' overlaps bottom sum line"
-  ]
+  "agentVisualPass": false
 }

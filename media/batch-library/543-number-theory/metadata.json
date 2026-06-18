@@ -1,0 +1,122 @@
+{
+  "promptId": 543,
+  "topic": "Number Theory",
+  "prompt": "Show quick divisibility tests for 2, 3, and 5 with a worked example.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Show quick divisibility tests for 2, 3, and 5 with a worked example.",
+  "className": "DivisibilityScene",
+  "historyId": "authored_DivisibilityScene",
+  "score": 93,
+  "overall": "pass",
+  "durationSecs": 41,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Divisibility Rules and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.72,
+      "text": "Divisibility rules let you test factors without long division."
+    },
+    {
+      "start": 3.72,
+      "end": 7.16,
+      "text": "A number is divisible by two if its last digit is even."
+    },
+    {
+      "start": 7.16,
+      "end": 11.21,
+      "text": "It's divisible by three if the sum of its digits is divisible by three."
+    },
+    {
+      "start": 11.21,
+      "end": 14.36,
+      "text": "It's divisible by five if it ends in zero or five."
+    },
+    {
+      "start": 14.36,
+      "end": 16.92,
+      "text": "Take the number three hundred seventy-two."
+    },
+    {
+      "start": 16.92,
+      "end": 21.4,
+      "text": "Its last digit, two, is even, so it's divisible by two."
+    },
+    {
+      "start": 21.4,
+      "end": 26.44,
+      "text": "Its digits sum to twelve, divisible by three, so it passes that test too."
+    },
+    {
+      "start": 26.44,
+      "end": 30.99,
+      "text": "Therefore three seventy-two is divisible by two, three, and six."
+    },
+    {
+      "start": 30.99,
+      "end": 33.4,
+      "text": "\u00f72: last digit even."
+    },
+    {
+      "start": 33.4,
+      "end": 36.24,
+      "text": "\u00f73: digit sum \u00f7 3."
+    },
+    {
+      "start": 36.24,
+      "end": 38.94,
+      "text": "\u00f75: ends in 0 or 5."
+    },
+    {
+      "start": 38.94,
+      "end": 40.57,
+      "text": "Fast mental checks."
+    }
+  ],
+  "savedAt": "2026-06-17T05:21:50.000Z"
+}

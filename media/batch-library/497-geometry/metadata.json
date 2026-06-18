@@ -1,0 +1,122 @@
+{
+  "promptId": 497,
+  "topic": "Geometry",
+  "prompt": "Show why the area of a circle is pi r squared and work an example.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Show why the area of a circle is pi r squared and work an example.",
+  "className": "CircleAreaScene",
+  "historyId": "authored_CircleAreaScene",
+  "score": 94,
+  "overall": "pass",
+  "durationSecs": 40,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Area of a Circle and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 4.08,
+      "text": "A circle's area is set entirely by one number: its radius."
+    },
+    {
+      "start": 4.08,
+      "end": 8.17,
+      "text": "Here is a circle with radius r, measured from the center to the edge."
+    },
+    {
+      "start": 8.17,
+      "end": 11.17,
+      "text": "The area equals pi times the radius squared."
+    },
+    {
+      "start": 11.17,
+      "end": 14.63,
+      "text": "Pi is the constant about three point one four one six."
+    },
+    {
+      "start": 14.63,
+      "end": 19.26,
+      "text": "Because r is squared, doubling the radius makes the area four times bigger."
+    },
+    {
+      "start": 19.26,
+      "end": 22.09,
+      "text": "Let's try a circle with radius three units."
+    },
+    {
+      "start": 22.09,
+      "end": 27.38,
+      "text": "Area is pi times three squared, which is nine pi, about twenty-eight point three."
+    },
+    {
+      "start": 27.38,
+      "end": 30.45,
+      "text": "So area always scales with the square of the radius."
+    },
+    {
+      "start": 30.45,
+      "end": 32.3,
+      "text": "A equals pi r squared."
+    },
+    {
+      "start": 32.3,
+      "end": 34.58,
+      "text": "Pi is roughly three point one four."
+    },
+    {
+      "start": 34.58,
+      "end": 37.19,
+      "text": "Double the radius for four times the area."
+    },
+    {
+      "start": 37.19,
+      "end": 39.56,
+      "text": "The radius runs from center to edge."
+    }
+  ],
+  "savedAt": "2026-06-17T05:04:45.000Z"
+}

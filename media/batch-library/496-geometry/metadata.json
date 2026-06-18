@@ -1,0 +1,137 @@
+{
+  "promptId": 496,
+  "topic": "Geometry",
+  "prompt": "Prove the Pythagorean theorem by building squares on each side of a right triangle and checking the 3-4-5 case.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Prove the Pythagorean theorem by building squares on each side of a right triangle and checking the 3-4-5 case.",
+  "className": "PythagoreanScene",
+  "historyId": "authored_PythagoreanScene",
+  "score": 95,
+  "overall": "pass",
+  "durationSecs": 59,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 15,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 38,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents The Pythagorean Theorem and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.89,
+      "text": "The Pythagorean theorem links the three sides of any right triangle."
+    },
+    {
+      "start": 3.89,
+      "end": 7.98,
+      "text": "Here is a right triangle, with its right angle at the bottom-left corner."
+    },
+    {
+      "start": 7.98,
+      "end": 11.57,
+      "text": "The two shorter sides are the legs. We call them a and b."
+    },
+    {
+      "start": 11.57,
+      "end": 16.35,
+      "text": "The longest side, opposite the right angle, is the hypotenuse, c."
+    },
+    {
+      "start": 16.35,
+      "end": 19.57,
+      "text": "Now we build a square outward on each of the three sides."
+    },
+    {
+      "start": 19.57,
+      "end": 22.22,
+      "text": "The square on leg a has an area of a squared."
+    },
+    {
+      "start": 22.22,
+      "end": 25.09,
+      "text": "The square on leg b has an area of b squared."
+    },
+    {
+      "start": 25.09,
+      "end": 28.48,
+      "text": "The square on the hypotenuse has an area of c squared."
+    },
+    {
+      "start": 28.48,
+      "end": 32.16,
+      "text": "The theorem says a squared plus b squared equals c squared."
+    },
+    {
+      "start": 32.16,
+      "end": 38.37,
+      "text": "Let's test it with the classic three, four, five triangle: nine plus sixteen is twenty-five."
+    },
+    {
+      "start": 38.37,
+      "end": 42.81,
+      "text": "In short, the two small squares together fill the large square exactly."
+    },
+    {
+      "start": 42.81,
+      "end": 45.39,
+      "text": "It only ever works for right triangles."
+    },
+    {
+      "start": 45.39,
+      "end": 49.87,
+      "text": "Remember the relationship: a squared plus b squared equals c squared."
+    },
+    {
+      "start": 49.87,
+      "end": 55.01,
+      "text": "The hypotenuse, c, is always the longest side, opposite the right angle."
+    },
+    {
+      "start": 55.01,
+      "end": 59.0,
+      "text": "And three, four, five is the example worth memorizing."
+    }
+  ],
+  "savedAt": "2026-06-17T05:04:23.000Z"
+}

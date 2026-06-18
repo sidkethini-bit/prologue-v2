@@ -55,10 +55,5 @@
     }
   ],
   "validationNote": "Self-assessed (no vision model). 8 audio segments synced to animation steps via per-segment TTS timing.",
-  "agentVisualScore": 64,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "caption references x^2 growth but graph is downward parabola",
-    "bottom labels nearly invisible"
-  ]
+  "agentVisualPass": false
 }

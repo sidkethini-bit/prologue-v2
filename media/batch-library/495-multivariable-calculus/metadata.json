@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T06:40:59.158925+00:00",
-  "agentVisualScore": 74,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Wrong lesson: asks switching order of integration; shows Riemann grid"
-  ]
+  "agentVisualPass": false
 }
