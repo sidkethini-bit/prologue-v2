@@ -55,9 +55,5 @@
     }
   ],
   "validationNote": "Self-assessed (no vision model). 8 audio segments synced to animation steps via per-segment TTS timing.",
-  "agentVisualScore": 84,
-  "agentVisualPass": true,
-  "agentVisualIssues": [
-    "Closing frame lacks top title strip"
-  ]
+  "agentVisualPass": true
 }

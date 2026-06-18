@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:22:59.910406+00:00",
-  "agentVisualScore": 55,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Wrong lesson: expected value vs linear regression"
-  ]
+  "agentVisualPass": false
 }

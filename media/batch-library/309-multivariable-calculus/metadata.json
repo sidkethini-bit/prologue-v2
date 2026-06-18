@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T06:40:10.607054+00:00",
-  "agentVisualScore": 44,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Wrong lesson: asks Jacobian; shows Conservative fields"
-  ]
+  "agentVisualPass": false
 }

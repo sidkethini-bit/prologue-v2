@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T06:45:17.135575+00:00",
-  "agentVisualScore": 41,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Wrong lesson: asks perfect numbers; shows Euclid infinitude"
-  ]
+  "agentVisualPass": false
 }

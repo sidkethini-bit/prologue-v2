@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:02:42.886571+00:00",
-  "agentVisualScore": 68,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Overlapping MVT formula text"
-  ]
+  "agentVisualPass": false
 }

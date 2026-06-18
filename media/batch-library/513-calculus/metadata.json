@@ -1,0 +1,122 @@
+{
+  "promptId": 513,
+  "topic": "Calculus",
+  "prompt": "State and apply the power rule for differentiating powers of x.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: State and apply the power rule for differentiating powers of x.",
+  "className": "PowerRuleScene",
+  "historyId": "authored_PowerRuleScene",
+  "score": 93,
+  "overall": "pass",
+  "durationSecs": 35,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents The Power Rule and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.83,
+      "text": "The power rule is the fastest way to differentiate powers of x."
+    },
+    {
+      "start": 3.83,
+      "end": 8.45,
+      "text": "The rule: the derivative of x to the n is n times x to the n minus one."
+    },
+    {
+      "start": 8.45,
+      "end": 12.85,
+      "text": "In words: bring the exponent down in front, then lower it by one."
+    },
+    {
+      "start": 12.85,
+      "end": 15.84,
+      "text": "So the derivative of x cubed is three x squared."
+    },
+    {
+      "start": 15.84,
+      "end": 18.4,
+      "text": "And the derivative of x squared is two x."
+    },
+    {
+      "start": 18.4,
+      "end": 20.52,
+      "text": "A plain x has derivative one."
+    },
+    {
+      "start": 20.52,
+      "end": 22.98,
+      "text": "And any constant has derivative zero."
+    },
+    {
+      "start": 22.98,
+      "end": 26.17,
+      "text": "So a couple of quick moves differentiate any power."
+    },
+    {
+      "start": 26.17,
+      "end": 29.42,
+      "text": "d/dx x\u207f = n\u00b7x\u207f\u207b\u00b9."
+    },
+    {
+      "start": 29.42,
+      "end": 31.18,
+      "text": "Bring the power to the front."
+    },
+    {
+      "start": 31.18,
+      "end": 33.38,
+      "text": "Subtract one from the exponent."
+    },
+    {
+      "start": 33.38,
+      "end": 34.72,
+      "text": "Constant \u2192 0."
+    }
+  ],
+  "savedAt": "2026-06-17T05:10:44.000Z"
+}

@@ -1,0 +1,122 @@
+{
+  "promptId": 527,
+  "topic": "Statistics",
+  "prompt": "Show standard deviation as a measure of spread using two data sets with equal means.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Show standard deviation as a measure of spread using two data sets with equal means.",
+  "className": "StdDevScene",
+  "historyId": "authored_StdDevScene",
+  "score": 93,
+  "overall": "pass",
+  "durationSecs": 35,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Standard Deviation and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.5,
+      "text": "Two data sets can share a mean yet look completely different."
+    },
+    {
+      "start": 3.5,
+      "end": 6.96,
+      "text": "Here is set A: all its points hug the center tightly."
+    },
+    {
+      "start": 6.96,
+      "end": 11.16,
+      "text": "Here is set B: same mean, but the points are spread far apart."
+    },
+    {
+      "start": 11.16,
+      "end": 14.36,
+      "text": "Standard deviation measures that spread numerically."
+    },
+    {
+      "start": 14.36,
+      "end": 17.16,
+      "text": "It is the typical distance of a point from the mean."
+    },
+    {
+      "start": 17.16,
+      "end": 20.66,
+      "text": "A small standard deviation means tightly clustered data."
+    },
+    {
+      "start": 20.66,
+      "end": 23.54,
+      "text": "A large one means the data is widely scattered."
+    },
+    {
+      "start": 23.54,
+      "end": 26.46,
+      "text": "Formally, it is the square root of the variance."
+    },
+    {
+      "start": 26.46,
+      "end": 28.74,
+      "text": "It measures spread, not center."
+    },
+    {
+      "start": 28.74,
+      "end": 30.78,
+      "text": "Same mean can differ in SD."
+    },
+    {
+      "start": 30.78,
+      "end": 32.94,
+      "text": "Small SD = clustered."
+    },
+    {
+      "start": 32.94,
+      "end": 34.79,
+      "text": "SD = \u221avariance."
+    }
+  ],
+  "savedAt": "2026-06-17T05:16:13.000Z"
+}

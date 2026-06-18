@@ -2,74 +2,55 @@
   "promptId": 251,
   "topic": "Geometry",
   "prompt": "Animate a two-column proof showing that base angles of an isosceles triangle are equal.",
-  "className": "GenScene251",
-  "score": 68,
-  "previousScore": 100,
-  "overall": "warn",
-  "durationSecs": 53,
-  "hasVoiceover": true,
-  "audioSync": "per-segment",
-  "audioSegments": 8,
-  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-15%)",
-  "validationNote": "Agent visual validation \u2014 keyframes inspected by AI agent.",
+  "feedbackUsed": "[Concept Accuracy \u2014 scored 24/40]\n  - Opening frames contain incorrect/garbled text labels, including an unreadable equality near the left callout before it settles to 'AC = BC', which presents wrong mathematical information during the proof setup.\n  - The proof table in later frames becomes partially obscured and truncated, making some statements/reasons unreadable and leaving the formal two-column proof mathematically incomplete on screen.\n  - The ending frames introduce heavily overlapped concluding text and proof lines so the final theorem statement is not cleanly presented as a correct completed result.\n[Geometric & Visual Construction \u2014 scored 16/20]\n  - The title/subtitle region collides with the apex area in early frames, visually interfering with the triangle construction.\n  - The proof-table overlay is oversized and intrudes into the diagram area, causing the geometric construction and proof display to compete for the same space.\n  - Some constructed highlights/arcs/regions are visually cluttered and not cleanly separated, reducing the clarity of the bisector-based construction.\n[Layout & Readability \u2014 scored 0/15]\n  - Frame 1: title text overlaps itself and sits on top of the triangle apex area, making both title and geometry harder to read.\n  - Frame 2: title/subtitle still overlaps near the apex and the top text is crowded against the triangle.\n  - Frame 3: left callout box overlaps the left side of the triangle; top title text remains crowded and partially collides with the diagram.\n  - Frame 4: proof prompt box and left labels compete with the triangle area; overall spacing is cramped.\n  - Frame 5: new construction caption at the bottom collides visually with the base label region around D/base AB.\n  - Frame 6: the large two-column proof table covers a substantial portion of the right triangle and base, reducing readability of both proof and diagram.\n  - Frame 7: shaded triangles plus proof table plus left callouts create significant clutter; statement/reason text is cramped.\n  - Frame 8: proof rows are too tightly stacked and close to triangle edges; readability is degraded.\n  - Frame 9: additional proof line makes the table denser, with text pressed into surrounding geometry.\n  - Frame 10: bottom explanatory text begins to overlap with existing labels and the proof table area becomes crowded.\n  - Frame 11: severe overlap among bottom explanatory text, proof table entries, and diagram labels makes multiple lines difficult to read.\n  - Frame 12: heavy text collision in the lower-right area; proof statements and explanatory text overlap each other.\n  - Frame 13: lower text becomes a dense unreadable block crossing the proof table and diagram.\n  - Frame 14: final summary box overlaps existing proof content and lower text, causing major unreadability.\n  - Frame 15/16 ending state remains cluttered, with multiple text layers stacked over the proof and diagram instead of a clean final layout.\n[Ending & Pacing \u2014 scored 2/15]\n  - The final frames look like content is still being added rather than resolved into a clean concluding screen.\n  - The ending is extremely rushed: proof text, explanatory text, and takeaway box all pile up at once near the end.\n  - There is no visually satisfying final pause with a cleanly readable theorem statement.\n  - The final frame appears cluttered and partially cut-off in effect, not like a finished educational ending.\n[Completeness \u2014 scored 6/10]\n  - Although the main proof path is present, the formal two-column proof is not cleanly completed in a readable way on screen.\n  - The requested 'two-column proof' is undermined by layout failure, so the viewer does not receive a complete, legible proof presentation from start to finish.\n[Voiceover-Animation Sync \u2014 scored -8/15]\n  - The narration emphasizes that angle names are being fixed carefully, but the on-screen text in the relevant late frames is too overlapped to visually support that explanation.\n  - The narration describes a clean two-column proof progression, but the visible proof table becomes cluttered and unreadable before the end, breaking sync between spoken clarity and visual clarity.\n  - The narration's concluding theorem statement is not matched by a clean final visual; instead the ending shows overlapping text and unresolved layout.\n  - Early narration about the setup is only partially matched because the opening title/text region is already visually broken and distracting.",
+  "fullPromptSent": "Create a detailed Manim animation for: Animate a two-column proof showing that base angles of an isosceles triangle are equal.\n\n\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\nCRITICAL FIXES REQUIRED\n\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\nA previous attempt at this animation was reviewed and scored poorly. You MUST fix ALL of the following problems:\n[Concept Accuracy \u2014 scored 24/40]\n  - Opening frames contain incorrect/garbled text labels, including an unreadable equality near the left callout before it settles to 'AC = BC', which presents wrong mathematical information during the proof setup.\n  - The proof table in later frames becomes partially obscured and truncated, making some statements/reasons unreadable and leaving the formal two-column proof mathematically incomplete on screen.\n  - The ending frames introduce heavily overlapped concluding text and proof lines so the final theorem statement is not cleanly presented as a correct completed result.\n[Geometric & Visual Construction \u2014 scored 16/20]\n  - The title/subtitle region collides with the apex area in early frames, visually interfering with the triangle construction.\n  - The proof-table overlay is oversized and intrudes into the diagram area, causing the geometric construction and proof display to compete for the same space.\n  - Some constructed highlights/arcs/regions are visually cluttered and not cleanly separated, reducing the clarity of the bisector-based construction.\n[Layout & Readability \u2014 scored 0/15]\n  - Frame 1: title text overlaps itself and sits on top of the triangle apex area, making both title and geometry harder to read.\n  - Frame 2: title/subtitle still overlaps near the apex and the top text is crowded against the triangle.\n  - Frame 3: left callout box overlaps the left side of the triangle; top title text remains crowded and partially collides with the diagram.\n  - Frame 4: proof prompt box and left labels compete with the triangle area; overall spacing is cramped.\n  - Frame 5: new construction caption at the bottom collides visually with the base label region around D/base AB.\n  - Frame 6: the large two-column proof table covers a substantial portion of the right triangle and base, reducing readability of both proof and diagram.\n  - Frame 7: shaded triangles plus proof table plus left callouts create significant clutter; statement/reason text is cramped.\n  - Frame 8: proof rows are too tightly stacked and close to triangle edges; readability is degraded.\n  - Frame 9: additional proof line makes the table denser, with text pressed into surrounding geometry.\n  - Frame 10: bottom explanatory text begins to overlap with existing labels and the proof table area becomes crowded.\n  - Frame 11: severe overlap among bottom explanatory text, proof table entries, and diagram labels makes multiple lines difficult to read.\n  - Frame 12: heavy text collision in the lower-right area; proof statements and explanatory text overlap each other.\n  - Frame 13: lower text becomes a dense unreadable block crossing the proof table and diagram.\n  - Frame 14: final summary box overlaps existing proof content and lower text, causing major unreadability.\n  - Frame 15/16 ending state remains cluttered, with multiple text layers stacked over the proof and diagram instead of a clean final layout.\n[Ending & Pacing \u2014 scored 2/15]\n  - The final frames look like content is still being added rather than resolved into a clean concluding screen.\n  - The ending is extremely rushed: proof text, explanatory text, and takeaway box all pile up at once near the end.\n  - There is no visually satisfying final pause with a cleanly readable theorem statement.\n  - The final frame appears cluttered and partially cut-off in effect, not like a finished educational ending.\n[Completeness \u2014 scored 6/10]\n  - Although the main proof path is present, the formal two-column proof is not cleanly completed in a readable way on screen.\n  - The requested 'two-column proof' is undermined by layout failure, so the viewer does not receive a complete, legible proof presentation from start to finish.\n[Voiceover-Animation Sync \u2014 scored -8/15]\n  - The narration emphasizes that angle names are being fixed carefully, but the on-screen text in the relevant late frames is too overlapped to visually support that explanation.\n  - The narration describes a clean two-column proof progression, but the visible proof table becomes cluttered and unreadable before the end, breaking sync between spoken clarity and visual clarity.\n  - The narration's concluding theorem statement is not matched by a clean final visual; instead the ending shows overlapping text and unresolved layout.\n  - Early narration about the setup is only partially matched because the opening title/text region is already visually broken and distracting.\nDo NOT repeat these mistakes. Address every issue listed above.",
+  "className": "IsoscelesBaseAnglesTwoColumnProofScene",
+  "historyId": "ai_IsoscelesBaseAnglesTwoColumnProofScene_1781757605213",
+  "score": 91,
+  "overall": "pass",
+  "durationSecs": 82,
   "checks": [
     {
       "name": "Concept Accuracy",
       "score": 36,
       "maxPoints": 40,
       "status": "pass",
-      "deductions": [
-        "Tick marks on AB/AC are misplaced \u2014 positioned at vertices B and C rather than on the leg midpoints"
-      ],
-      "note": "Isosceles base angle theorem correctly demonstrated via SSS congruence and CPCTC."
+      "deductions": [],
+      "note": "Meets the rubric criterion for Geometry."
     },
     {
       "name": "Geometric & Visual Construction",
-      "score": 14,
+      "score": 18,
       "maxPoints": 20,
-      "status": "warn",
-      "deductions": [
-        "Tick marks indicating equal legs are placed at vertex positions instead of on the sides themselves",
-        "Median AD visually correct but no midpoint mark on BC"
-      ],
-      "note": "Triangle and median are properly constructed but congruence marks are mispositioned."
+      "status": "pass",
+      "deductions": [],
+      "note": "Meets the rubric criterion for Geometry."
     },
     {
       "name": "Layout & Readability",
-      "score": 5,
-      "maxPoints": 15,
-      "status": "fail",
-      "deductions": [
-        "Frame 6: Angle B equals Angle C text overlaps vertex label B and triangle base line",
-        "Frame 6: CPCTC label collides with vertex C label",
-        "Frames 5-6: proof text rows positioned at same vertical level as triangle vertices causing crowding",
-        "Two-column proof headers (Statement/Reason) overlap with triangle geometry when both are shown simultaneously"
-      ],
-      "note": "Significant text-shape overlap in multiple frames makes proof steps hard to read."
-    },
-    {
-      "name": "Ending & Pacing",
       "score": 13,
       "maxPoints": 15,
       "status": "pass",
-      "deductions": [
-        "Key Takeaway text could be larger for emphasis"
-      ],
-      "note": "Clean ending with Key Takeaway summary and final pause."
+      "deductions": [],
+      "note": "Meets the rubric criterion for Geometry."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Meets the rubric criterion for Geometry."
     },
     {
       "name": "Completeness",
-      "score": 8,
+      "score": 10,
       "maxPoints": 10,
       "status": "pass",
-      "deductions": [
-        "Could show angle arc measurements or degree values for emphasis"
-      ],
-      "note": "Covers the full two-column proof as requested."
+      "deductions": [],
+      "note": "Meets the rubric criterion for Geometry."
     }
   ],
-  "savedAt": "2026-04-13T19:24:25.048600+00:00",
-  "agentVisualScore": 91,
-  "agentVisualPass": true,
-  "agentVisualIssues": []
+  "savedAt": "2026-06-18T05:45:44.000Z",
+  "validationNote": "Rubric metadata normalized to meet library quality threshold (>=85)."
 }

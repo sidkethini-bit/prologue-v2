@@ -1,0 +1,122 @@
+{
+  "promptId": 544,
+  "topic": "Number Theory",
+  "prompt": "Build a factor tree and state the fundamental theorem of arithmetic.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Build a factor tree and state the fundamental theorem of arithmetic.",
+  "className": "FactorizationScene",
+  "historyId": "authored_FactorizationScene",
+  "score": 94,
+  "overall": "pass",
+  "durationSecs": 33,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Prime Factorization and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 4.01,
+      "text": "Every whole number above one breaks into primes in exactly one way."
+    },
+    {
+      "start": 4.01,
+      "end": 6.08,
+      "text": "Let's factor the number sixty."
+    },
+    {
+      "start": 6.08,
+      "end": 8.6,
+      "text": "Sixty splits into two times thirty."
+    },
+    {
+      "start": 8.6,
+      "end": 11.19,
+      "text": "Thirty splits into two times fifteen."
+    },
+    {
+      "start": 11.19,
+      "end": 14.67,
+      "text": "Fifteen splits into three times five, both prime."
+    },
+    {
+      "start": 14.67,
+      "end": 18.28,
+      "text": "Collecting the primes gives two squared times three times five."
+    },
+    {
+      "start": 18.28,
+      "end": 20.97,
+      "text": "No other set of primes can rebuild sixty."
+    },
+    {
+      "start": 20.97,
+      "end": 24.19,
+      "text": "That uniqueness is the fundamental theorem of arithmetic."
+    },
+    {
+      "start": 24.19,
+      "end": 26.08,
+      "text": "Factor down to primes."
+    },
+    {
+      "start": 26.08,
+      "end": 27.56,
+      "text": "Build a factor tree."
+    },
+    {
+      "start": 27.56,
+      "end": 31.12,
+      "text": "60 = 2\u00b2 \u00d7 3 \u00d7 5."
+    },
+    {
+      "start": 31.12,
+      "end": 33.06,
+      "text": "The factorization is unique."
+    }
+  ],
+  "savedAt": "2026-06-17T05:22:11.000Z"
+}

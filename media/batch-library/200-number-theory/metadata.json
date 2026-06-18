@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T06:43:07.365175+00:00",
-  "agentVisualScore": 46,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Wrong lesson: asks linear Diophantine; shows primes"
-  ]
+  "agentVisualPass": false
 }

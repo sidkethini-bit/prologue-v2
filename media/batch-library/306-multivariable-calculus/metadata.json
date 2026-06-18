@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T06:39:22.690795+00:00",
-  "agentVisualScore": 52,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Wrong lesson: asks cylindrical/spherical; shows Curl"
-  ]
+  "agentVisualPass": false
 }

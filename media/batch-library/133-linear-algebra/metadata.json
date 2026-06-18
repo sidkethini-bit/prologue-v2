@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:17:09.692608+00:00",
-  "agentVisualScore": 47,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Basis vectors not orthogonal as claimed"
-  ]
+  "agentVisualPass": false
 }

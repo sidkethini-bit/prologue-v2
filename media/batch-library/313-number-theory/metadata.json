@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T06:44:19.206777+00:00",
-  "agentVisualScore": 41,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Wrong lesson: asks continued fractions; shows quadratic residues"
-  ]
+  "agentVisualPass": false
 }

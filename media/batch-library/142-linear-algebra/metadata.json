@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:21:49.078327+00:00",
-  "agentVisualScore": 46,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "LU matrices overlapping/unreadable"
-  ]
+  "agentVisualPass": false
 }

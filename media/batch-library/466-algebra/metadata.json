@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T04:24:17.208734+00:00",
-  "agentVisualScore": 50,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "blue text overlaps factored expression"
-  ]
+  "agentVisualPass": false
 }

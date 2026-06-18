@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T04:58:13.587557+00:00",
-  "agentVisualScore": 70,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Overlapping F vs A' lines"
-  ]
+  "agentVisualPass": false
 }

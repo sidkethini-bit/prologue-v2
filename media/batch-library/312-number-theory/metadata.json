@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T06:44:01.515865+00:00",
-  "agentVisualScore": 40,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Wrong lesson: asks quadratic residues; shows modular inverses"
-  ]
+  "agentVisualPass": false
 }

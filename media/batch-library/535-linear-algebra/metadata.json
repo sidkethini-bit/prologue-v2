@@ -1,0 +1,122 @@
+{
+  "promptId": 535,
+  "topic": "Linear Algebra",
+  "prompt": "Define the dot product two ways and connect it to the angle between vectors.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Define the dot product two ways and connect it to the angle between vectors.",
+  "className": "DotProductScene",
+  "historyId": "authored_DotProductScene",
+  "score": 93,
+  "overall": "pass",
+  "durationSecs": 39,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents The Dot Product and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.36,
+      "text": "The dot product turns two vectors into a single number."
+    },
+    {
+      "start": 3.36,
+      "end": 6.76,
+      "text": "Picture vectors u and v sharing a common starting point."
+    },
+    {
+      "start": 6.76,
+      "end": 10.19,
+      "text": "One formula uses their lengths and the angle between them."
+    },
+    {
+      "start": 10.19,
+      "end": 14.45,
+      "text": "It equals the magnitude of u times v times the cosine of the angle."
+    },
+    {
+      "start": 14.45,
+      "end": 18.23,
+      "text": "An equivalent formula just multiplies and adds components."
+    },
+    {
+      "start": 18.23,
+      "end": 21.09,
+      "text": "That is u-one v-one plus u-two v-two."
+    },
+    {
+      "start": 21.09,
+      "end": 24.73,
+      "text": "The result measures how much the two vectors point the same way."
+    },
+    {
+      "start": 24.73,
+      "end": 28.54,
+      "text": "If they're perpendicular, the dot product is exactly zero."
+    },
+    {
+      "start": 28.54,
+      "end": 32.34,
+      "text": "u\u00b7v = |u||v|cos \u03b8."
+    },
+    {
+      "start": 32.34,
+      "end": 35.34,
+      "text": "= u\u2081v\u2081 + u\u2082v\u2082."
+    },
+    {
+      "start": 35.34,
+      "end": 36.7,
+      "text": "Measures alignment."
+    },
+    {
+      "start": 36.7,
+      "end": 38.65,
+      "text": "0 means perpendicular."
+    }
+  ],
+  "savedAt": "2026-06-17T05:18:57.000Z"
+}

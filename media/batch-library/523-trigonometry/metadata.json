@@ -1,0 +1,122 @@
+{
+  "promptId": 523,
+  "topic": "Trigonometry",
+  "prompt": "Define radians via arc length and convert between radians and degrees.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Define radians via arc length and convert between radians and degrees.",
+  "className": "RadiansScene",
+  "historyId": "authored_RadiansScene",
+  "score": 93,
+  "overall": "pass",
+  "durationSecs": 41,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Radians and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.39,
+      "text": "Radians measure angles using the circle's own radius."
+    },
+    {
+      "start": 3.39,
+      "end": 5.69,
+      "text": "Start with a circle of radius r."
+    },
+    {
+      "start": 5.69,
+      "end": 9.25,
+      "text": "Wrap an arc along the edge whose length equals exactly r."
+    },
+    {
+      "start": 9.25,
+      "end": 12.54,
+      "text": "The angle that arc opens up is defined as one radian."
+    },
+    {
+      "start": 12.54,
+      "end": 17.75,
+      "text": "Going all the way around uses two pi radians, a full 360 degrees."
+    },
+    {
+      "start": 17.75,
+      "end": 22.28,
+      "text": "So half a turn, 180 degrees, equals pi radians."
+    },
+    {
+      "start": 22.28,
+      "end": 26.78,
+      "text": "To convert degrees to radians, multiply by pi over 180."
+    },
+    {
+      "start": 26.78,
+      "end": 29.81,
+      "text": "Radians are the natural language of calculus."
+    },
+    {
+      "start": 29.81,
+      "end": 33.25,
+      "text": "2\u03c0 radians = 360\u00b0."
+    },
+    {
+      "start": 33.25,
+      "end": 36.14,
+      "text": "180\u00b0 = \u03c0 radians."
+    },
+    {
+      "start": 36.14,
+      "end": 39.06,
+      "text": "1 radian \u2248 57.3\u00b0."
+    },
+    {
+      "start": 39.06,
+      "end": 41.43,
+      "text": "Convert with \u00d7 \u03c0/180."
+    }
+  ],
+  "savedAt": "2026-06-17T05:14:49.000Z"
+}

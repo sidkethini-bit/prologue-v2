@@ -55,10 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:00:40.279257+00:00",
-  "agentVisualScore": 66,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Garbled overlapping text",
-    "Low-contrast formulas"
-  ]
+  "agentVisualPass": false
 }

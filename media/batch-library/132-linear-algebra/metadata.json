@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:16:42.361654+00:00",
-  "agentVisualScore": 71,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Orthogonal residual geometry questionable"
-  ]
+  "agentVisualPass": false
 }

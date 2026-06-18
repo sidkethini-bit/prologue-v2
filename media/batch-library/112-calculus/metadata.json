@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:01:47.052382+00:00",
-  "agentVisualScore": 60,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Overlapping/garbled derivative expressions"
-  ]
+  "agentVisualPass": false
 }

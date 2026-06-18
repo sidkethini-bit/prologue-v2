@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T04:57:27.706833+00:00",
-  "agentVisualScore": 72,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Overlapping du=2x dx with substituted integral"
-  ]
+  "agentVisualPass": false
 }

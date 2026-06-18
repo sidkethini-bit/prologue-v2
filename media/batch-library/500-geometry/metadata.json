@@ -1,0 +1,122 @@
+{
+  "promptId": 500,
+  "topic": "Geometry",
+  "prompt": "Explain similar triangles and the constant ratio between corresponding sides.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Explain similar triangles and the constant ratio between corresponding sides.",
+  "className": "SimilarTrianglesScene",
+  "historyId": "authored_SimilarTrianglesScene",
+  "score": 93,
+  "overall": "pass",
+  "durationSecs": 41,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Similar Triangles and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.63,
+      "text": "Similar triangles have the same shape but different sizes."
+    },
+    {
+      "start": 3.63,
+      "end": 7.7,
+      "text": "Here is a small triangle with sides three, four, and five."
+    },
+    {
+      "start": 7.7,
+      "end": 11.38,
+      "text": "Now scale every side by the same factor to get a bigger one."
+    },
+    {
+      "start": 11.38,
+      "end": 15.27,
+      "text": "Because the angles are unchanged, the triangles are similar."
+    },
+    {
+      "start": 15.27,
+      "end": 19.34,
+      "text": "Each pair of matching sides shares one constant ratio, k."
+    },
+    {
+      "start": 19.34,
+      "end": 24.19,
+      "text": "Here the larger sides are six, eight, ten, so k equals two."
+    },
+    {
+      "start": 24.19,
+      "end": 27.87,
+      "text": "That means each big side is exactly twice its small partner."
+    },
+    {
+      "start": 27.87,
+      "end": 31.03,
+      "text": "So knowing the ratio lets you find any missing side."
+    },
+    {
+      "start": 31.03,
+      "end": 34.13,
+      "text": "Similar = same shape, different size."
+    },
+    {
+      "start": 34.13,
+      "end": 36.06,
+      "text": "Matching angles stay equal."
+    },
+    {
+      "start": 36.06,
+      "end": 38.37,
+      "text": "Sides scale by a constant k."
+    },
+    {
+      "start": 38.37,
+      "end": 40.52,
+      "text": "Use k to solve for unknowns."
+    }
+  ],
+  "savedAt": "2026-06-17T05:05:51.000Z"
+}

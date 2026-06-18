@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T06:39:06.736167+00:00",
-  "agentVisualScore": 48,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Wrong lesson: asks triple integral; shows directional derivatives"
-  ]
+  "agentVisualPass": false
 }

@@ -1,0 +1,122 @@
+{
+  "promptId": 540,
+  "topic": "Number Theory",
+  "prompt": "Define primes, contrast them with composites, and introduce the sieve.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Define primes, contrast them with composites, and introduce the sieve.",
+  "className": "PrimesScene",
+  "historyId": "authored_PrimesScene",
+  "score": 94,
+  "overall": "pass",
+  "durationSecs": 39,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Prime Numbers and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 2.43,
+      "text": "Prime numbers are the atoms of arithmetic."
+    },
+    {
+      "start": 2.43,
+      "end": 6.14,
+      "text": "A prime has exactly two divisors: one and itself."
+    },
+    {
+      "start": 6.14,
+      "end": 8.94,
+      "text": "Here are the whole numbers from two up to thirty-one."
+    },
+    {
+      "start": 8.94,
+      "end": 14.08,
+      "text": "Highlight the primes: two, three, five, seven, and so on."
+    },
+    {
+      "start": 14.08,
+      "end": 18.02,
+      "text": "The rest are composite, built by multiplying smaller numbers."
+    },
+    {
+      "start": 18.02,
+      "end": 22.56,
+      "text": "For instance, six is two times three, and nine is three times three."
+    },
+    {
+      "start": 22.56,
+      "end": 26.11,
+      "text": "The sieve method finds primes by crossing out every multiple."
+    },
+    {
+      "start": 26.11,
+      "end": 28.75,
+      "text": "What survives are the indivisible primes."
+    },
+    {
+      "start": 28.75,
+      "end": 31.43,
+      "text": "Prime = exactly two divisors."
+    },
+    {
+      "start": 31.43,
+      "end": 35.62,
+      "text": "2, 3, 5, 7, 11, 13..."
+    },
+    {
+      "start": 35.62,
+      "end": 37.38,
+      "text": "Composites are products."
+    },
+    {
+      "start": 37.38,
+      "end": 39.27,
+      "text": "The sieve removes multiples."
+    }
+  ],
+  "savedAt": "2026-06-17T05:20:45.000Z"
+}

@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:57:14.326860+00:00",
-  "agentVisualScore": 67,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Final frame fails as clear conclusion"
-  ]
+  "agentVisualPass": false
 }

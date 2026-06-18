@@ -1,0 +1,122 @@
+{
+  "promptId": 499,
+  "topic": "Geometry",
+  "prompt": "Explain circumference, the meaning of pi, and the formula C = pi d = 2 pi r.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Explain circumference, the meaning of pi, and the formula C = pi d = 2 pi r.",
+  "className": "CircumferencePiScene",
+  "historyId": "authored_CircumferencePiScene",
+  "score": 93,
+  "overall": "pass",
+  "durationSecs": 43,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Circumference and Pi and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 2.99,
+      "text": "Pi connects a circle's width to the distance around it."
+    },
+    {
+      "start": 2.99,
+      "end": 6.43,
+      "text": "Here is a circle with diameter d straight across the middle."
+    },
+    {
+      "start": 6.43,
+      "end": 9.9,
+      "text": "The distance all the way around is the circumference, C."
+    },
+    {
+      "start": 9.9,
+      "end": 14.94,
+      "text": "The circumference equals pi times the diameter, or two pi times the radius."
+    },
+    {
+      "start": 14.94,
+      "end": 19.49,
+      "text": "Unrolled, the circumference is about three point one four diameters long."
+    },
+    {
+      "start": 19.49,
+      "end": 24.64,
+      "text": "That ratio, circumference over diameter, is exactly pi for every circle."
+    },
+    {
+      "start": 24.64,
+      "end": 29.3,
+      "text": "For a diameter of four, C is four pi, about twelve point six."
+    },
+    {
+      "start": 29.3,
+      "end": 32.13,
+      "text": "So pi is built into the shape of every circle."
+    },
+    {
+      "start": 32.13,
+      "end": 34.82,
+      "text": "C = \u03c0 d = 2\u03c0 r."
+    },
+    {
+      "start": 34.82,
+      "end": 37.5,
+      "text": "\u03c0 \u2248 3.14159."
+    },
+    {
+      "start": 37.5,
+      "end": 40.26,
+      "text": "C \u00f7 d = \u03c0 for any circle."
+    },
+    {
+      "start": 40.26,
+      "end": 42.59,
+      "text": "Circumference is the distance around."
+    }
+  ],
+  "savedAt": "2026-06-17T05:05:28.000Z"
+}

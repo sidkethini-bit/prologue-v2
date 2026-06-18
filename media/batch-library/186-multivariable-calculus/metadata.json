@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T06:36:54.622866+00:00",
-  "agentVisualScore": 40,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Wrong lesson: asks contour plots; shows Double integrals"
-  ]
+  "agentVisualPass": false
 }

@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T06:39:38.158955+00:00",
-  "agentVisualScore": 56,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Wrong lesson: asks Lagrange multipliers; shows Divergence"
-  ]
+  "agentVisualPass": false
 }

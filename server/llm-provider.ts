@@ -202,13 +202,10 @@ async function openaiChat(
     messages.push({ role: m.role, content: m.content });
   }
 
-  const isReasoning = config.model.startsWith("o");
   const resp = await client.chat.completions.create({
     model: config.model,
     messages,
-    ...(isReasoning
-      ? { max_completion_tokens: params.maxTokens }
-      : { max_tokens: params.maxTokens }),
+    ...openaiTokenParam(config.model, params.maxTokens),
   });
 
   const choice = resp.choices[0];
@@ -216,6 +213,15 @@ async function openaiChat(
     text: choice?.message?.content ?? "",
     stopReason: choice?.finish_reason ?? null,
   };
+}
+
+// Newer OpenAI models (o-series, gpt-5+) require `max_completion_tokens` and
+// reject the legacy `max_tokens` parameter.
+function openaiTokenParam(model: string, maxTokens: number): Record<string, number> {
+  const needsCompletionTokens = /^o\d/.test(model) || /^gpt-5/.test(model);
+  return needsCompletionTokens
+    ? { max_completion_tokens: maxTokens }
+    : { max_tokens: maxTokens };
 }
 
 async function openaiVision(
@@ -241,7 +247,7 @@ async function openaiVision(
   const resp = await client.chat.completions.create({
     model: config.model,
     messages,
-    max_tokens: params.maxTokens,
+    ...openaiTokenParam(config.model, params.maxTokens),
   });
 
   const choice = resp.choices[0];

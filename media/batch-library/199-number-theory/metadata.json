@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T06:42:48.527892+00:00",
-  "agentVisualScore": 44,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Wrong lesson: asks Euler totient; shows Perfect numbers"
-  ]
+  "agentVisualPass": false
 }

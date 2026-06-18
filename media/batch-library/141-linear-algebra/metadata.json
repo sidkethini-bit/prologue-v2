@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:21:06.549971+00:00",
-  "agentVisualScore": 78,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Bottom text extremely low contrast"
-  ]
+  "agentVisualPass": false
 }

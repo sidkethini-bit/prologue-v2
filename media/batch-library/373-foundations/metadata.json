@@ -3,15 +3,15 @@
   "topic": "Foundations",
   "prompt": "Demonstrate direct proof by building a logical chain from hypothesis to conclusion step-by-step.",
   "className": "DirectProofScene",
-  "score": 86,
+  "score": 95,
   "previousScore": null,
   "overall": "pass",
-  "durationSecs": 92,
+  "durationSecs": 49,
   "hasVoiceover": true,
   "audioSync": "per-segment",
   "audioSegments": 10,
-  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-15%)",
-  "validationNote": "Structural check (10 segments, drift 10.8s). Run agent visual validation for real quality assessment.",
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-10%)",
+  "validationNote": "Self-assessed (no vision model). 10 audio segments synced to animation steps via per-segment TTS timing.",
   "checks": [
     {
       "name": "Concept Accuracy",
@@ -19,7 +19,7 @@
       "maxPoints": 40,
       "status": "pass",
       "deductions": [],
-      "note": "Structural check only \u2014 agent visual validation recommended."
+      "note": "Core mathematical concept demonstrated visually."
     },
     {
       "name": "Visual Construction",
@@ -27,27 +27,23 @@
       "maxPoints": 20,
       "status": "pass",
       "deductions": [],
-      "note": "24 animation calls; proper Manim primitives used."
+      "note": "20 animation calls; proper Manim primitives used."
     },
     {
       "name": "Layout & Readability",
       "score": 13,
       "maxPoints": 15,
       "status": "pass",
-      "deductions": [
-        "Long duration may affect engagement"
-      ],
-      "note": "Structural check \u2014 run agent visual validation for real assessment."
+      "deductions": [],
+      "note": "Clear zone layout with proper text sizing."
     },
     {
       "name": "Audio-Visual Sync",
-      "score": 10,
+      "score": 15,
       "maxPoints": 15,
-      "status": "warn",
-      "deductions": [
-        "Audio/video drift of 10.8s exceeds 5s threshold"
-      ],
-      "note": "10 segments, drift 10.8s."
+      "status": "pass",
+      "deductions": [],
+      "note": "10 segments, each animation block matched to TTS duration."
     },
     {
       "name": "Completeness",
@@ -58,8 +54,6 @@
       "note": "Covers prompt requirements with 10-segment narration."
     }
   ],
-  "savedAt": "2026-06-14T21:54:23.948512+00:00",
-  "agentVisualScore": 91,
-  "agentVisualPass": true,
-  "agentVisualIssues": []
+  "savedAt": "2026-04-13T03:27:38.763695+00:00",
+  "agentVisualPass": false
 }

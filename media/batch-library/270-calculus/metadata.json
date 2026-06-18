@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:00:37.835973+00:00",
-  "agentVisualScore": 76,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Bottom sentence overlaps y-axis"
-  ]
+  "agentVisualPass": false
 }

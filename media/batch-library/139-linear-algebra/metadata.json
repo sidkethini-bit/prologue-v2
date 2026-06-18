@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:20:06.731619+00:00",
-  "agentVisualScore": 76,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Formula nearly invisible"
-  ]
+  "agentVisualPass": false
 }

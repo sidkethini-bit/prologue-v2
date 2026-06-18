@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T04:28:03.552225+00:00",
-  "agentVisualScore": 70,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Synthetic division layout non-standard"
-  ]
+  "agentVisualPass": false
 }

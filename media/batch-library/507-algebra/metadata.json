@@ -1,0 +1,117 @@
+{
+  "promptId": 507,
+  "topic": "Algebra",
+  "prompt": "Solve a system of two equations as the intersection point of two lines.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Solve a system of two equations as the intersection point of two lines.",
+  "className": "SystemsScene",
+  "historyId": "authored_SystemsScene",
+  "score": 94,
+  "overall": "pass",
+  "durationSecs": 35,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 11,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Systems of Equations and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 4.77,
+      "text": "A system of equations asks for values that satisfy two equations at once."
+    },
+    {
+      "start": 4.77,
+      "end": 8.14,
+      "text": "Graph the first line, y equals x plus one."
+    },
+    {
+      "start": 8.14,
+      "end": 11.9,
+      "text": "Now graph the second, y equals minus x plus five."
+    },
+    {
+      "start": 11.9,
+      "end": 15.23,
+      "text": "The solution is the single point where the two lines cross."
+    },
+    {
+      "start": 15.23,
+      "end": 17.69,
+      "text": "Here they meet at the point two, three."
+    },
+    {
+      "start": 17.69,
+      "end": 22.58,
+      "text": "Check: three equals two plus one, and three equals minus two plus five."
+    },
+    {
+      "start": 22.58,
+      "end": 26.05,
+      "text": "That one point makes both equations true at the same time."
+    },
+    {
+      "start": 26.05,
+      "end": 28.66,
+      "text": "Solution = the intersection point."
+    },
+    {
+      "start": 28.66,
+      "end": 30.4,
+      "text": "Both equations hold there."
+    },
+    {
+      "start": 30.4,
+      "end": 33.11,
+      "text": "Here the answer is (2, 3)."
+    },
+    {
+      "start": 33.11,
+      "end": 35.42,
+      "text": "Parallel lines would have no solution."
+    }
+  ],
+  "savedAt": "2026-06-17T05:08:29.000Z"
+}

@@ -1,0 +1,122 @@
+{
+  "promptId": 506,
+  "topic": "Algebra",
+  "prompt": "Show why a squared minus b squared factors as (a+b)(a-b).",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Show why a squared minus b squared factors as (a+b)(a-b).",
+  "className": "DifferenceOfSquaresScene",
+  "historyId": "authored_DifferenceOfSquaresScene",
+  "score": 93,
+  "overall": "pass",
+  "durationSecs": 41,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Difference of Squares and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "A difference of two squares factors in a beautifully simple way."
+    },
+    {
+      "start": 3.6,
+      "end": 6.15,
+      "text": "Think of a big square with area a squared."
+    },
+    {
+      "start": 6.15,
+      "end": 10.12,
+      "text": "Now cut away a smaller square with area b squared from one corner."
+    },
+    {
+      "start": 10.12,
+      "end": 13.99,
+      "text": "The L-shaped piece that remains can be rearranged into a rectangle."
+    },
+    {
+      "start": 13.99,
+      "end": 17.23,
+      "text": "That rectangle has width a plus b and height a minus b."
+    },
+    {
+      "start": 17.23,
+      "end": 21.5,
+      "text": "So a squared minus b squared equals a plus b times a minus b."
+    },
+    {
+      "start": 21.5,
+      "end": 24.85,
+      "text": "For example, seven squared minus three squared."
+    },
+    {
+      "start": 24.85,
+      "end": 27.8,
+      "text": "That's ten times four, which equals forty."
+    },
+    {
+      "start": 27.8,
+      "end": 33.07,
+      "text": "a\u00b2 \u2212 b\u00b2 = (a+b)(a\u2212b)."
+    },
+    {
+      "start": 33.07,
+      "end": 34.94,
+      "text": "It's two squares' difference."
+    },
+    {
+      "start": 34.94,
+      "end": 36.76,
+      "text": "It factors in one step."
+    },
+    {
+      "start": 36.76,
+      "end": 41.19,
+      "text": "e.g. 7\u00b2\u22123\u00b2 = 40."
+    }
+  ],
+  "savedAt": "2026-06-17T05:08:08.000Z"
+}

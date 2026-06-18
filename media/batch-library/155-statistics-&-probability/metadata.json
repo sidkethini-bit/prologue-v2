@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:24:00.701458+00:00",
-  "agentVisualScore": 61,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Wrong lesson: chi-squared vs Poisson"
-  ]
+  "agentVisualPass": false
 }

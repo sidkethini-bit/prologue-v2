@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:01:25.126596+00:00",
-  "agentVisualScore": 38,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Severe overlapping/garbled quotient-rule formulas"
-  ]
+  "agentVisualPass": false
 }

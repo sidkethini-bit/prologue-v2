@@ -1,0 +1,122 @@
+{
+  "promptId": 530,
+  "topic": "Statistics",
+  "prompt": "Count outcomes of repeated coin flips to build the binomial distribution.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Count outcomes of repeated coin flips to build the binomial distribution.",
+  "className": "BinomialScene",
+  "historyId": "authored_BinomialScene",
+  "score": 93,
+  "overall": "pass",
+  "durationSecs": 38,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents The Binomial Distribution and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.75,
+      "text": "Flip a fair coin several times and count how many heads you get."
+    },
+    {
+      "start": 3.75,
+      "end": 9.54,
+      "text": "With four flips, the number of heads can be zero, one, two, three, or four."
+    },
+    {
+      "start": 9.54,
+      "end": 12.03,
+      "text": "But those outcomes are not equally likely."
+    },
+    {
+      "start": 12.03,
+      "end": 16.86,
+      "text": "Counting the ways to get each gives one, four, six, four, one."
+    },
+    {
+      "start": 16.86,
+      "end": 20.28,
+      "text": "The middle results happen far more often than the extremes."
+    },
+    {
+      "start": 20.28,
+      "end": 23.63,
+      "text": "Those numbers are exactly a row of Pascal's triangle."
+    },
+    {
+      "start": 23.63,
+      "end": 27.35,
+      "text": "This bell-like pattern of counts is the binomial distribution."
+    },
+    {
+      "start": 27.35,
+      "end": 30.57,
+      "text": "It governs any fixed number of yes-or-no trials."
+    },
+    {
+      "start": 30.57,
+      "end": 32.61,
+      "text": "Counts the number of successes."
+    },
+    {
+      "start": 32.61,
+      "end": 33.83,
+      "text": "Peaks in the middle."
+    },
+    {
+      "start": 33.83,
+      "end": 35.99,
+      "text": "Heights = Pascal's row."
+    },
+    {
+      "start": 35.99,
+      "end": 38.2,
+      "text": "It's the binomial distribution."
+    }
+  ],
+  "savedAt": "2026-06-17T05:17:15.000Z"
+}

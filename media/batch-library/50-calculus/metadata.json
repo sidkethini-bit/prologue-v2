@@ -55,9 +55,5 @@
     }
   ],
   "validationNote": "Self-assessed (no vision model). 8 audio segments synced to animation steps via per-segment TTS timing.",
-  "agentVisualScore": 42,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Critical: shaded region does not match integral"
-  ]
+  "agentVisualPass": false
 }

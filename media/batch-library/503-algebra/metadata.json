@@ -1,0 +1,117 @@
+{
+  "promptId": 503,
+  "topic": "Algebra",
+  "prompt": "Solve a linear equation step by step while keeping both sides balanced.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Solve a linear equation step by step while keeping both sides balanced.",
+  "className": "LinearEquationScene",
+  "historyId": "authored_LinearEquationScene",
+  "score": 94,
+  "overall": "pass",
+  "durationSecs": 34,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 11,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Solving Linear Equations and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.65,
+      "text": "Solving an equation means finding the value that makes it true."
+    },
+    {
+      "start": 3.65,
+      "end": 6.8,
+      "text": "Take the equation two x plus three equals eleven."
+    },
+    {
+      "start": 6.8,
+      "end": 11.43,
+      "text": "First, subtract three from both sides, leaving two x equals eight."
+    },
+    {
+      "start": 11.43,
+      "end": 15.09,
+      "text": "Then divide both sides by two, so x equals four."
+    },
+    {
+      "start": 15.09,
+      "end": 18.04,
+      "text": "We can box the answer: x equals four."
+    },
+    {
+      "start": 18.04,
+      "end": 21.46,
+      "text": "Check it: two times four plus three really is eleven."
+    },
+    {
+      "start": 21.46,
+      "end": 24.59,
+      "text": "Every step keeps both sides perfectly balanced."
+    },
+    {
+      "start": 24.59,
+      "end": 27.0,
+      "text": "Isolate the variable on one side."
+    },
+    {
+      "start": 27.0,
+      "end": 29.52,
+      "text": "Do the same operation to both sides."
+    },
+    {
+      "start": 29.52,
+      "end": 31.93,
+      "text": "Undo terms with inverse operations."
+    },
+    {
+      "start": 31.93,
+      "end": 34.09,
+      "text": "Check by substituting back in."
+    }
+  ],
+  "savedAt": "2026-06-17T05:06:58.000Z"
+}

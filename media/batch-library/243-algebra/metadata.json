@@ -55,10 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T04:26:42.543858+00:00",
-  "agentVisualScore": 66,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Most frames lack top title card",
-    "caption says two planes but three shown"
-  ]
+  "agentVisualPass": false
 }

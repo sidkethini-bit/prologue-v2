@@ -55,10 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:02:24.413262+00:00",
-  "agentVisualScore": 55,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Heavy overlapping equations",
-    "Unreadable mangled text"
-  ]
+  "agentVisualPass": false
 }

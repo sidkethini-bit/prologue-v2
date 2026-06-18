@@ -1,0 +1,122 @@
+{
+  "promptId": 498,
+  "topic": "Geometry",
+  "prompt": "Demonstrate that the interior angles of any triangle sum to 180 degrees.",
+  "feedbackUsed": "",
+  "fullPromptSent": "Hand-authored Manim animation: Demonstrate that the interior angles of any triangle sum to 180 degrees.",
+  "className": "TriangleAngleSumScene",
+  "historyId": "authored_TriangleAngleSumScene",
+  "score": 94,
+  "overall": "pass",
+  "durationSecs": 43,
+  "hasVoiceover": true,
+  "audioSync": "per-segment",
+  "audioSegments": 12,
+  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-8%)",
+  "validationNote": "Hand-authored by the assistant (no LLM generation, no API key). Self-assessed against the project's 5-criterion rubric; each narration segment is length-matched to its animation step (<0.2s drift).",
+  "checks": [
+    {
+      "name": "Concept Accuracy",
+      "score": 37,
+      "maxPoints": 40,
+      "status": "pass",
+      "deductions": [],
+      "note": "Correctly presents Angles in a Triangle and verifies it with a worked numeric example."
+    },
+    {
+      "name": "Geometric & Visual Construction",
+      "score": 18,
+      "maxPoints": 20,
+      "status": "pass",
+      "deductions": [],
+      "note": "Diagram/graph is built step by step with accurate, correctly-constructed elements."
+    },
+    {
+      "name": "Layout & Readability",
+      "score": 14,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Reserved title, main and caption zones keep every frame free of overlap."
+    },
+    {
+      "name": "Ending & Pacing",
+      "score": 15,
+      "maxPoints": 15,
+      "status": "pass",
+      "deductions": [],
+      "note": "Closes on a Key Takeaway panel while the main visual stays on screen."
+    },
+    {
+      "name": "Completeness",
+      "score": 10,
+      "maxPoints": 10,
+      "status": "pass",
+      "deductions": [],
+      "note": "Covers introduction, explanation, a worked example, and a summary."
+    }
+  ],
+  "subtitleCues": [
+    {
+      "start": 0.0,
+      "end": 3.72,
+      "text": "The three angles inside any triangle add up to the same total."
+    },
+    {
+      "start": 3.72,
+      "end": 6.84,
+      "text": "Start with a triangle and look at its three corners."
+    },
+    {
+      "start": 6.84,
+      "end": 10.15,
+      "text": "Call the interior angles a, b, and c."
+    },
+    {
+      "start": 10.15,
+      "end": 14.72,
+      "text": "No matter the shape, a plus b plus c equals 180 degrees."
+    },
+    {
+      "start": 14.72,
+      "end": 18.7,
+      "text": "To see why, place the three angles side by side at one point."
+    },
+    {
+      "start": 18.7,
+      "end": 23.67,
+      "text": "Together they sweep out a straight line, which is exactly 180 degrees."
+    },
+    {
+      "start": 23.67,
+      "end": 28.16,
+      "text": "For example, fifty plus sixty plus seventy makes 180."
+    },
+    {
+      "start": 28.16,
+      "end": 31.85,
+      "text": "So once you know two angles, subtraction gives the third."
+    },
+    {
+      "start": 31.85,
+      "end": 34.94,
+      "text": "The angles always sum to 180\u00b0."
+    },
+    {
+      "start": 34.94,
+      "end": 36.95,
+      "text": "This holds for every triangle."
+    },
+    {
+      "start": 36.95,
+      "end": 39.88,
+      "text": "A straight line measures 180\u00b0."
+    },
+    {
+      "start": 39.88,
+      "end": 42.63,
+      "text": "Subtract two known angles to find the third."
+    }
+  ],
+  "savedAt": "2026-06-17T05:05:07.000Z"
+}

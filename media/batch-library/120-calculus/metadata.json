@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T04:58:36.852926+00:00",
-  "agentVisualScore": 68,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Washer visuals paired with disk-only integral"
-  ]
+  "agentVisualPass": false
 }

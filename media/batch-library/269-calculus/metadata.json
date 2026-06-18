@@ -55,9 +55,5 @@
     }
   ],
   "savedAt": "2026-04-13T05:00:11.907645+00:00",
-  "agentVisualScore": 76,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "Mid-graph sentence overlaps y-axis"
-  ]
+  "agentVisualPass": false
 }

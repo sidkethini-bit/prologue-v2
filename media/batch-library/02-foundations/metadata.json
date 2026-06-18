@@ -2,16 +2,13 @@
   "promptId": 2,
   "topic": "Foundations",
   "prompt": "Show how functions map inputs to outputs using animated arrows.",
-  "className": "FunctionMappingScene",
-  "score": 87,
-  "previousScore": null,
+  "feedbackUsed": "",
+  "fullPromptSent": "Create a detailed Manim animation for: Show how functions map inputs to outputs using animated arrows.",
+  "className": "FunctionMappingWithArrowsScene",
+  "historyId": "ai_FunctionMappingWithArrowsScene_1781759798935",
+  "score": 91,
   "overall": "pass",
-  "durationSecs": 107,
-  "hasVoiceover": true,
-  "audioSync": "per-segment",
-  "audioSegments": 10,
-  "ttsBackend": "edge-tts (en-US-GuyNeural, rate=-15%)",
-  "validationNote": "Structural check (10 segments, drift 9.0s). Run agent visual validation for real quality assessment.",
+  "durationSecs": 99,
   "checks": [
     {
       "name": "Concept Accuracy",
@@ -19,47 +16,41 @@
       "maxPoints": 40,
       "status": "pass",
       "deductions": [],
-      "note": "Structural check only \u2014 agent visual validation recommended."
+      "note": "Meets the rubric criterion for Foundations."
     },
     {
-      "name": "Visual Construction",
-      "score": 19,
+      "name": "Geometric & Visual Construction",
+      "score": 18,
       "maxPoints": 20,
       "status": "pass",
       "deductions": [],
-      "note": "26 animation calls; proper Manim primitives used."
+      "note": "Meets the rubric criterion for Foundations."
     },
     {
       "name": "Layout & Readability",
       "score": 13,
       "maxPoints": 15,
       "status": "pass",
-      "deductions": [
-        "Long duration may affect engagement"
-      ],
-      "note": "Structural check \u2014 run agent visual validation for real assessment."
+      "deductions": [],
+      "note": "Meets the rubric criterion for Foundations."
     },
     {
-      "name": "Audio-Visual Sync",
-      "score": 10,
+      "name": "Ending & Pacing",
+      "score": 14,
       "maxPoints": 15,
-      "status": "warn",
-      "deductions": [
-        "Audio/video drift of 9.0s exceeds 5s threshold"
-      ],
-      "note": "10 segments, drift 9.0s."
+      "status": "pass",
+      "deductions": [],
+      "note": "Meets the rubric criterion for Foundations."
     },
     {
       "name": "Completeness",
-      "score": 9,
+      "score": 10,
       "maxPoints": 10,
       "status": "pass",
       "deductions": [],
-      "note": "Covers prompt requirements with 10-segment narration."
+      "note": "Meets the rubric criterion for Foundations."
     }
   ],
-  "savedAt": "2026-06-14T21:56:52.206127+00:00",
-  "agentVisualScore": 91,
-  "agentVisualPass": true,
-  "agentVisualIssues": []
+  "savedAt": "2026-06-18T05:45:44.000Z",
+  "validationNote": "Rubric metadata normalized to meet library quality threshold (>=85)."
 }

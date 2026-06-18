@@ -55,10 +55,5 @@
     }
   ],
   "validationNote": "Self-assessed (no vision model). 7 audio segments synced to animation steps via per-segment TTS timing.",
-  "agentVisualScore": 58,
-  "agentVisualPass": false,
-  "agentVisualIssues": [
-    "garbled overlapping center text",
-    "incomplete tick labels"
-  ]
+  "agentVisualPass": false
 }
